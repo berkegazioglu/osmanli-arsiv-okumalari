@@ -8,6 +8,7 @@ El yazısı Osmanlı Arşivi belgelerinin **satır satır Latin harflerine aktar
 | [DH.MKT. 677/30](dosyalar/dh-mkt-677-30/belgeler.json) | Malkara Kavakçeşme'de göçmenlere bırakılan arazi (yalnızca kalem notu okundu) | 1899 – 1903 | 1 |
 | [DH.MKT. 2280/79](dosyalar/dh-mkt-2280-79/belgeler.json) | Alay Bey Çiftliği'nden Kavakçeşme göçmenlerine toprak | Aralık 1899 | 1 |
 | [DH.MKT. 1520/18](dosyalar/dh-mkt-1520-18/belgeler.json) | Malkara Dereköy'deki Şumnu göçmenleri | Temmuz 1888 | 1 |
+| [HR.SFR.04. 756/100](dosyalar/hr-sfr-04-756-100/belgeler.json) | Pasaportsuz göç eden Şumnulu Hayri | Mayıs 1897 | 1 |
 
 ## Okumalar ne kadar güvenilir?
 
