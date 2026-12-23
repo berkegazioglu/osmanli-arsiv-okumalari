@@ -72,7 +72,7 @@
    "5. hane: Ömer oğlu Hüseyin. Çiftçi. İki çift öküzü, bir çift manda öküzü, sağmal mandaları ve inekleri, keçileri ve arı kovanları var.",
    "6. hane: Halil oğlu Mustafa. Çiftçi. Bir çift öküzü, bir ineği ve iki arı kovanı var."
   ],
-  "ek_html": "<p>Şimdiye kadar okunan dokuz hane içinde geliri en yüksek görünen, 5. hanedir.</p>"
+  "ek_html": "<p>Şimdiye kadar okunan haneler içinde geliri en yüksek görünen, 5. hanedir.</p>"
  },
  {
   "id": "sayfa5",
@@ -142,5 +142,51 @@
    "15. hane: Mehmed Ali oğlu Kavalcı [?]. Çiftçi. Bir çift öküzü, bir ineği, keçileri ve arı kovanları var."
   ],
   "ek_html": "<p>Molla Ali, okunan haneler içinde “molla” unvanını taşıyan ilk kişidir. Uğraşı yine de çiftçilik olarak yazılmıştır.</p>"
+ },
+ {
+  "id": "sayfa8",
+  "baslik": "Sayfa 8: Ahmed, Hatip Efendi ve 18. hane",
+  "kunye": "16., 17. ve 18. hane.",
+  "harfiyen": [
+   "[16] Erbab-ı ziraatten idüği",
+   "Sene-i sabıkada vergi-i mahsusadan vermiş olduğu 122 [?]",
+   "Beli [?] oğlu Ahmed bin Halil’in [?] emlak ve hayvanat ve temettuatı",
+   "[17] Erbab-ı ziraatten idüği",
+   "Sene-i sabıkada vergi-i mahsusadan vermemiş [?] olduğu",
+   "Hatib Efendi’nin emlak ve hayvanat ve temettuatı",
+   "[18] Erbab-ı ziraatten idüği",
+   "Sene-i sabıkada vergi-i mahsusadan vermiş olduğu 72",
+   "[...] bin Yakub’un emlak ve hayvanat ve temettuatı"
+  ],
+  "tarih_imza": "Mecmu’undan temettuatı: [16] 1.656 [?], [17] 824 [?], [18] 875 guruş",
+  "gunumuz": [
+   "16. hane: Beli [?] oğullarından, Halil [?] oğlu Ahmed. Çiftçi. Öküzleri, bir mandası, bir ineği ve arı kovanları var.",
+   "17. hane: Köyün hatibi. Adı yazılmamış, yalnızca “Hatip Efendi” denmiş. Çiftçi. Geçen yıl vergi vermemiş [?].",
+   "18. hane: Yakub oğlu [...]. Çiftçi. Bir çift öküzü, bir ineği ve arı kovanları var."
+  ],
+  "ek_html": "<p>Hatip, camide cuma ve bayram hutbesini okuyan görevlidir. Vergi hanesinin boş olması, 2. hanedeki imamın durumuna benzer.</p>"
+ },
+ {
+  "id": "sayfa9",
+  "baslik": "Sayfa 9: Mehmed ve iki Kara Ahmed",
+  "kunye": "19., 20. ve 21. hane.",
+  "harfiyen": [
+   "[19] Erbab-ı ziraatten idüği",
+   "Sene-i sabıkada vergi-i mahsusadan bir senede vermiş olduğu 86 [?]",
+   "Beli [?] oğlu Mehmed bin Halil’in emlak ve hayvanat ve temettuatı",
+   "[20] Erbab-ı ziraatten idüği",
+   "Sene-i sabıkada vergi-i mahsusadan bir senede vermiş olduğu 66",
+   "Kara Ahmed bin Hüseyin’in emlak ve hayvanat ve temettuatı",
+   "[21] Erbab-ı ziraatten idüği",
+   "Sene-i sabıkada vergi-i mahsusadan bir senede vermiş olduğu 51",
+   "Kara Ahmed bin Osman’ın emlak ve hayvanat ve temettuatı"
+  ],
+  "tarih_imza": "Mecmu’undan temettuatı: [19] 1.835 [?], [20] 1.008, [21] 665 [?] guruş",
+  "gunumuz": [
+   "19. hane: Beli [?] oğullarından, Halil oğlu Mehmed. Çiftçi. Bir çift öküzü, bir mandası, bir ineği, keçileri ve arı kovanları var.",
+   "20. hane: Hüseyin oğlu Kara Ahmed. Çiftçi. Bir çift öküzü, bir ineği ve arı kovanları var.",
+   "21. hane: Osman oğlu Kara Ahmed. Çiftçi. Bir çift öküzü, bir ineği ve arı kovanları var."
+  ],
+  "ek_html": "<p>16. ve 19. haneler aynı aile lakabını taşır. Baba adları da aynı görünür, kardeş olabilirler.</p>"
  }
 ]
