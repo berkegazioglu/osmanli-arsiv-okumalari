@@ -490,7 +490,7 @@
    "Sene-i sabıkada vergi-i mahsusadan bir senede vermiş olduğu 36",
    "Gedik [?] Hasan bin Halil’in emlak ve hayvanat ve temettuatı",
    "[63] Erbab-ı ziraatten idüği",
-   "Sene-i sabıkada vergi-i mahsusadan bir senede vermiş olduğu 547 [?]",
+   "Sene-i sabıkada vergi-i mahsusadan bir senede vermiş olduğu 47 [?]",
    "Kurtul [?] Hasan bin Ebubekir’in emlak ve hayvanat ve temettuatı",
    "[64] Erbab-ı ziraatten idüği",
    "Sene-i sabıkada vergi-i mahsusadan bir senede vermiş olduğu 90",
@@ -502,7 +502,7 @@
    "63. hane: Ebubekir oğlu Kurtul [?] Hasan. Çiftçi. Bir çift öküzü, bir ineği ve koyunları var.",
    "64. hane: İsmail oğlu Kurtul [?] Osman. Çiftçi. Öküzleri, mandaları ve koyunları var."
   ],
-  "ek_html": "<p>63. hanede vergi de toplam gelir de 547 gibi görünüyor. Vergi rakamı mürekkepli ve öbür hanelerden çok yüksek, yazım hatası olabilir. 59, 60, 63 ve 64. haneler aynı lakabı taşır.</p>"
+  "ek_html": "<p>63. hanede vergi önce 547 okunmuştu. Baştaki rakam mürekkeple kapatılmıştır. Defterin sonundaki köy toplamıyla karşılaştırılınca 47 [?] olarak düzeltildi. 59, 60, 63 ve 64. haneler aynı lakabı taşır.</p>"
  },
  {
   "id": "sayfa24",
@@ -511,7 +511,7 @@
   "harfiyen": [
    "[65] Erbab-ı ziraatten idüği",
    "Sene-i sabıkada vergi-i mahsusadan bir senede vermiş olduğu 44",
-   "Deli Mahmud [?] oğlu Molla Ahmed bin Mehmed’in emlak ve hayvanat ve temettuatı",
+   "Deli Muharrem [?] oğlu Molla Ahmed bin Mehmed’in emlak ve hayvanat ve temettuatı",
    "[66] Erbab-ı ziraatten idüği",
    "Sene-i sabıkada vergi-i mahsusadan bir senede vermiş olduğu 112",
    "Yapıcı [?] Ali [?] bin Osman’ın emlak ve hayvanat ve temettuatı",
@@ -521,11 +521,11 @@
   ],
   "tarih_imza": "Mecmu’undan temettuatı: [65] 890, [66] 1.6[.]7, [67] 745 [?] guruş",
   "gunumuz": [
-   "65. hane: Deli Mahmud [?] oğullarından, Mehmed oğlu Molla Ahmed. Çiftçi. Kendi tarlasından başka kiraladığı [?] tarla da var. Bir çift öküzü, bir ineği ve koyunları var.",
+   "65. hane: Deli Muharrem [?] oğullarından, Mehmed oğlu Molla Ahmed. Çiftçi. Kendi tarlasından başka kiraladığı [?] tarla da var. Bir çift öküzü, bir ineği ve koyunları var.",
    "66. hane: Osman oğlu Yapıcı [?] Ali [?]. Çiftçi. Bir çift öküzü, bir mandası, bir ineği, bir kısrağı, koyunları ve keçileri var.",
    "67. hane: Halil oğlu Çotuk [?] Hasan. Çiftçi. Bir çift öküzü ve bir ineği var."
   ],
-  "ek_html": "<p>65. hanedeki “Mahmud” adının baş harfleri okunuyor, sonu düzgün yazılmamıştır. Molla Ahmed, defterde “Molla” diye yazılan üçüncü kişidir. Öbür ikisi 13. ve 33. hanelerdedir.</p>"
+  "ek_html": "<p>65. hanedeki aile adı önce “Mahmud [?]” okunmuştu. 144. hanede aynı biçimde yazılan adla ve 120, 159, 162. hanelerdeki açık “Mahmud” yazılışıyla karşılaştırılınca “Muharrem [?]” olarak düzeltildi. Molla Ahmed, defterde “Molla” diye yazılan üçüncü kişidir. Öbür ikisi 13. ve 33. hanelerdedir.</p>"
  },
  {
   "id": "sayfa25",
@@ -1100,6 +1100,179 @@
    "141. hane: Hasan oğlu Hasırî [?] Yusuf. Çiftçi. Çayırı, bir çift öküzü, bir manda düvesi ve koyunları var.",
    "142. hane: Hüseyin oğlu Rüstem’in oğlu Kara İbrahim. Çiftçi. Bir çift öküzü ve bir ineği var. Kiracılıktan [?] da geliri var."
   ],
-  "ek_html": "<p>142. hanede toplam iki kalemden oluşur: 15 ve 395. Yanında “kiracılıktan temettuatı” [?] yazar. Kiracılık, o dönemde hayvanla ücretli yük ve yolcu taşımak anlamına da gelirdi. Himmet lakabı 139. ve 140. hanelerde geçer, bu iki hane akraba olabilir.</p>"
+  "ek_html": "<p>142. hanede toplam iki kalemden oluşur: 15 ve 395. Yanında “kiracılıktan temettuatı” [?] yazar. Bu sözün anlamı kesin değildir: kiralık tarla işletmek ya da hayvanla ücretli taşımacılık olabilir. Himmet lakabı 139. ve 140. hanelerde geçer, bu iki hane akraba olabilir.</p>"
+ },
+ {
+  "id": "sayfa50",
+  "baslik": "Sayfa 50: Hacı Mehmed, Muharrem ve Ahmed",
+  "kunye": "143., 144. ve 145. hane.",
+  "harfiyen": [
+   "[143] Erbab-ı ziraatten idüği",
+   "Sene-i sabıkada vergi-i mahsusadan bir senede vermiş olduğu 104",
+   "Elhac Mehmed bin Mustafa’nın emlak ve hayvanat ve temettuatı",
+   "[144] Erbab-ı ziraatten idüği",
+   "Sene-i sabıkada vergi-i mahsusadan bir senede vermiş olduğu 48",
+   "[...] Muharrem [?] bin Muharrem [?]’in emlak ve hayvanat ve temettuatı",
+   "[145] Erbab-ı ziraatten idüği",
+   "Sene-i sabıkada vergi-i mahsusadan bir senede vermiş olduğu 64",
+   "Kadri [?] bin Ahmed ibn Hüseyin’in emlak ve hayvanat ve temettuatı"
+  ],
+  "tarih_imza": "Mecmu’undan temettuatı: [143] 1.718, [144] 300, [145] 615 guruş",
+  "gunumuz": [
+   "143. hane: Mustafa oğlu Hacı Mehmed. Çiftçi. Bağı, çayırı, bir çift öküzü, manda inekleri, kısrakları ve koyunları var.",
+   "144. hane: Muharrem [?] oğlu [...] Muharrem [?]. Çiftçi. Bir çift öküzü ve bir kısır ineği var.",
+   "145. hane: Kadri [?] ailesinden, Hüseyin oğlu Ahmed. Çiftçi. Bir çift öküzü ve bir ineği var."
+  ],
+  "ek_html": "<p>144. hanede oğul ile babanın adı aynı biçimde yazılmıştır. Yazılış, 65. hanedeki aile adıyla da aynıdır.</p>"
+ },
+ {
+  "id": "sayfa51",
+  "baslik": "Sayfa 51: İbrahim, Mustafa ve Mehmed Emin",
+  "kunye": "146., 147. ve 148. hane.",
+  "harfiyen": [
+   "[146] Erbab-ı ziraatten idüği",
+   "Sene-i sabıkada vergi-i mahsusadan bir senede vermiş olduğu 40",
+   "Kart [?] İbrahim ibn Ahmed’in emlak ve hayvanat ve temettuatı",
+   "[147] Erbab-ı ziraatten idüği",
+   "Sene-i sabıkada vergi-i mahsusadan bir senede vermiş olduğu 60",
+   "[...] bin Mustafa bin Ahmed’in emlak ve hayvanat ve temettuatı",
+   "[148] Erbab-ı ziraatten idüği",
+   "Sene-i sabıkada vergi-i mahsusadan bir senede vermiş olduğu 81",
+   "Bekir Mehmed Emin ibn Mustafa’nın emlak ve hayvanat ve temettuatı"
+  ],
+  "tarih_imza": "Mecmu’undan temettuatı: [146] 495, [147] 615, [148] 1.083 [?] guruş",
+  "gunumuz": [
+   "146. hane: Ahmed oğlu Kart [?] İbrahim. Çiftçi. Çayırı, bir çift öküzü, bir ineği ve koyunları var.",
+   "147. hane: [...] ailesinden, Ahmed oğlu Mustafa. Çiftçi. Bir çift manda öküzü, bir ineği, erkek danaları ve koyunları var.",
+   "148. hane: Mustafa oğlu Bekir Mehmed Emin. Çiftçi. Bir çift öküzü, bir manda ineği, bir ineği, bir kısrağı ve koyunları var."
+  ],
+  "ek_html": "<p>148. hanede “Bekir” aile adı olabilir.</p>"
+ },
+ {
+  "id": "sayfa52",
+  "baslik": "Sayfa 52: İsmail ve iki Türkmen",
+  "kunye": "149., 150. ve 151. hane.",
+  "harfiyen": [
+   "[149] Erbab-ı ziraatten idüği",
+   "Sene-i sabıkada vergi-i mahsusadan bir senede vermiş olduğu 43",
+   "İsmail ibn Halil’in emlak ve hayvanat ve temettuatı",
+   "[150] Erbab-ı ziraatten idüği",
+   "Sene-i sabıkada vergi-i mahsusadan bir senede vermiş olduğu 46",
+   "Türkmen Yusuf bin Halil’in emlak ve hayvanat ve temettuatı",
+   "[151] Erbab-ı ziraatten idüği",
+   "Sene-i sabıkada vergi-i mahsusadan bir senede vermiş olduğu 89",
+   "Türkmen Halil bin Osman’ın emlak ve hayvanat ve temettuatı"
+  ],
+  "tarih_imza": "Mecmu’undan temettuatı: [149] 327 [?], [150] 313, [151] 330 guruş",
+  "gunumuz": [
+   "149. hane: Halil oğlu İsmail. Çiftçi. Bir çift öküzü, bir ineği ve koyunları var.",
+   "150. hane: Halil oğlu Türkmen Yusuf. Çiftçi. Bir çift öküzü, bir kısır ineği ve koyunları var.",
+   "151. hane: Osman oğlu Türkmen Halil. Çiftçi. Bir çift öküzü, bir ineği ve koyunları var."
+  ],
+  "ek_html": "<p>150. ve 151. hanelerdeki “Türkmen” lakabı açık okunur.</p>"
+ },
+ {
+  "id": "sayfa53",
+  "baslik": "Sayfa 53: Mehmed Emin, Topal ve Ömer",
+  "kunye": "152., 153. ve 154. hane.",
+  "harfiyen": [
+   "[152] Erbab-ı ziraatten idüği",
+   "Sene-i sabıkada vergi-i mahsusadan bir senede vermiş olduğu 34",
+   "Keski [?] Mehmed Emin bin Mehmed’in emlak ve hayvanat ve temettuatı",
+   "[153] Erbab-ı ziraatten idüği",
+   "Sene-i sabıkada vergi-i mahsusadan bir senede vermiş olduğu 36",
+   "Topal Veli [?] ibn Ali’nin emlak ve hayvanat ve temettuatı",
+   "[154] Erbab-ı ziraatten idüği",
+   "Sene-i sabıkada vergi-i mahsusadan bir senede vermiş olduğu 37",
+   "Kurtul [?] Ömer ibn Bekir’in emlak ve hayvanat ve temettuatı"
+  ],
+  "tarih_imza": "Mecmu’undan temettuatı: [152] 352, [153] 400, [154] 376 guruş",
+  "gunumuz": [
+   "152. hane: Mehmed oğlu Keski [?] Mehmed Emin. Çiftçi. Çayırı, bir çift öküzü, inekleri ve koyunları var.",
+   "153. hane: Ali oğlu Topal Veli [?]. Çiftçi. Bir çift öküzü var. Gelirinin 150’si tarladan, 250’si “kiracılıktan”dır.",
+   "154. hane: Bekir oğlu Kurtul [?] Ömer. Çiftçi. Bir çift öküzü ve koyunları var."
+  ],
+  "ek_html": "<p>“Kurtul [?]” lakabı 59, 60, 63, 64, 154 ve 159. hanelerde geçer.</p>"
+ },
+ {
+  "id": "sayfa54",
+  "baslik": "Sayfa 54: Hatip Halil, Osman ve Uzun Ömer",
+  "kunye": "155., 156. ve 157. hane.",
+  "harfiyen": [
+   "[155] Erbab-ı ziraatten idüği",
+   "Sene-i sabıkada vergi-i mahsusadan bir senede vermiş olduğu 36",
+   "Hatip [?] Halil ibn Mehmed’in emlak ve hayvanat ve temettuatı",
+   "[156] Erbab-ı ziraatten idüği",
+   "Sene-i sabıkada vergi-i mahsusadan bir senede vermiş olduğu 141",
+   "Kumlu [?] Osman bin Mustafa’nın emlak ve hayvanat ve temettuatı",
+   "[157] Erbab-ı ziraatten idüği",
+   "Sene-i sabıkada vergi-i mahsusadan bir senede vermiş olduğu 41",
+   "Uzun [?] Ömer ibn İsmail’in emlak ve hayvanat ve temettuatı"
+  ],
+  "tarih_imza": "Mecmu’undan temettuatı: [155] 300, [156] 317, [157] 565 guruş",
+  "gunumuz": [
+   "155. hane: Mehmed oğlu Hatip [?] Halil. Çiftçi. Bir çift öküzü var.",
+   "156. hane: Mustafa oğlu Kumlu [?] Osman. Çiftçi. Bağı, bir çift öküzü, erkek danaları ve keçileri var.",
+   "157. hane: İsmail oğlu Uzun [?] Ömer. Çiftçi. Bir çift öküzü ve bir ineği var."
+  ],
+  "ek_html": "<p>156. hanede vergi, gelire göre yüksektir; rakam açık okunur.</p>"
+ },
+ {
+  "id": "sayfa55",
+  "baslik": "Sayfa 55: Halil ve Mahmud oğlu Mehmed",
+  "kunye": "158. ve 159. hane.",
+  "harfiyen": [
+   "[158] Erbab-ı ziraatten idüği",
+   "Sene-i sabıkada vergi-i mahsusadan bir senede vermiş olduğu 127",
+   "Kurban [?] Halil ibn Ali’nin emlak ve hayvanat ve temettuatı",
+   "[159] Erbab-ı ziraatten idüği",
+   "Sene-i sabıkada vergi-i mahsusadan bir senede vermiş olduğu 114",
+   "Kurtul [?] Mehmed bin Mahmud’un emlak ve hayvanat ve temettuatı"
+  ],
+  "tarih_imza": "Mecmu’undan temettuatı: [158] 1.684, [159] 1.438 guruş",
+  "gunumuz": [
+   "158. hane: Ali oğlu Kurban [?] Halil. Çiftçi. Bağı, çayırı, bir çift öküzü, inekleri, danaları ve koyunları var.",
+   "159. hane: Mahmud oğlu Kurtul [?] Mehmed. Çiftçi. Bağı, çayırı, iki çift öküzü, bir manda ineği, iki ineği, bir dişi danası, koyunları ve iki arı kovanı var."
+  ],
+  "ek_html": "<p>159. hanede “Mahmud”, 120. hanedeki gibi açık yazılmıştır.</p>"
+ },
+ {
+  "id": "sayfa56",
+  "baslik": "Sayfa 56: Tur Ali ve sığırtmaç",
+  "kunye": "160. ve 161. hane.",
+  "harfiyen": [
+   "[160] Erbab-ı ziraatten idüği",
+   "Sene-i sabıkada vergi-i mahsusadan bir senede vermiş olduğu 104",
+   "Tur Ali bin İsmail bin Ali’nin emlak ve hayvanat ve temettuatı",
+   "[161] Sığırtmaç idüği",
+   "Sene-i sabıkada vergi-i mahsusadan bir senede vermiş olduğu 82",
+   "Halil Muharrem [?] bin Hüseyin’in emlak ve hayvanat ve temettuatı"
+  ],
+  "tarih_imza": "Mecmu’undan temettuatı: [160] 1.0[.]3, [161] 15, kiracılıktan [?] temettuatı 500 guruş",
+  "gunumuz": [
+   "160. hane: Ali oğlu İsmail’in oğlu Tur Ali. Çiftçi. Çayırı, bir çift öküzü, bir düvesi, bir erkek danası, bir ineği, koyunları, keçileri ve oğlakları var.",
+   "161. hane: Hüseyin oğlu Halil Muharrem [?]. Sığırtmaç. Bir çift öküzü, erkek danaları ve bir ineği var. Gelirinin 500’ü “kiracılıktan”dır."
+  ],
+  "ek_html": "<p>161. hanenin mesleği “sığırtmaç”, yani köyün sığırlarını güden çobandır.</p>"
+ },
+ {
+  "id": "sayfa57",
+  "baslik": "Sayfa 57: Değirmenci Mahmud ve köyün toplamı",
+  "kunye": "162. hane.",
+  "harfiyen": [
+   "[162] Değirmenci idüği",
+   "Sene-i sabıkada vergi-i mahsusadan bir senede vermiş olduğu 81",
+   "Mahmud bin Osman ibn Mahmud’un emlak ve hayvanat ve temettuatı",
+   "Karye-i mezbur ahalilerinin kâffe-i temettuatı 159.031",
+   "Karye-i mezburun altmış senesi vergisi 11.379",
+   "[üç mühür] Bende. Bende. Bende."
+  ],
+  "tarih_imza": "Mecmu’undan temettuatı: [162] 15, kiracılıktan [?] temettuatı 550 guruş",
+  "gunumuz": [
+   "162. hane: Mahmud oğlu Osman’ın oğlu Mahmud. Değirmenci. Bir çift öküzü, erkek danaları ve bir ineği var. Gelirinin 550’si “kiracılıktan”dır.",
+   "Köy halkının bütün geliri: 159.031 guruş.",
+   "Köyün [12]60 (1844) yılı vergisi: 11.379 guruş."
+  ],
+  "ek_html": "<p>162. hane defterin son hanesidir. Değirmencinin ve dedesinin adı “Mahmud” olarak açık yazılmıştır. Sayfanın sonunda köyün toplamı ve üç mühür vardır. Ortadaki mühürde “Akdere” sözü seçiliyor, mühürlerin geri kalanı okunamadı. Mühürlerin üstünde “bende” (kulunuz) yazar.</p>"
  }
 ]
