@@ -26,4 +26,4 @@ ul,ol{padding-left:24px}li{margin:4px 0;max-width:74ch}.ref{font-size:14px;line-
 .im{font-family:Georgia,serif;margin-top:-6px}figure+figure{margin-top:10px}h4{margin:16px 0 4px;font-size:15px}summary{cursor:pointer;color:var(--link);padding:6px 0}
 mark{background:none;color:var(--an);font:600 12px system-ui}
 
-.hane td:first-child{min-width:0}.hane td:nth-child(2){min-width:150px}.hane td:nth-child(3){min-width:220px}.hane td:nth-child(n+4){white-space:nowrap;font-variant-numeric:tabular-nums}
+.hane td:first-child{min-width:0}.hane td:nth-child(2){min-width:150px}.hane td:nth-child(3){min-width:200px}.hane td:nth-child(n+4){white-space:nowrap;font-variant-numeric:tabular-nums}

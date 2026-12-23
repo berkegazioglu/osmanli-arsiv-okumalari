@@ -20,20 +20,22 @@ def belge(sira, b):
             f"<h3>Günümüz Türkçesiyle</h3>{paragraflar}{ek}\n")
 
 
-KURUS_TL = 6.61519 / 100 * 5946  # 1 kuruşun altın karşılığı, gram altın 23.12.2026
+ALTIN = 6.61519 / 100  # 1 kuruşun gram altın karşılığı (1844 lirası)
+DUZELTME = 43.94 * 20.67 / 3593.08  # ABD enflasyonu 1845-2026 x ons altın 1845 / ons altın 23.12.2026
 
 
 def hane_tablosu(yol):
-    """haneler.csv dosyasını tabloya çevirir. Eksik okunan ([.]) rakamlar TL'ye çevrilmez."""
-    def tl(s):
+    """haneler.csv dosyasını tabloya çevirir. Eksik okunan ([.]) rakamlar çevrilmez."""
+    def gram(s, carpan):
         s = s.replace(" [?]", "").replace(".", "")
-        return f"{round(int(s) * KURUS_TL / 1000)} bin TL" if s.isdigit() else ""
+        return f"{int(s) * carpan:.1f} g".replace(".", ",") if s.isdigit() else ""
     satir = "".join(
         f'<tr><td>{h["hane"]}</td><td>{isaretle(h["hane_reisi"])}</td><td>{isaretle(h["varlik"])}</td>'
-        + "".join(f"<td>{isaretle(h[a])}</td><td>{tl(h[a])}</td>" for a in ("gelir_kurus", "vergi_kurus")) + "</tr>"
+        + "".join(f"<td>{isaretle(h[a])}</td><td>{gram(h[a], ALTIN)}</td><td>{gram(h[a], ALTIN * DUZELTME)}</td>" for a in ("gelir_kurus", "vergi_kurus")) + "</tr>"
         for h in csv.DictReader(yol.open(encoding="utf-8")))
     return ('<div class="tw"><table class="hane"><thead><tr><th>Hane</th><th>Hane reisi</th><th>Varlık</th><th>Gelir (kuruş)</th>'
-            f"<th>Bugün</th><th>Vergi (kuruş)</th><th>Bugün</th></tr></thead><tbody>{satir}</tbody></table></div>")
+            "<th>Gelir, altın</th><th>Gelir, düzeltilmiş</th><th>Vergi (kuruş)</th><th>Vergi, altın</th><th>Vergi, düzeltilmiş</th>"
+            f"</tr></thead><tbody>{satir}</tbody></table></div>")
 
 
 def sayfa(baslik, ozet, govde):
