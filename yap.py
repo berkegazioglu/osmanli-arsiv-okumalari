@@ -33,9 +33,9 @@ def hane_tablosu(yol):
         f'<tr><td>{h["hane"]}</td><td>{isaretle(h["hane_reisi"])}</td><td>{isaretle(h["varlik"])}</td>'
         + "".join(f"<td>{isaretle(h[a])}</td><td>{gram(h[a], ALTIN)}</td><td>{gram(h[a], ALTIN * DUZELTME)}</td>" for a in ("gelir_kurus", "vergi_kurus")) + "</tr>"
         for h in csv.DictReader(yol.open(encoding="utf-8")))
-    return ('<div class="tw"><table class="hane"><thead><tr><th>Hane</th><th>Hane reisi</th><th>Varlık</th><th>Gelir (kuruş)</th>'
-            "<th>Gelir, altın</th><th>Gelir, düzeltilmiş</th><th>Vergi (kuruş)</th><th>Vergi, altın</th><th>Vergi, düzeltilmiş</th>"
-            f"</tr></thead><tbody>{satir}</tbody></table></div>")
+    return ('<div class="tw"><table class="hane sirala"><thead><tr><th data-sayi>Hane</th><th>Hane reisi</th><th>Varlık</th><th data-sayi>Gelir (kuruş)</th>'
+            "<th data-sayi>Gelir, altın</th><th data-sayi>Gelir, düzeltilmiş</th><th data-sayi>Vergi (kuruş)</th><th data-sayi>Vergi, altın</th><th data-sayi>Vergi, düzeltilmiş</th>"
+            f"</tr></thead><tbody>{satir}</tbody></table></div><script src=\"siralama.js\"></script>")
 
 
 def sayfa(baslik, ozet, govde):

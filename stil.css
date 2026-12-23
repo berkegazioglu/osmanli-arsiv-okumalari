@@ -27,3 +27,8 @@ ul,ol{padding-left:24px}li{margin:4px 0;max-width:74ch}.ref{font-size:14px;line-
 mark{background:none;color:var(--an);font:600 12px system-ui}
 
 .hane td:first-child{min-width:0}.hane td:nth-child(2){min-width:150px}.hane td:nth-child(3){min-width:200px}.hane td:nth-child(n+4){white-space:nowrap;font-variant-numeric:tabular-nums}
+.sirala th{padding:0}.sirala th button{all:unset;box-sizing:border-box;display:block;width:100%;height:100%;padding:8px 24px 8px 10px;cursor:pointer;position:relative}
+.sirala th button:focus-visible{outline:2px solid var(--link);outline-offset:-2px}.sirala th button:hover{color:var(--link)}
+.sirala th button::before,.sirala th button::after{content:"";position:absolute;right:8px;border:4px solid transparent}
+.sirala th button::before{top:calc(50% - 10px);border-bottom:5px solid var(--mut)}.sirala th button::after{top:calc(50% + 1px);border-top:5px solid var(--mut)}
+.sirala th[aria-sort=ascending] button::after,.sirala th[aria-sort=descending] button::before{visibility:hidden}
