@@ -72,7 +72,7 @@
    "5. hane: Ömer oğlu Hüseyin. Çiftçi. İki çift öküzü, bir çift manda öküzü, sağmal mandaları ve inekleri, keçileri ve arı kovanları var.",
    "6. hane: Halil oğlu Mustafa. Çiftçi. Bir çift öküzü, bir ineği ve iki arı kovanı var."
   ],
-  "ek_html": "<p>Şimdiye kadar okunan haneler içinde geliri en yüksek görünen, 5. hanedir.</p>"
+  "ek_html": ""
  },
  {
   "id": "sayfa5",
@@ -188,5 +188,59 @@
    "21. hane: Osman oğlu Kara Ahmed. Çiftçi. Bir çift öküzü, bir ineği ve arı kovanları var."
   ],
   "ek_html": "<p>16. ve 19. haneler aynı aile lakabını taşır. Baba adları da aynı görünür, kardeş olabilirler.</p>"
+ },
+ {
+  "id": "sayfa10",
+  "baslik": "Sayfa 10: Musa, Emir, Mehmed Ali ve Ali",
+  "kunye": "22., 23., 24. ve 25. hane.",
+  "harfiyen": [
+   "[22] Erbab-ı ziraatten idüği",
+   "Sene-i sabıkada vergi-i mahsusadan bir senede vermiş olduğu 73 [?]",
+   "Musa bin Ahmed’in emlak ve hayvanat ve temettuatı",
+   "[23] Erbab-ı ziraatten idüği",
+   "Sene-i sabıkada vergi-i mahsusadan bir senede vermiş olduğu 48",
+   "Emir [?] bin Yusuf’un emlak ve hayvanat ve temettuatı",
+   "[24] Erbab-ı ziraatten idüği",
+   "Sene-i sabıkada vergi-i mahsusadan vermiş olduğu 40",
+   "[...] oğlu Mehmed Ali bin Mustafa’nın emlak ve hayvanat ve temettuatı",
+   "[25] Erbab-ı ziraatten idüği",
+   "Sene-i sabıkada vergi-i mahsusadan bir senede vermiş olduğu 90",
+   "[...] oğlu Ali bin [...] emlak ve hayvanat ve temettuatı"
+  ],
+  "tarih_imza": "Mecmu’undan temettuatı: [22] 485, [23] 980, [24] 499, [25] 1.137 [?] guruş",
+  "gunumuz": [
+   "22. hane: Ahmed oğlu Musa. Çiftçi. Bir çift öküzü ve bir ineği var.",
+   "23. hane: Yusuf oğlu Emir [?]. Çiftçi. Bir çift öküzü, bir mandası ve arı kovanları var.",
+   "24. hane: [...] oğullarından, Mustafa oğlu Mehmed Ali. Çiftçi. Bir çift öküzü ve arı kovanları var.",
+   "25. hane: [...] oğullarından Ali. Baba adının üzeri düzeltilmiş, okunamadı. Çiftçi. Öküzleri ve arı kovanları var."
+  ],
+  "ek_html": "<p>24. ve 25. hanelerin aile lakabı aynıdır, ama okunamadı. Aynı lakap 28. hanede de geçer.</p>"
+ },
+ {
+  "id": "sayfa11",
+  "baslik": "Sayfa 11: Hatip oğulları",
+  "kunye": "26., 27., 28. ve 29. hane.",
+  "harfiyen": [
+   "[26] Erbab-ı ziraatten idüği",
+   "Sene-i sabıkada vergi-i mahsusadan bir senede vermiş olduğu 68",
+   "Hatib oğlu Osman bin Halil’in emlak ve hayvanat ve temettuatı",
+   "[27] Erbab-ı ziraatten idüği",
+   "Sene-i sabıkada vergi-i mahsusadan bir senede vermiş olduğu 77",
+   "Hatib oğlu Hasan bin Mehmed’in [?] emlak ve hayvanat ve temettuatı",
+   "[28] Erbab-ı ziraatten idüği",
+   "Sene-i sabıkada vergi-i mahsusadan bir senede vermiş olduğu 56 [?]",
+   "[...] oğlu Kara Osman bin Ahmed’in emlak ve hayvanat ve temettuatı",
+   "[29] Erbab-ı ziraatten idüği",
+   "Sene-i sabıkada vergi-i mahsusadan bir senede vermiş olduğu 74 [?]",
+   "Hatib oğlu Halil bin Ömer’in emlak ve hayvanat ve temettuatı"
+  ],
+  "tarih_imza": "Mecmu’undan temettuatı: [26] 875, [27] 980, [28] 770 [?], [29] 1.995 [?] guruş",
+  "gunumuz": [
+   "26. hane: Hatip oğullarından, Halil oğlu Osman. Çiftçi. Öküzleri, bir mandası ve bir ineği var.",
+   "27. hane: Hatip oğullarından, Mehmed [?] oğlu Hasan. Çiftçi. Bir çift öküzü ve bir ineği var.",
+   "28. hane: [...] oğullarından, Ahmed oğlu Kara Osman. Çiftçi. Bir çift öküzü, bir mandası ve arı kovanları var.",
+   "29. hane: Hatip oğullarından, Ömer oğlu Halil. Çiftçi. Bir çift öküzü, bir mandası ve arı kovanları var."
+  ],
+  "ek_html": "<p>Bu sayfadaki dört hanenin üçü “Hatip oğlu” lakabını taşır. Baba adları farklıdır, yine de aynı geniş aileden olabilirler.</p>"
  }
 ]
