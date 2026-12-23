@@ -1,5 +1,5 @@
 """dosyalar/ altındaki metinlerden web sayfalarını üretir. Çalıştırma: python3 yap.py (ek paket gerekmez)"""
-import html, json, re
+import csv, html, json, re
 from pathlib import Path
 
 KOK = Path(__file__).parent
@@ -20,6 +20,22 @@ def belge(sira, b):
             f"<h3>Günümüz Türkçesiyle</h3>{paragraflar}{ek}\n")
 
 
+KURUS_TL = 6.61519 / 100 * 5946  # 1 kuruşun altın karşılığı, gram altın 23.12.2026
+
+
+def hane_tablosu(yol):
+    """haneler.csv dosyasını tabloya çevirir. Eksik okunan ([.]) rakamlar TL'ye çevrilmez."""
+    def tl(s):
+        s = s.replace(" [?]", "").replace(".", "")
+        return f"{round(int(s) * KURUS_TL / 1000)} bin TL" if s.isdigit() else ""
+    satir = "".join(
+        f'<tr><td>{h["hane"]}</td><td>{isaretle(h["hane_reisi"])}</td><td>{isaretle(h["varlik"])}</td>'
+        + "".join(f"<td>{isaretle(h[a])}</td><td>{tl(h[a])}</td>" for a in ("gelir_kurus", "vergi_kurus")) + "</tr>"
+        for h in csv.DictReader(yol.open(encoding="utf-8")))
+    return ('<div class="tw"><table class="hane"><thead><tr><th>Hane</th><th>Hane reisi</th><th>Varlık</th><th>Gelir (kuruş)</th>'
+            f"<th>Bugün</th><th>Vergi (kuruş)</th><th>Bugün</th></tr></thead><tbody>{satir}</tbody></table></div>")
+
+
 def sayfa(baslik, ozet, govde):
     b, o = html.escape(baslik), html.escape(ozet)
     return (f'<!DOCTYPE html>\n<html lang="tr"><head><meta charset="utf-8">'
@@ -34,6 +50,8 @@ for klasor in sorted(p for p in (KOK / "dosyalar").iterdir() if p.is_dir()):
     oku = lambda ad: (klasor / ad).read_text(encoding="utf-8")
     k, belgeler = json.loads(oku("kunye.json")), json.loads(oku("belgeler.json"))
     govde = oku("sayfa.html").replace("<!--BELGELER-->", "".join(belge(i, b) for i, b in enumerate(belgeler, 1)))
+    if (klasor / "haneler.csv").exists():
+        govde = govde.replace("<!--HANELER-->", hane_tablosu(klasor / "haneler.csv"))
     toc = "".join(f'<li><a href="#{a}">{re.sub(r"^[0-9]+[.] ", "", b)}</a></li>'
                   for a, b in re.findall(r'<h2 id="([^"]+)">(.*?)</h2>', govde))
     govde = govde.replace("<!--TOC-->", f"<nav aria-label=İçindekiler><b>İçindekiler</b><ol>{toc}</ol></nav>")
