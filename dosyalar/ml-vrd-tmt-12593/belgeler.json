@@ -514,7 +514,7 @@
    "Deli Mahmud [?] oğlu Molla Ahmed bin Mehmed’in emlak ve hayvanat ve temettuatı",
    "[66] Erbab-ı ziraatten idüği",
    "Sene-i sabıkada vergi-i mahsusadan bir senede vermiş olduğu 112",
-   "Yapıcı [?] İsa [?] bin Osman’ın emlak ve hayvanat ve temettuatı",
+   "Yapıcı [?] Ali [?] bin Osman’ın emlak ve hayvanat ve temettuatı",
    "[67] Erbab-ı ziraatten idüği",
    "Sene-i sabıkada vergi-i mahsusadan bir senede vermiş olduğu 77",
    "Çotuk [?] Hasan bin Halil’in emlak ve hayvanat ve temettuatı"
@@ -522,7 +522,7 @@
   "tarih_imza": "Mecmu’undan temettuatı: [65] 890, [66] 1.6[.]7, [67] 745 [?] guruş",
   "gunumuz": [
    "65. hane: Deli Mahmud [?] oğullarından, Mehmed oğlu Molla Ahmed. Çiftçi. Kendi tarlasından başka kiraladığı [?] tarla da var. Bir çift öküzü, bir ineği ve koyunları var.",
-   "66. hane: Osman oğlu Yapıcı [?] İsa [?]. Çiftçi. Bir çift öküzü, bir mandası, bir ineği, bir kısrağı, koyunları ve keçileri var.",
+   "66. hane: Osman oğlu Yapıcı [?] Ali [?]. Çiftçi. Bir çift öküzü, bir mandası, bir ineği, bir kısrağı, koyunları ve keçileri var.",
    "67. hane: Halil oğlu Çotuk [?] Hasan. Çiftçi. Bir çift öküzü ve bir ineği var."
   ],
   "ek_html": "<p>65. hanedeki “Mahmud” adının baş harfleri okunuyor, sonu düzgün yazılmamıştır. Molla Ahmed, defterde “Molla” diye yazılan üçüncü kişidir. Öbür ikisi 13. ve 33. hanelerdedir.</p>"
@@ -917,5 +917,51 @@
    "118. hane: Koca Mustafa’nın Hüseyin [?]. Çiftçi. Bir çift öküzü, bir manda ineği, bir ineği, danaları ve koyunları var."
   ],
   "ek_html": "<p>116. hanede “İmam” [?] diye okunan söz kişinin adı ya da görevi olabilir, kesin değildir. 118. hanede iki ad arasında “bin” (oğlu) yazılmamıştır. Hane reisi büyük olasılıkla Koca Mustafa’nın oğlu Hüseyin’dir.</p>"
+ },
+ {
+  "id": "sayfa42",
+  "baslik": "Sayfa 42: Koca Mustafa, Molla Abdullah ve İbrahim",
+  "kunye": "119., 120. ve 121. hane.",
+  "harfiyen": [
+   "[119] Erbab-ı ziraatten idüği",
+   "Sene-i sabıkada vergi-i mahsusadan bir senede vermiş olduğu 50",
+   "Koca Mustafa bin Mustafa’nın bin Hüseyin’in [?] emlak ve hayvanat ve temettuatı",
+   "[120] Erbab-ı ziraatten idüği",
+   "Sene-i sabıkada vergi-i mahsusadan bir senede vermiş olduğu 33",
+   "Molla Abdullah bin Mahmud’un emlak ve hayvanat ve temettuatı",
+   "[121] Erbab-ı ziraatten idüği",
+   "Sene-i sabıkada vergi-i mahsusadan bir senede vermiş olduğu 99",
+   "Deli [?] İbrahim bin Mustafa’nın emlak ve hayvanat ve temettuatı"
+  ],
+  "tarih_imza": "Mecmu’undan temettuatı: [119] 345, [120] 595, [121] 1.477 guruş",
+  "gunumuz": [
+   "119. hane: Hüseyin [?] oğlu Mustafa’nın oğlu Koca Mustafa. Çiftçi. Bir çift öküzü, bir manda ineği, bir danası ve koyunları var.",
+   "120. hane: Mahmud oğlu Molla Abdullah. Çiftçi. Bir çift öküzü, bir ineği ve bir danası var.",
+   "121. hane: Mustafa oğlu Deli [?] İbrahim. Çiftçi. Öküzleri, iki ineği ve koyunları var."
+  ],
+  "ek_html": "<p>120. hanedeki baba adı, defterde Mehmed diye okunan adlardan farklı yazılmıştır: “mim”den sonra bir harf fazladır. Bu yüzden “Mahmud” okundu.</p>"
+ },
+ {
+  "id": "sayfa43",
+  "baslik": "Sayfa 43: Molla Osman, Osman oğlu ve Durmuş",
+  "kunye": "122., 123. ve 124. hane.",
+  "harfiyen": [
+   "[122] Erbab-ı ziraatten idüği",
+   "Sene-i sabıkada vergi-i mahsusadan bir senede vermiş olduğu 117",
+   "Molla Osman bin Ahmed’in emlak ve hayvanat ve temettuatı",
+   "[123] Erbab-ı ziraatten idüği",
+   "Sene-i sabıkada vergi-i mahsusadan bir senede vermiş olduğu 67",
+   "Deli [?] [...] bin Osman’ın emlak ve hayvanat ve temettuatı",
+   "[124] Erbab-ı ziraatten idüği",
+   "Sene-i sabıkada vergi-i mahsusadan bir senede vermiş olduğu 87",
+   "Durmuş bin Mehmed’in emlak ve hayvanat ve temettuatı"
+  ],
+  "tarih_imza": "Mecmu’undan temettuatı: [122] 1.161, [123] 570, [124] 1.1[.]0 guruş",
+  "gunumuz": [
+   "122. hane: Ahmed oğlu Molla Osman. Çiftçi. Öküzleri, bir manda ineği, bir ineği, bir danası ve koyunları var.",
+   "123. hane: Osman oğlu Deli [?] [...]. Çiftçi. Bir çift öküzü ve bir ineği var.",
+   "124. hane: Mehmed oğlu Durmuş. Çiftçi. Bir çift öküzü, danaları, bir manda ineği, bir ineği ve koyunları var."
+  ],
+  "ek_html": "<p>121. ve 123. hanelerdeki lakap aynıdır. 123. hanede kişinin adı okunamadı, Ömer olabilir.</p>"
  }
 ]
