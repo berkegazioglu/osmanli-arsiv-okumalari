@@ -98,6 +98,29 @@
   "ek_html": ""
  },
  {
+  "id": "sayfa6",
+  "baslik": "Sayfa 6: Mestan, Mehmed ve Köse Bekir",
+  "kunye": "10., 11. ve 12. hane.",
+  "harfiyen": [
+   "[10] Erbab-ı ziraatten idüği",
+   "Sene-i sabıkada vergi-i mahsusadan bir senede vermiş olduğu 65 [?]",
+   "Mestan [?] bin Mehmed’in [?] emlak ve hayvanat ve temettuatı",
+   "[11] Erbab-ı ziraatten idüği",
+   "Sene-i sabıkada vergi-i mahsusadan bir senede vermiş olduğu 43 [?]",
+   "Mestan [?] oğlu İsmail’in oğlu Mehmed’in [?] emlak ve hayvanat ve temettuatı",
+   "[12] Erbab-ı ziraatten idüği",
+   "Sene-i sabıkada vergi-i mahsusadan bir senede vermiş olduğu [...]",
+   "Köse Bekir bin Ahmed’in emlak ve hayvanat ve temettuatı"
+  ],
+  "tarih_imza": "Mecmu’undan temettuatı: [10] 555 [?], [11] 927 [?], [12] 1.497 [?] guruş",
+  "gunumuz": [
+   "10. hane: Mehmed [?] oğlu Mestan [?]. Çiftçi. Bir çift öküzü, bir ineği ve arı kovanları var.",
+   "11. hane: Mestan [?] oğullarından İsmail’in oğlu Mehmed [?]. Çiftçi. Bir çift öküzü, bir ineği ve arı kovanları var.",
+   "12. hane: Ahmed oğlu Köse Bekir. Çiftçi. İki çift öküzü, iki ineği ve arı kovanları var."
+  ],
+  "ek_html": "<p>“Mehmed” ile “Mahmud” eski yazıda birbirine çok benzer. 10. ve 11. hanelerde yazılış Mehmed’e daha yakındır, yine de kesin değildir.</p>"
+ },
+ {
   "id": "sayfa7",
   "baslik": "Sayfa 7: Molla Ali, İsmail ve 15. hane",
   "kunye": "13., 14. ve 15. hane.",
