@@ -242,5 +242,55 @@
    "29. hane: Hatip oğullarından, Ömer oğlu Halil. Çiftçi. Bir çift öküzü, bir mandası ve arı kovanları var."
   ],
   "ek_html": "<p>Bu sayfadaki dört hanenin üçü “Hatip oğlu” lakabını taşır. Baba adları farklıdır, yine de aynı geniş aileden olabilirler.</p>"
+ },
+ {
+  "id": "sayfa12",
+  "baslik": "Sayfa 12: İki kardeş hanesi ve Ömer",
+  "kunye": "30., 31. ve 32. hane.",
+  "harfiyen": [
+   "[30] Erbab-ı ziraatten idüği",
+   "Sene-i sabıkada vergi-i mahsusadan bir senede vermiş olduğu 70",
+   "[...] oğlu Halil bin Hasan’ın emlak ve hayvanat ve temettuatı",
+   "[31] Erbab-ı ziraatten idüği",
+   "Sene-i sabıkada vergi-i mahsusadan bir senede vermiş olduğu [...]",
+   "[...] oğlu bin Hasan’ın emlak ve hayvanat ve temettuatı",
+   "[32] Erbab-ı ziraatten idüği",
+   "Sene-i sabıkada vergi-i mahsusadan bir senede vermiş olduğu 102 [?]",
+   "Kul [?] Bekir oğlu Ömer’in emlak ve hayvanat ve temettuatı"
+  ],
+  "tarih_imza": "Mecmu’undan temettuatı: [30] 1.334 [?], [31] 887, [32] 1.093 [?] guruş",
+  "gunumuz": [
+   "30. hane: [...] oğullarından, Hasan oğlu Halil. Çiftçi. Bir çift öküzü, bir mandası, bir ineği ve keçileri var.",
+   "31. hane: [...] oğullarından, Hasan’ın oğlu. Kendi adı yazılmamış. Çiftçi. Bir çift öküzü, bir mandası, bir ineği ve keçileri var.",
+   "32. hane: Kul [?] Bekir oğlu Ömer. Çiftçi. Öküzleri, inekleri ve arı kovanları var."
+  ],
+  "ek_html": "<p>30. ve 31. hanelerin hem aile lakabı hem baba adı aynıdır, kardeş olabilirler. Lakap okunamadı.</p>"
+ },
+ {
+  "id": "sayfa13",
+  "baslik": "Sayfa 13: Hatip oğlu Molla Ali ve üç hane",
+  "kunye": "33., 34., 35. ve 36. hane.",
+  "harfiyen": [
+   "[33] Erbab-ı ziraatten idüği",
+   "Sene-i sabıkada vergi-i mahsusadan bir senede i’ta eylemiş olduğu 97",
+   "Hatib oğlu Molla Ali bin Mehmed’in [?] emlak ve hayvanat ve temettuatı",
+   "[34] Erbab-ı ziraatten idüği",
+   "Sene-i sabıkada vergi-i mahsusadan vermiş olduğu 56",
+   "[...] oğlu Ahmed bin İbrahim’in emlak ve hayvanat ve temettuatı",
+   "[35] Erbab-ı ziraatten idüği",
+   "Sene-i sabıkada vergi-i mahsusadan bir senede vermiş olduğu 46 [?]",
+   "[...] oğlu Süleyman bin İbrahim’in emlak ve hayvanat ve temettuatı",
+   "[36] Erbab-ı ziraatten idüği",
+   "Sene-i sabıkada vergi-i mahsusadan bir senede vermiş olduğu 78",
+   "Deli Hüseyin bin Halil’in emlak ve hayvanat ve temettuatı"
+  ],
+  "tarih_imza": "Mecmu’undan temettuatı: [33] 1.224 [?], [34] 1.013, [35] 950, [36] 855 guruş",
+  "gunumuz": [
+   "33. hane: Hatip oğullarından, Mehmed [?] oğlu Molla Ali. Çiftçi. Bir çift öküzü, inekleri, keçileri, arı kovanları ve bir kısrağı var.",
+   "34. hane: [...] oğullarından, İbrahim oğlu Ahmed. Çiftçi. Bir çift öküzü, bir mandası, bir ineği ve arı kovanları var.",
+   "35. hane: [...] oğullarından, İbrahim oğlu Süleyman. Çiftçi. Bir çift öküzü ve bir ineği var.",
+   "36. hane: Halil oğlu Deli Hüseyin. Çiftçi. Bir çift öküzü, keçileri ve arı kovanları var."
+  ],
+  "ek_html": "<p>Molla Ali, 27. hanedeki Hatip oğlu Hasan’ın kardeşi olabilir, çünkü lakapları ve baba adları aynı görünür. 13. hanedeki Molla Ali’den farklı bir hanedir. 34. ve 35. hanelerin de lakabı ve baba adı aynıdır, lakap okunamadı.</p>"
  }
 ]
