@@ -733,5 +733,51 @@
    "94. hane: Mehmed [?] oğlu Ömer [...]. Çiftçi. Bir çift öküzü, bir ineği, bir malağı (manda yavrusu) ve koyunları var."
   ],
   "ek_html": "<p>94. hanede Ömer’den sonraki söz okunamadı. Baba adı mürekkep lekesi yüzünden kesin değildir.</p>"
+ },
+ {
+  "id": "sayfa34",
+  "baslik": "Sayfa 34: Mehmed oğlu, Tahir ve Osman",
+  "kunye": "95., 96. ve 97. hane.",
+  "harfiyen": [
+   "[95] Erbab-ı ziraatten idüği",
+   "Sene-i sabıkada vergi-i mahsusadan bir senede vermiş olduğu 55",
+   "[...] bin Mehmed’in emlak ve hayvanat ve temettuatı",
+   "[96] Erbab-ı ziraatten idüği",
+   "Sene-i sabıkada vergi-i mahsusadan bir senede vermiş olduğu 41",
+   "[...] Tahir bin İbrahim’in emlak ve hayvanat ve temettuatı",
+   "[97] Erbab-ı ziraatten idüği",
+   "Sene-i sabıkada vergi-i mahsusadan bir senede vermiş olduğu 46 [?]",
+   "Ataç [?] Osman’ın emlak ve hayvanat ve temettuatı"
+  ],
+  "tarih_imza": "Mecmu’undan temettuatı: [95] 631, [96] [.]92, [97] 384 guruş",
+  "gunumuz": [
+   "95. hane: Mehmed oğlu [...]. Çiftçi. Kendi tarlasından başka 8 dönüm kiralık tarlası da var. Bir çift öküzü, bir manda ineği ve koyunları var.",
+   "96. hane: [...] Tahir, İbrahim oğlu. Çiftçi. Bir çift öküzü, bir ineği ve koyunları var.",
+   "97. hane: Ataç [?] Osman. Baba adı yazılmamış. Çiftçi. Bir çift öküzü ve koyunları var."
+  ],
+  "ek_html": "<p>95. hanede kişinin adı okunamadı, baba adı Mehmed’dir. Satır, sayfanın kenarına sıkışık yazılmıştır.</p>"
+ },
+ {
+  "id": "sayfa35",
+  "baslik": "Sayfa 35: Abdullah, Abdurrahman ve Ali",
+  "kunye": "98., 99. ve 100. hane.",
+  "harfiyen": [
+   "[98] Erbab-ı ziraatten idüği",
+   "Sene-i sabıkada vergi-i mahsusadan bir senede vermiş olduğu 56",
+   "Cevlan [?] Abdullah bin Hasan’ın emlak ve hayvanat ve temettuatı",
+   "[99] Erbab-ı ziraatten idüği",
+   "Sene-i sabıkada vergi-i mahsusadan bir senede itâ eylemiş olduğu 61",
+   "[...] Abdurrahman bin Osman’ın emlak ve hayvanat ve temettuatı",
+   "[100] Erbab-ı ziraatten idüği",
+   "Sene-i sabıkada vergi-i mahsusadan bir senede vermiş olduğu 190",
+   "[...] Ali [?] bin İbrahim’in emlak ve hayvanat ve temettuatı"
+  ],
+  "tarih_imza": "Mecmu’undan temettuatı: [98] 95[.], [99] 1.294, [100] 1.[.]44 guruş",
+  "gunumuz": [
+   "98. hane: Cevlan [?] Abdullah, Hasan oğlu. Çiftçi. Kiralık tarlası da var. Bir çift öküzü, bir manda ineği, bir ineği, bir danası ve koyunları var.",
+   "99. hane: [...] Abdurrahman, Osman oğlu. Çiftçi. Bir çift manda öküzü, bir çift kara sığır öküzü, bir manda ineği, bir malağı (manda yavrusu) ve koyunları var.",
+   "100. hane: [...] Ali [?], İbrahim oğlu. Çiftçi. İki çift öküzü, iki manda ineği, bir ineği, danaları, bir kısrağı, koyunları, keçileri ve oğlakları var."
+  ],
+  "ek_html": "<p>100. hanenin 190 guruşluk vergisi, buraya kadar okunabilen vergilerin en yükseğidir. 99. hanede “vermiş” yerine aynı anlama gelen “itâ eylemiş” yazılmıştır.</p>"
  }
 ]
