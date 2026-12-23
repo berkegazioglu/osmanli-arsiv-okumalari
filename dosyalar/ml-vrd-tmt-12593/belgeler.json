@@ -292,5 +292,55 @@
    "36. hane: Halil oğlu Deli Hüseyin. Çiftçi. Bir çift öküzü, keçileri ve arı kovanları var."
   ],
   "ek_html": "<p>Molla Ali, 27. hanedeki Hatip oğlu Hasan’ın kardeşi olabilir, çünkü lakapları ve baba adları aynı görünür. 13. hanedeki Molla Ali’den farklı bir hanedir. 34. ve 35. hanelerin de lakabı ve baba adı aynıdır, lakap okunamadı.</p>"
+ },
+ {
+  "id": "sayfa14",
+  "baslik": "Sayfa 14: Mestan ve Uzun Abdullah",
+  "kunye": "37., 38. ve 39. hane.",
+  "harfiyen": [
+   "[37] Erbab-ı ziraatten idüği",
+   "Sene-i sabıkada vergi-i mahsusadan bir senede vermiş olduğu 148 [?]",
+   "Mestan [?] bin Ömer’in emlak ve hayvanat ve temettuatı",
+   "[38] Erbab-ı ziraatten idüği",
+   "Sene-i sabıkada vergi-i mahsusadan bir senede vermiş olduğu 108",
+   "Uzun Abdullah bin İbrahim’in emlak ve hayvanat ve temettuatı",
+   "[39] Erbab-ı ziraatten idüği",
+   "Sene-i sabıkada vergi-i mahsusadan bir senede vermiş olduğu 89",
+   "Uzun Abdullah Mehmed bin Mustafa’nın emlak ve hayvanat ve temettuatı"
+  ],
+  "tarih_imza": "Mecmu’undan temettuatı: [37] 1.759 [?], [38] 1.768, [39] 1.388 [?] guruş",
+  "gunumuz": [
+   "37. hane: Ömer oğlu Mestan [?]. Çiftçi. Öküzleri, bir mandası, inekleri, bir kısrağı ve arı kovanları var.",
+   "38. hane: İbrahim oğlu Uzun Abdullah. Çiftçi. Bir değirmende yarım hissesi, öküzleri, mandaları, bir ineği, bir kısrağı ve arı kovanları var.",
+   "39. hane: Mustafa oğlu “Uzun Abdullah” Mehmed. Çiftçi. Öküzleri, bir mandası, inekleri, keçileri ve arı kovanları var."
+  ],
+  "ek_html": "<p>39. hanede “Uzun Abdullah” sözü Mehmed’in aile lakabı gibi kullanılmış olabilir. 3. hanedeki Kara Osman oğlu İbrahim’in de bir değirmende yarım hissesi vardı, ama aynı değirmen olup olmadığı yazmıyor.</p>"
+ },
+ {
+  "id": "sayfa15",
+  "baslik": "Sayfa 15: Kızılcıklı Hamza, Çakmak Halil ve bir hacı",
+  "kunye": "40., 41., 42. ve 43. hane.",
+  "harfiyen": [
+   "[40] Erbab-ı ziraatten idüği",
+   "Sene-i sabıkada vergi-i mahsusadan bir senede vermiş olduğu 90",
+   "Kızılcıklı [?] Hamza bin Halil’in emlak ve hayvanat ve temettuatı",
+   "[41] Erbab-ı ziraatten idüği",
+   "Sene-i sabıkada vergi-i mahsusadan i’ta eylemiş olduğu 53",
+   "Kızılcıklı [?] Halil bin Hamza’nın [?] emlak ve hayvanat ve temettuatı",
+   "[42] Erbab-ı ziraatten idüği",
+   "Sene-i sabıkada vergi-i mahsusadan bir senede vermiş olduğu 79",
+   "Çakmak [?] Halil bin Ömer’in emlak ve hayvanat ve temettuatı",
+   "[43] Erbab-ı ziraatten idüği",
+   "Sene-i sabıkada vergi-i mahsusadan vermiş olduğu 68",
+   "El-Hac [...] bin Ali’nin emlak ve hayvanat ve temettuatı"
+  ],
+  "tarih_imza": "Mecmu’undan temettuatı: [40] 1.390, [41] 609, [42] 1.030, [43] 810 guruş",
+  "gunumuz": [
+   "40. hane: Halil oğlu Kızılcıklı [?] Hamza. Çiftçi. Bir çift öküzü, bir ineği ve arı kovanları var.",
+   "41. hane: Hamza [?] oğlu Kızılcıklı [?] Halil. Çiftçi. Bir çift öküzü, bir ineği ve arı kovanları var.",
+   "42. hane: Ömer oğlu Çakmak [?] Halil. Çiftçi. Bir çift öküzü, bir ineği ve arı kovanları var.",
+   "43. hane: Ali oğlu Hacı [...]. Çiftçi. Bir çift öküzü, bir mandası, bir ineği, bir kısrağı, keçileri ve arı kovanları var."
+  ],
+  "ek_html": "<p>41. hanedeki Halil, 40. hanedeki Hamza’nın oğlu olabilir. Böyleyse dedesinin adını taşıyor. “Kızılcıklı” okuması doğruysa, aile Kızılcık adlı bir yerden gelmiş olabilir. 43. hanenin reisi, okunan haneler içinde hacı unvanını taşıyan ilk kişidir.</p>"
  }
 ]
