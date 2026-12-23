@@ -44,6 +44,6 @@ for klasor in sorted(p for p in (KOK / "dosyalar").iterdir() if p.is_dir()):
     print(klasor.name, len(belgeler), "belge")
 
 giris = (f"<h1>{AD}</h1><p>El yazısı Osmanlı Arşivi belgelerinin satır satır Latin harflerine aktarılmış metinleri "
-         "ve günümüz Türkçesiyle çevirileri. Okumalar yapay zekâ yardımıyla yapılmıştır ve uzman onayından geçmemiştir. "
+         "ve günümüz Türkçesiyle çevirileri. Okumalar yapay zekâ yardımıyla yapılmıştır, günümüz Türkçesi çeviriler uzman onayından geçmemiştir. "
          "Emin olunmayan yerler <mark>[?]</mark> ile işaretlidir.</p>\n")
 (KOK / "index.html").write_text(sayfa(AD, "Osmanlı Arşivi belgelerinin harfiyen metinleri ve günümüz Türkçesi.", giris + liste), encoding="utf-8")

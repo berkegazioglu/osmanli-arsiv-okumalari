@@ -8,11 +8,13 @@ El yazısı Osmanlı Arşivi belgelerinin **satır satır Latin harflerine aktar
 
 ## Okumalar ne kadar güvenilir?
 
-- Okumalar **yapay zekâ yardımıyla** yapıldı, **uzman onayından geçmedi**. Akademik veya resmî kullanımdan önce aslıyla karşılaştırın.
+- Okumalar **yapay zekâ yardımıyla** yapıldı. DH.KMS. 2/29’daki 13 belgeden 10’u, uzmanların 2009’da yayımladığı metinle karşılaştırılıp düzeltildi. **Günümüz Türkçesi çeviriler uzman onayından geçmedi**. Akademik veya resmî kullanımdan önce aslıyla karşılaştırın.
 - `[?]` okumanın kesin olmadığını, `[...]` okunamayan veya elde olmayan yeri gösterir.
 - Belgeler dönemin tarafsız tutanağı değildir. DH.KMS. 2/29 olayları Osmanlı makamlarının ve kaçan köylülerin ağzından anlatır. Bulgar hükümeti bu iddiaları reddetmiştir, bu cevap da dosyada yer alır. Metinler tarih araştırması için sunulur, bugünkü hiçbir halkı suçlamak için değil.
 
-## Karşılaştırma için yayımlanmış kaynak
+## Karşılaştırma için yayımlanmış kaynaklar
+
+*[Osmanlı Belgelerinde Batı Trakya](https://www.devletarsivleri.gov.tr/cdn?fileId=133)*, Başbakanlık Devlet Arşivleri Genel Müdürlüğü, Yayın Nu: 107, İstanbul 2009, s. 64-81. DH.KMS. 2/29'daki 10 belgenin Latin harfli metni (kitapta "DH. KMS, 2-1/29").
 
 *[Osmanlı Belgelerinde Balkan Savaşları II](https://www.devletarsivleri.gov.tr/cdn?fileId=154)*, Başbakanlık Devlet Arşivleri Genel Müdürlüğü, Yayın Nu: 128, İstanbul 2013, s. 274-275 (DH.KMS. 1/35). İstanbul Muhafızı Ahmed Cemal ile Bulgar General Toşev'in aynı günlerdeki telgraflarını içerir.
 
