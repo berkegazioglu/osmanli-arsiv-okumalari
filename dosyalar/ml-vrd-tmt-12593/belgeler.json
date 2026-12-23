@@ -388,5 +388,51 @@
    "49. hane: Ketan [?] ailesinden, Mehmed [?] oğlu Mustafa. Çiftçi. Bir çift öküzü, bir ineği, keçileri ve arı kovanları var."
   ],
   "ek_html": "<p>44-49. hanelerin altısı da aynı lakapla yazılmıştır. Lakabın okunuşu kesin değildir.</p>"
+ },
+ {
+  "id": "sayfa18",
+  "baslik": "Sayfa 18: Mestan, İsmail ve Osman",
+  "kunye": "50., 51. ve 52. hane.",
+  "harfiyen": [
+   "[50] Erbab-ı ziraatten idüği",
+   "Sene-i sabıkada vergi-i mahsusadan bir senede vermiş olduğu 104",
+   "Mestan [?] bin Kara Halil’in emlak ve hayvanat ve temettuatı",
+   "[51] Erbab-ı ziraatten idüği",
+   "Sene-i sabıkada vergi-i mahsusadan bir senede vermiş olduğu 60",
+   "Koç [?] İsmail bin Hasan’ın emlak ve hayvanat ve temettuatı",
+   "[52] Erbab-ı ziraatten idüği",
+   "Sene-i sabıkada vergi-i mahsusadan bir senede vermiş olduğu 114",
+   "Ketan [?] Osman [?] bin İdris’in emlak ve hayvanat ve temettuatı"
+  ],
+  "tarih_imza": "Mecmu’undan temettuatı: [50] 1.377, [51] [...], [52] 1.293 [?] guruş",
+  "gunumuz": [
+   "50. hane: Kara Halil oğlu Mestan [?]. Çiftçi. Öküzleri, bir ineği, bir kısrağı ve arı kovanları var.",
+   "51. hane: Hasan oğlu Koç [?] İsmail. Çiftçi. Bir değirmende yarım hissesi, bir çift öküzü, mandaları ve arı kovanları var.",
+   "52. hane: Ketan [?] ailesinden, İdris oğlu Osman [?]. Çiftçi. Bir çift öküzü, bir mandası, bir ineği, keçileri ve arı kovanları var."
+  ],
+  "ek_html": "<p>52. hanedeki Osman, 48. hanedeki Ahmed’in kardeşi olabilir, çünkü lakapları ve baba adları aynıdır. 51. hane, değirmende yarım hissesi olan üçüncü hanedir. Öbür ikisi 3. ve 38. hanelerdir.</p>"
+ },
+ {
+  "id": "sayfa19",
+  "baslik": "Sayfa 19: Mustafa ve iki kethüda hanesi",
+  "kunye": "53., 54. ve 55. hane.",
+  "harfiyen": [
+   "[53] Erbab-ı ziraatten idüği",
+   "Sene-i sabıkada vergi-i mahsusadan bir senede vermiş olduğu 56",
+   "Kaşık [?] Mustafa bin Hüseyin’in emlak ve hayvanat ve temettuatı",
+   "[54] Erbab-ı ziraatten idüği",
+   "Sene-i sabıkada vergi-i mahsusadan bir senede vermiş olduğu 94",
+   "Kethüda bin Hüseyin’in emlak ve hayvanat ve temettuatı",
+   "[55] Erbab-ı ziraatten idüği",
+   "Sene-i sabıkada vergi-i mahsusadan bir senede vermiş olduğu 48",
+   "Kethüda Hasan bin Hüseyin’in emlak ve hayvanat ve temettuatı"
+  ],
+  "tarih_imza": "Mecmu’undan temettuatı: [53] 750 [?], [54] 1.200, [55] 943 guruş",
+  "gunumuz": [
+   "53. hane: Hüseyin oğlu Kaşık [?] Mustafa. Çiftçi. Bir çift öküzü, bir mandası, bir ineği ve arı kovanları var.",
+   "54. hane: Hüseyin oğlu Kethüda. Kendi adı yazılmamış. Çiftçi. Bir çift öküzü, mandaları ve arı kovanları var.",
+   "55. hane: Hüseyin oğlu Kethüda Hasan. Çiftçi. Bir çift öküzü, bir mandası ve arı kovanları var."
+  ],
+  "ek_html": "<p>Kethüda, köyün işlerini yürüten kişiye denirdi, halk arasında “kâhya” olarak da geçer. Burada görev mi, aile lakabı mı olduğu yazmıyor. 54. ve 55. haneler kardeş olabilir.</p>"
  }
 ]
