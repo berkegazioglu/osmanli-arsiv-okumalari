@@ -871,5 +871,51 @@
    "112. hane: Mustafa oğlu Süleyman [...]. Çiftçi. İki çift öküzü, iki ineği ve koyunları var."
   ],
   "ek_html": "<p>110. ve 111. hanelerde aynı ad art arda iki kez yazılmıştır, ama hane numaraları, vergiler ve mallar farklıdır. 111. hanede baba adının son harfleri açık değildir. 112. hanede Süleyman’dan sonraki söz, 94. hanede Ömer’den sonra gelen ve okunamayan söze benziyor.</p>"
+ },
+ {
+  "id": "sayfa40",
+  "baslik": "Sayfa 40: Molla Mehmed ve Kara ailesi",
+  "kunye": "113., 114. ve 115. hane.",
+  "harfiyen": [
+   "[113] Erbab-ı ziraatten idüği",
+   "Sene-i sabıkada vergi-i mahsusadan bir senede vermiş olduğu 66",
+   "Molla Mehmed bin Osman’ın emlak ve hayvanat ve temettuatı",
+   "[114] Erbab-ı ziraatten idüği",
+   "Sene-i sabıkada vergi-i mahsusadan bir senede vermiş olduğu 38 [?]",
+   "Kara bin Hasan’ın emlak ve hayvanat ve temettuatı",
+   "[115] Erbab-ı ziraatten idüği",
+   "Sene-i sabıkada vergi-i mahsusadan bir senede vermiş olduğu 48 [?]",
+   "Kara Ali bin Hüseyin’in emlak ve hayvanat ve temettuatı"
+  ],
+  "tarih_imza": "Mecmu’undan temettuatı: [113] 1.098, [114] 629, [115] 1.052 guruş",
+  "gunumuz": [
+   "113. hane: Osman oğlu Molla Mehmed. Çiftçi. Bir çift öküzü, bir manda ineği, bir ineği, bir danası, bir malağı (manda yavrusu) ve koyunları var.",
+   "114. hane: Hasan oğlu Kara. Lakaptan sonra ad yazılmamış. Çiftçi. Bir çift öküzü ve koyunları var.",
+   "115. hane: Hüseyin oğlu Kara Ali. Çiftçi. Bir çift öküzü, bir ineği ve koyunları var."
+  ],
+  "ek_html": "<p>113. hanedeki “Molla” sözü dinî eğitim görmüş kişiler için kullanılırdı. 115. hanede vergi rakamının üzerinde mürekkep vardır, 48 olması kesin değildir.</p>"
+ },
+ {
+  "id": "sayfa41",
+  "baslik": "Sayfa 41: Yusuf oğlu, Koca Osman ve Koca Mustafa",
+  "kunye": "116., 117. ve 118. hane.",
+  "harfiyen": [
+   "[116] Erbab-ı ziraatten idüği",
+   "Sene-i sabıkada vergi-i mahsusadan bir senede vermiş olduğu 43",
+   "Hızır [?] İmam [?] bin Yusuf’un emlak ve hayvanat ve temettuatı",
+   "[117] Erbab-ı ziraatten idüği",
+   "Sene-i sabıkada vergi-i mahsusadan bir senede vermiş olduğu 89",
+   "Koca Osman bin Halil’in emlak ve hayvanat ve temettuatı",
+   "[118] Erbab-ı ziraatten idüği",
+   "Sene-i sabıkada vergi-i mahsusadan bir senede vermiş olduğu 113",
+   "Koca Mustafa’nın Hüseyin’in emlak ve hayvanat ve temettuatı"
+  ],
+  "tarih_imza": "Mecmu’undan temettuatı: [116] 478, [117] 1.058, [118] 1.355 guruş",
+  "gunumuz": [
+   "116. hane: Hızır [?] ailesinden, Yusuf oğlu İmam [?]. Çiftçi. Bir çift öküzü, bir ineği ve koyunları var.",
+   "117. hane: Halil oğlu Koca Osman. Çiftçi. Bir çift manda öküzü, bir çift öküzü, bir düvesi ve koyunları var.",
+   "118. hane: Koca Mustafa’nın Hüseyin [?]. Çiftçi. Bir çift öküzü, bir manda ineği, bir ineği, danaları ve koyunları var."
+  ],
+  "ek_html": "<p>116. hanede “İmam” [?] diye okunan söz kişinin adı ya da görevi olabilir, kesin değildir. 118. hanede iki ad arasında “bin” (oğlu) yazılmamıştır. Hane reisi büyük olasılıkla Koca Mustafa’nın oğlu Hüseyin’dir.</p>"
  }
 ]
