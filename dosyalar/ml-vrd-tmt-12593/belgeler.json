@@ -641,5 +641,51 @@
    "82. hane: Hüseyin oğlu Bekir. Çiftçi. Bir mandası, bir ineği, bir kısrağı ve koyunları var."
   ],
   "ek_html": "<p>82. hanede “sene-i sabıkada” (geçen yıl) sözü iki kez yazılmıştır.</p>"
+ },
+ {
+  "id": "sayfa30",
+  "baslik": "Sayfa 30: Yakub, Köse Turhan ve Yahya",
+  "kunye": "83., 84. ve 85. hane.",
+  "harfiyen": [
+   "[83] Erbab-ı ziraatten idüği",
+   "Sene-i sabıkada vergi-i mahsusadan bir senede vermiş olduğu 52",
+   "Kurtul [?] bin Yakub bin İbrahim’in emlak ve hayvanat ve temettuatı",
+   "[84] Erbab-ı ziraatten idüği",
+   "Sene-i sabıkada vergi-i mahsusadan bir senede vermiş olduğu 53",
+   "Köse Turhan bin Ali’nin [?] emlak ve hayvanat ve temettuatı",
+   "[85] Erbab-ı ziraatten idüği",
+   "Sene-i sabıkada vergi-i mahsusadan bir senede vermiş olduğu 85",
+   "Köse bin Yahya bin [...] emlak ve hayvanat ve temettuatı"
+  ],
+  "tarih_imza": "Mecmu’undan temettuatı: [83] 1.041, [84] 979, [85] 1.53[.] guruş",
+  "gunumuz": [
+   "83. hane: Kurtul [?] ailesinden, İbrahim oğlu Yakub. Çiftçi. Bir çift öküzü, bir ineği ve koyunları var.",
+   "84. hane: Ali [?] oğlu Köse Turhan. Çiftçi. Bir çift öküzü, bir ineği ve koyunları var.",
+   "85. hane: Köse ailesinden, [...] oğlu Yahya. Çiftçi. Bir çift öküzü, bir ineği ve koyunları var."
+  ],
+  "ek_html": "<p>83. hane, defterde “Kurtul” [?] lakabını taşıyan beşinci hanedir. Öbürleri 59, 60, 63 ve 64. hanelerdir.</p>"
+ },
+ {
+  "id": "sayfa31",
+  "baslik": "Sayfa 31: Kara Hasan ailesi ve Mustafa",
+  "kunye": "86., 87. ve 88. hane.",
+  "harfiyen": [
+   "[86] Erbab-ı ziraatten idüği",
+   "Sene-i sabıkada vergi-i mahsusadan bir senede vermiş olduğu 57",
+   "Kara Hasan bin Yunus ibn Ömer’in emlak ve hayvanat ve temettuatı",
+   "[87] Erbab-ı ziraatten idüği",
+   "Sene-i sabıkada vergi-i mahsusadan bir senede vermiş olduğu 50",
+   "Kara Hasan bin Süleyman ibn Ömer’in emlak ve hayvanat ve temettuatı",
+   "[88] Erbab-ı ziraatten idüği",
+   "Sene-i sabıkada vergi-i mahsusadan bir senede vermiş olduğu 60",
+   "[...] Mustafa bin Ömer’in emlak ve hayvanat ve temettuatı"
+  ],
+  "tarih_imza": "Mecmu’undan temettuatı: [86] 1.219 [?], [87] 590, [88] 934 guruş",
+  "gunumuz": [
+   "86. hane: Kara Hasan ailesinden, Ömer oğlu Yunus. Çiftçi. Bir çift öküzü, bir mandası, bir ineği ve koyunları var.",
+   "87. hane: Kara Hasan ailesinden, Ömer oğlu Süleyman. Çiftçi. Bir çift öküzü ve koyunları var.",
+   "88. hane: [...] Mustafa, Ömer oğlu. Çiftçi. Bir çift öküzü, inekleri, bir kısrağı ve koyunları var."
+  ],
+  "ek_html": "<p>86. ve 87. hanelerde “Kara Hasan” aile adı gibi anlaşılmıştır. İkisi kardeş olabilir. Satırlar, hane reisinin adı Kara Hasan olacak biçimde de okunabilir.</p>"
  }
 ]
