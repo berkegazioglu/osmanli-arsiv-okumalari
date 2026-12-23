@@ -7,6 +7,7 @@ El yazısı Osmanlı Arşivi belgelerinin **satır satır Latin harflerine aktar
 | [DH.KMS. 2/29](dosyalar/dh-kms-2-29/belgeler.json) | Batı Trakya'da Müslüman ve Rum köylülere yapılanlar, göç, Bulgar hükümetinin yalanlaması | 26 Ekim – 14 Aralık 1913 | 13 |
 | [DH.MKT. 677/30](dosyalar/dh-mkt-677-30/belgeler.json) | Malkara Kavakçeşme'de göçmenlere bırakılan arazi (yalnızca kalem notu okundu) | 1899 – 1903 | 1 |
 | [DH.MKT. 2280/79](dosyalar/dh-mkt-2280-79/belgeler.json) | Alay Bey Çiftliği'nden Kavakçeşme göçmenlerine toprak | Aralık 1899 | 1 |
+| [DH.MKT. 1520/18](dosyalar/dh-mkt-1520-18/belgeler.json) | Malkara Dereköy'deki Şumnu göçmenleri | Temmuz 1888 | 1 |
 
 ## Okumalar ne kadar güvenilir?
 
