@@ -9,7 +9,7 @@ El yazısı Osmanlı Arşivi belgelerinin **satır satır Latin harflerine aktar
 | [DH.MKT. 2280/79](dosyalar/dh-mkt-2280-79/belgeler.json) | Alay Bey Çiftliği'nden Kavakçeşme göçmenlerine toprak | Aralık 1899 | 1 |
 | [DH.MKT. 1520/18](dosyalar/dh-mkt-1520-18/belgeler.json) | Malkara Dereköy'deki Şumnu göçmenleri | Temmuz 1888 | 1 |
 | [HR.SFR.04. 756/100](dosyalar/hr-sfr-04-756-100/belgeler.json) | Pasaportsuz göç eden Şumnulu Hayri | Mayıs 1897 | 1 |
-| [ML.VRD.TMT.d. 12593](dosyalar/ml-vrd-tmt-12593/belgeler.json) | Şumnu'nun Akdere köyü, gelir defteri (okuma sürüyor) | 1845 | 47 |
+| [ML.VRD.TMT.d. 12593](dosyalar/ml-vrd-tmt-12593/belgeler.json) | Şumnu'nun Akdere köyü, gelir defteri (okuma sürüyor) | 1845 | 49 |
 
 ## Okumalar ne kadar güvenilir?
 
