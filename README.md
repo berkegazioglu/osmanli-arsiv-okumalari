@@ -5,6 +5,7 @@ El yazısı Osmanlı Arşivi belgelerinin **satır satır Latin harflerine aktar
 | Dosya | Konu | Tarih | Belge |
 |---|---|---|---|
 | [DH.KMS. 2/29](dosyalar/dh-kms-2-29/belgeler.json) | Batı Trakya'da Müslüman ve Rum köylülere yapılanlar, göç, Bulgar hükümetinin yalanlaması | 26 Ekim – 14 Aralık 1913 | 13 |
+| [DH.MKT. 677/30](dosyalar/dh-mkt-677-30/belgeler.json) | Malkara Kavakçeşme'de göçmenlere bırakılan arazi (yalnızca kalem notu okundu) | 1899 – 1903 | 1 |
 
 ## Okumalar ne kadar güvenilir?
 
@@ -34,4 +35,4 @@ python3 yap.py
 
 ## Lisans
 
-Kod [MIT](LICENSE), çeviriler ve açıklamalar [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.tr) ile sunulur. Belgelerin asılları bu lisansın kapsamında değildir. Kaynak gösterimi: Osmanlı Arşivi (BOA), DH.KMS. 2/29.
+Kod [MIT](LICENSE), çeviriler ve açıklamalar [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.tr) ile sunulur. Belgelerin asılları bu lisansın kapsamında değildir. Kaynak gösterimi: Osmanlı Arşivi (BOA) ve belgenin kodu, örneğin DH.KMS. 2/29.
