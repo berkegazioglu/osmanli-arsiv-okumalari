@@ -764,7 +764,7 @@
   "harfiyen": [
    "[98] Erbab-ı ziraatten idüği",
    "Sene-i sabıkada vergi-i mahsusadan bir senede vermiş olduğu 56",
-   "Cevlan [?] Abdullah bin Hasan’ın emlak ve hayvanat ve temettuatı",
+   "Çolak [?] Abdullah bin Hasan’ın emlak ve hayvanat ve temettuatı",
    "[99] Erbab-ı ziraatten idüği",
    "Sene-i sabıkada vergi-i mahsusadan bir senede itâ eylemiş olduğu 61",
    "[...] Abdurrahman bin Osman’ın emlak ve hayvanat ve temettuatı",
@@ -774,10 +774,56 @@
   ],
   "tarih_imza": "Mecmu’undan temettuatı: [98] 95[.], [99] 1.294, [100] 1.[.]44 guruş",
   "gunumuz": [
-   "98. hane: Cevlan [?] Abdullah, Hasan oğlu. Çiftçi. Kiralık tarlası da var. Bir çift öküzü, bir manda ineği, bir ineği, bir danası ve koyunları var.",
+   "98. hane: Çolak [?] Abdullah, Hasan oğlu. Çiftçi. Kiralık tarlası da var. Bir çift öküzü, bir manda ineği, bir ineği, bir danası ve koyunları var.",
    "99. hane: [...] Abdurrahman, Osman oğlu. Çiftçi. Bir çift manda öküzü, bir çift kara sığır öküzü, bir manda ineği, bir malağı (manda yavrusu) ve koyunları var.",
    "100. hane: [...] Ali [?], İbrahim oğlu. Çiftçi. İki çift öküzü, iki manda ineği, bir ineği, danaları, bir kısrağı, koyunları, keçileri ve oğlakları var."
   ],
   "ek_html": "<p>100. hanenin 190 guruşluk vergisi, buraya kadar okunabilen vergilerin en yükseğidir. 99. hanede “vermiş” yerine aynı anlama gelen “itâ eylemiş” yazılmıştır.</p>"
+ },
+ {
+  "id": "sayfa36",
+  "baslik": "Sayfa 36: Bekir Ahmed, Hacı Yunus ve Çolak Halil",
+  "kunye": "101., 102. ve 103. hane.",
+  "harfiyen": [
+   "[101] Erbab-ı ziraatten idüği",
+   "Sene-i sabıkada vergi-i mahsusadan bir senede vermiş olduğu 50",
+   "Bekir Ahmed bin Mustafa’nın emlak ve hayvanat ve temettuatı",
+   "[102] Erbab-ı ziraatten idüği",
+   "Sene-i sabıkada vergi-i mahsusadan bir senede vermiş olduğu 60",
+   "Elhac Yunus bin Osman’ın emlak ve hayvanat ve temettuatı",
+   "[103] Erbab-ı ziraatten idüği",
+   "Sene-i sabıkada vergi-i mahsusadan bir senede vermiş olduğu 61",
+   "Çolak [?] Halil bin Hasan’ın emlak ve hayvanat ve temettuatı"
+  ],
+  "tarih_imza": "Mecmu’undan temettuatı: [101] 1.015, [102] 1.105, [103] 879 guruş",
+  "gunumuz": [
+   "101. hane: Mustafa oğlu Bekir Ahmed. Çiftçi. Bir çift öküzü, bir danası ve koyunları var.",
+   "102. hane: Osman oğlu Hacı Yunus. Çiftçi. Bir çift öküzü, bir manda ineği, bir ineği ve bir malağı (manda yavrusu) var.",
+   "103. hane: Çolak [?] Halil, Hasan oğlu. Çiftçi. Bir çift öküzü, bir manda ineği ve koyunları var."
+  ],
+  "ek_html": "<p>103. hanenin lakabı 98. hanedekiyle aynı görünüyor. İkisinin de babası Hasan’dır, kardeş olabilirler. 98. hanedeki lakap önce “Cevlan” diye okunmuştu, bu karşılaştırmayla “Çolak” olarak düzeltildi.</p>"
+ },
+ {
+  "id": "sayfa37",
+  "baslik": "Sayfa 37: Koca Mehmed, Gedik Mehmed ve Hamza",
+  "kunye": "104., 105. ve 106. hane.",
+  "harfiyen": [
+   "[104] Erbab-ı ziraatten idüği",
+   "Sene-i sabıkada vergi-i mahsusadan bir senede itâ eylemiş olduğu 56",
+   "Koca Mehmed bin Mehmed’in emlak ve hayvanat ve temettuatı",
+   "[105] Erbab-ı ziraatten idüği",
+   "Sene-i sabıkada vergi-i mahsusadan bir senede vermiş olduğu 48",
+   "Gedik [?] Mehmed’in emlak ve hayvanat ve temettuatı",
+   "[106] Erbab-ı ziraatten idüği",
+   "Sene-i sabıkada vergi-i mahsusadan bir senede vermiş olduğu 50",
+   "Hızır [?] Hamza bin Osman’ın emlak ve hayvanat ve temettuatı"
+  ],
+  "tarih_imza": "Mecmu’undan temettuatı: [104] 1.236, [105] 857, [106] 690 guruş",
+  "gunumuz": [
+   "104. hane: Mehmed oğlu Koca Mehmed. Çiftçi. Bir çift öküzü, bir ineği, bir kısrağı ve koyunları var.",
+   "105. hane: Gedik [?] Mehmed. Baba adı yazılmamış. Çiftçi. Bir çift öküzü, bir ineği, bir danası ve koyunları var.",
+   "106. hane: Hızır [?] ailesinden, Osman oğlu Hamza. Çiftçi. Bir çift öküzü, bir manda ineği ve koyunları var."
+  ],
+  "ek_html": "<p>104. hanede hem baba hem oğul adı Mehmed’dir. “Koca” burada “yaşlı” ya da “iri” anlamında bir lakaptır.</p>"
  }
 ]
