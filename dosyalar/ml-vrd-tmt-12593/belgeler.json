@@ -825,5 +825,51 @@
    "106. hane: Hızır [?] ailesinden, Osman oğlu Hamza. Çiftçi. Bir çift öküzü, bir manda ineği ve koyunları var."
   ],
   "ek_html": "<p>104. hanede hem baba hem oğul adı Mehmed’dir. “Koca” burada “yaşlı” ya da “iri” anlamında bir lakaptır.</p>"
+ },
+ {
+  "id": "sayfa38",
+  "baslik": "Sayfa 38: Hamza, Ali oğlu ve Mestan ailesi",
+  "kunye": "107., 108. ve 109. hane.",
+  "harfiyen": [
+   "[107] Erbab-ı ziraatten idüği",
+   "Sene-i sabıkada vergi-i mahsusadan bir senede vermiş olduğu 68",
+   "Hızır [?] Hamza bin İsa’nın [?] emlak ve hayvanat ve temettuatı",
+   "[108] Erbab-ı ziraatten idüği",
+   "Sene-i sabıkada vergi-i mahsusadan bir senede vermiş olduğu 48",
+   "[...] bin Ali’nin [?] emlak ve hayvanat ve temettuatı",
+   "[109] Erbab-ı ziraatten idüği",
+   "Sene-i sabıkada vergi-i mahsusadan bir senede vermiş olduğu 118",
+   "Mestan [?] bin Halil [?] ibn Ali’nin emlak ve hayvanat ve temettuatı"
+  ],
+  "tarih_imza": "Mecmu’undan temettuatı: [107] 1.367, [108] 481 [?], [109] 965 guruş",
+  "gunumuz": [
+   "107. hane: Hızır [?] ailesinden, İsa [?] oğlu Hamza. Çiftçi. Bir çift öküzü, bir ineği, bir danası ve koyunları var.",
+   "108. hane: Ali [?] oğlu [...]. Çiftçi. Bir çift öküzü ve koyunları var.",
+   "109. hane: Mestan [?] ailesinden, Ali oğlu Halil [?]. Çiftçi. İki çift öküzü, iki ineği ve bir düvesi var."
+  ],
+  "ek_html": "<p>107. hanenin lakabı ve adı 106. hanedekiyle aynı görünüyor, ama baba adları farklıdır. “Mestan” [?] 50. hanede de geçer.</p>"
+ },
+ {
+  "id": "sayfa39",
+  "baslik": "Sayfa 39: İki Koca Hüseyin ve Süleyman",
+  "kunye": "110., 111. ve 112. hane.",
+  "harfiyen": [
+   "[110] Erbab-ı ziraatten idüği",
+   "Sene-i sabıkada vergi-i mahsusadan bir senede vermiş olduğu 89",
+   "Koca Hüseyin bin Mehmed’in emlak ve hayvanat ve temettuatı",
+   "[111] Erbab-ı ziraatten idüği",
+   "Sene-i sabıkada vergi-i mahsusadan bir senede vermiş olduğu 48",
+   "Koca Hüseyin bin Mehmed’in [?] emlak ve hayvanat ve temettuatı",
+   "[112] Erbab-ı ziraatten idüği",
+   "Sene-i sabıkada vergi-i mahsusadan bir senede vermiş olduğu 87",
+   "Süleyman [...] bin Mustafa’nın emlak ve hayvanat ve temettuatı"
+  ],
+  "tarih_imza": "Mecmu’undan temettuatı: [110] 1.193, [111] 6[.]3, [112] 74[.] guruş",
+  "gunumuz": [
+   "110. hane: Mehmed oğlu Koca Hüseyin. Çiftçi. Bir çift öküzü, bir kısrağı, inekleri ve koyunları var.",
+   "111. hane: Mehmed [?] oğlu Koca Hüseyin. Çiftçi. Bir çift öküzü, bir ineği ve koyunları var.",
+   "112. hane: Mustafa oğlu Süleyman [...]. Çiftçi. İki çift öküzü, iki ineği ve koyunları var."
+  ],
+  "ek_html": "<p>110. ve 111. hanelerde aynı ad art arda iki kez yazılmıştır, ama hane numaraları, vergiler ve mallar farklıdır. 111. hanede baba adının son harfleri açık değildir. 112. hanede Süleyman’dan sonraki söz, 94. hanede Ömer’den sonra gelen ve okunamayan söze benziyor.</p>"
  }
 ]
