@@ -963,5 +963,51 @@
    "124. hane: Mehmed oğlu Durmuş. Çiftçi. Bir çift öküzü, danaları, bir manda ineği, bir ineği ve koyunları var."
   ],
   "ek_html": "<p>121. ve 123. hanelerdeki lakap aynıdır. 123. hanede kişinin adı okunamadı, Ömer olabilir.</p>"
+ },
+ {
+  "id": "sayfa44",
+  "baslik": "Sayfa 44: Salih, Mutaf ve Hasan",
+  "kunye": "125., 126. ve 127. hane.",
+  "harfiyen": [
+   "[125] Erbab-ı ziraatten idüği",
+   "Sene-i sabıkada vergi-i mahsusadan bir senede vermiş olduğu 67",
+   "Kara bin Salih ibn İsmail’in emlak ve hayvanat ve temettuatı",
+   "[126] Erbab-ı ziraatten idüği",
+   "Sene-i sabıkada vergi-i mahsusadan bir senede vermiş olduğu 61 [?]",
+   "Mutaf bin Ahmed’in emlak ve hayvanat ve temettuatı",
+   "[127] Erbab-ı ziraatten idüği",
+   "Sene-i sabıkada vergi-i mahsusadan bir senede vermiş olduğu 87",
+   "Sadaka [?] bin Hasan ibn Ali’nin emlak ve hayvanat ve temettuatı"
+  ],
+  "tarih_imza": "Mecmu’undan temettuatı: [125] 1.337, [126] 885, [127] 1.197 guruş",
+  "gunumuz": [
+   "125. hane: Kara ailesinden, İsmail oğlu Salih. Çiftçi. Bir çift öküzü, bir danası ve koyunları var.",
+   "126. hane: Ahmed oğlu Mutaf. Çiftçi. Bir çift öküzü ve bir ineği var.",
+   "127. hane: Sadaka [?] ailesinden, Ali oğlu Hasan. Çiftçi. Manda ve kara sığır öküzleri, bir manda ineği ve koyunları var."
+  ],
+  "ek_html": "<p>125. ve 127. hanelerde baştaki söz aile adı gibi anlaşılmıştır. 126. hanedeki “mutaf”, keçi kılından çul ve yem torbası dokuyan zanaatkâr demektir. Burada lakap olarak kullanılmış ve ayrıca ad yazılmamış olabilir.</p>"
+ },
+ {
+  "id": "sayfa45",
+  "baslik": "Sayfa 45: Hacı Halil, İsmail oğlu ve Molla Hüseyin",
+  "kunye": "128., 129. ve 130. hane.",
+  "harfiyen": [
+   "[128] Erbab-ı ziraatten idüği",
+   "Sene-i sabıkada vergi-i mahsusadan bir senede vermiş olduğu 153",
+   "Elhac Halil bin Hasan’ın emlak ve hayvanat ve temettuatı",
+   "[129] Erbab-ı ziraatten idüği",
+   "Sene-i sabıkada vergi-i mahsusadan bir senede vermiş olduğu 53",
+   "[...] bin İsmail’in emlak ve hayvanat ve temettuatı",
+   "[130] Erbab-ı ziraatten idüği",
+   "Sene-i sabıkada vergi-i mahsusadan bir senede vermiş olduğu 47",
+   "Molla Hüseyin bin Ahmed’in emlak ve hayvanat ve temettuatı"
+  ],
+  "tarih_imza": "Mecmu’undan temettuatı: [128] 1.867, [129] [..]9, [130] 965 guruş",
+  "gunumuz": [
+   "128. hane: Hasan oğlu Hacı Halil. Çiftçi. Öküzleri, iki manda ineği, iki ineği, bir danası, bir malağı (manda yavrusu) ve koyunları var.",
+   "129. hane: İsmail oğlu [...]. Çiftçi. Bir çift öküzü, bir manda ineği, bir ineği, bir kısrağı ve koyunları var.",
+   "130. hane: Ahmed oğlu Molla Hüseyin. Çiftçi. Bir çift öküzü, bir düvesi ve koyunları var."
+  ],
+  "ek_html": "<p>130. hanedeki Molla Hüseyin ile 122. hanedeki Molla Osman’ın baba adı Ahmed’dir. Kardeş olabilirler, ama Ahmed yaygın bir addır. 129. hanede ad okunamadı, toplam gelir rakamı mürekkeplidir.</p>"
  }
 ]
