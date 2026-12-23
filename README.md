@@ -34,6 +34,11 @@ Yeni dosya eklemek için `dosyalar/` altında bir klasör açın, `kunye.json`, 
 python3 yap.py
 ```
 
+Her dosyada iki adım izlenir:
+
+1. **Okuma:** Belge harfiyen kaydedilir ve günümüz Türkçesine çevrilir.
+2. **Kaynak taraması:** Yer, kişi ve konu için yayımlanmış kaynaklar aranır, bulunanlar sayfaya kaynak gösterilerek eklenir. Belgede yazan, araştırmacının söylediği ve yerel anlatı birbirinden ayrı tutulur.
+
 ## Lisans
 
 Kod [MIT](LICENSE), çeviriler ve açıklamalar [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.tr) ile sunulur. Belgelerin asılları bu lisansın kapsamında değildir. Kaynak gösterimi: Osmanlı Arşivi (BOA) ve belgenin kodu, örneğin DH.KMS. 2/29.
