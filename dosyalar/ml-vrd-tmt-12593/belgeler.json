@@ -42,10 +42,10 @@
   "kunye": "3. ve 4. hane.",
   "harfiyen": [
    "[3] Erbab-ı ziraatten idüği",
-   "Sene-i sabıkada vergi-i mahsusadan bir senede vermiş olduğu 670 [?]",
+   "Sene-i sabıkada vergi-i mahsusadan bir senede vermiş olduğu 67 [?]",
    "Kara Osman oğlu İbrahim’in emlak ve hayvanat ve temettuatı",
    "[4] Erbab-ı ziraatten idüği",
-   "Sene-i sabıkada vergi-i mahsusadan bir senede vermiş olduğu 480 [?]",
+   "Sene-i sabıkada vergi-i mahsusadan bir senede vermiş olduğu 48 [?]",
    "[...] bin Mustafa’nın emlak ve hayvanat ve temettuatı"
   ],
   "tarih_imza": "Mecmu’undan temettuatı: [3] 1.343 [?], [4] 1.137 [?] guruş",
@@ -54,5 +54,28 @@
    "4. hane: Mustafa oğlu [...]. Çiftçi. Bir çift öküzü ve bir ineği var."
   ],
   "ek_html": "<p>4. hanenin reisinin kendi adı okunamadı.</p>"
+ },
+ {
+  "id": "sayfa5",
+  "baslik": "Sayfa 5: Hüseyin, Köse Halil ve Koca Yakub",
+  "kunye": "7., 8. ve 9. hane.",
+  "harfiyen": [
+   "[7] Erbab-ı ziraatten idüği",
+   "Sene-i sabıkada vergi-i mahsusadan bir senede vermiş olduğu 55 [?]",
+   "Hüseyin bin Ali’nin emlak ve hayvanat ve temettuatı",
+   "[8] Erbab-ı ziraatten idüği",
+   "Sene-i sabıkada vergi-i mahsusadan vermiş olduğu 82 [?]",
+   "Köse Halil bin Ebubekir’in emlak ve hayvanat ve temettuatı",
+   "[9] Erbab-ı ziraatten idüği",
+   "Sene-i sabıkada bir senede vergi-i mahsusadan vermiş olduğu 43 [?]",
+   "Koca Yakub bin Hüseyin’in emlak ve hayvanat ve temettuatı"
+  ],
+  "tarih_imza": "Mecmu’undan temettuatı: [7] 874 [?], [8] 1.350 [?], [9] 1.381 [?] guruş",
+  "gunumuz": [
+   "7. hane: Ali oğlu Hüseyin. Çiftçi. Bir çift öküzü, bir ineği, keçileri ve arı kovanları var.",
+   "8. hane: Ebubekir oğlu Köse Halil. Çiftçi. Bir çift öküzü, sağmal bir mandası ve arı kovanları var.",
+   "9. hane: Hüseyin oğlu Koca Yakub. Çiftçi. Bir çift öküzü, bir ineği ve arı kovanları var."
+  ],
+  "ek_html": ""
  }
 ]
