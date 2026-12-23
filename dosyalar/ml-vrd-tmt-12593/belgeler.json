@@ -56,6 +56,25 @@
   "ek_html": "<p>4. hanenin reisinin kendi adı okunamadı.</p>"
  },
  {
+  "id": "sayfa4",
+  "baslik": "Sayfa 4: Hüseyin ve Mustafa",
+  "kunye": "5. ve 6. hane.",
+  "harfiyen": [
+   "[5] Erbab-ı ziraatten idüği",
+   "Sene-i sabıkada vergi-i mahsusadan bir senede vermiş olduğu 132 [?]",
+   "Hüseyin bin Ömer’in emlak ve hayvanat ve temettuatı",
+   "[6] Erbab-ı ziraatten idüği",
+   "Sene-i sabıkada vergi-i mahsusadan bir senede vermiş olduğu 47",
+   "Mustafa bin Halil’in emlak ve hayvanat ve temettuatı"
+  ],
+  "tarih_imza": "Mecmu’undan temettuatı: [5] 1.897 [?], [6] 926 guruş",
+  "gunumuz": [
+   "5. hane: Ömer oğlu Hüseyin. Çiftçi. İki çift öküzü, bir çift manda öküzü, sağmal mandaları ve inekleri, keçileri ve arı kovanları var.",
+   "6. hane: Halil oğlu Mustafa. Çiftçi. Bir çift öküzü, bir ineği ve iki arı kovanı var."
+  ],
+  "ek_html": "<p>Şimdiye kadar okunan dokuz hane içinde geliri en yüksek görünen, 5. hanedir.</p>"
+ },
+ {
   "id": "sayfa5",
   "baslik": "Sayfa 5: Hüseyin, Köse Halil ve Koca Yakub",
   "kunye": "7., 8. ve 9. hane.",
