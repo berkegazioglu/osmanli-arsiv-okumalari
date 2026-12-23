@@ -12,6 +12,10 @@ El yazısı Osmanlı Arşivi belgelerinin **satır satır Latin harflerine aktar
 - `[?]` okumanın kesin olmadığını, `[...]` okunamayan veya elde olmayan yeri gösterir.
 - Belgeler dönemin tarafsız tutanağı değildir. DH.KMS. 2/29 olayları Osmanlı makamlarının ve kaçan köylülerin ağzından anlatır. Bulgar hükümeti bu iddiaları reddetmiştir, bu cevap da dosyada yer alır. Metinler tarih araştırması için sunulur, bugünkü hiçbir halkı suçlamak için değil.
 
+## Karşılaştırma için yayımlanmış kaynak
+
+*[Osmanlı Belgelerinde Balkan Savaşları II](https://www.devletarsivleri.gov.tr/cdn?fileId=154)*, Başbakanlık Devlet Arşivleri Genel Müdürlüğü, Yayın Nu: 128, İstanbul 2013, s. 274-275 (DH.KMS. 1/35). İstanbul Muhafızı Ahmed Cemal ile Bulgar General Toşev'in aynı günlerdeki telgraflarını içerir.
+
 ## Belge görüntüleri neden yok?
 
 Belgelerin aslı T.C. Cumhurbaşkanlığı Devlet Arşivleri Başkanlığı'ndadır. [Arşivlerden Yararlanma Usul ve Esasları Hakkında Yönetmelik](https://www.lexpera.com.tr/mevzuat/yonetmelikler/arsivlerden-yararlanma-usul-ve-esaslari-hakkinda-yonetmelik-4) alınan örneklerin başkalarıyla paylaşılmasını sınırlar. Bu yüzden depoya görüntü konmaz. Aslını [arşiv kataloğunda](https://katalog.devletarsivleri.gov.tr) belge koduyla arayabilirsiniz.
