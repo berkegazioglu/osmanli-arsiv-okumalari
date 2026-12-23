@@ -549,5 +549,97 @@
    "70. hane: Hasan oğlu Kara Osman. Çiftçi. Bir çift öküzü, inekleri ve koyunları var."
   ],
   "ek_html": "<p>70. hanenin vergisi önce başka yazılmış, üzeri karalanıp altına 53 yazılmıştır.</p>"
+ },
+ {
+  "id": "sayfa26",
+  "baslik": "Sayfa 26: Hatip Mehmed ve Taşlıklı ailesi",
+  "kunye": "71., 72. ve 73. hane.",
+  "harfiyen": [
+   "[71] Erbab-ı ziraatten idüği",
+   "Sene-i sabıkada vergi-i mahsusadan bir senede vermiş olduğu 57",
+   "Hatib Mehmed bin Ömer’in emlak ve hayvanat ve temettuatı",
+   "[72] Erbab-ı ziraatten idüği",
+   "Sene-i sabıkada vergi-i mahsusadan bir senede vermiş olduğu 63 [?]",
+   "Taşlıklı [?] bin Hasan Ahmed’in emlak ve hayvanat ve temettuatı",
+   "[73] Erbab-ı ziraatten idüği",
+   "Sene-i sabıkada vergi-i mahsusadan bir senede vermiş olduğu 61",
+   "Taşlıklı [?] İsmail bin Ahmed’in emlak ve hayvanat ve temettuatı"
+  ],
+  "tarih_imza": "Mecmu’undan temettuatı: [71] 1.033, [72] 1.4[.]7, [73] 1.395 guruş",
+  "gunumuz": [
+   "71. hane: Ömer oğlu Hatip Mehmed. Çiftçi. Bir çift öküzü, bir ineği ve koyunları var.",
+   "72. hane: Taşlıklı [?] ailesinden, Hasan [?] oğlu Ahmed. Çiftçi. Bir çift öküzü, bir mandası, inekleri ve koyunları var.",
+   "73. hane: Taşlıklı [?] ailesinden, Ahmed oğlu İsmail. Çiftçi. Bir çift manda öküzü, bir ineği ve koyunları var."
+  ],
+  "ek_html": "<p>71. hanede “Hatib” sözünden sonra “oğlu” yazmaz, yani Mehmed’in kendisi hatip olabilir. 17. hanedeki kişi de yalnız “Hatib Efendi” diye geçer.</p>"
+ },
+ {
+  "id": "sayfa27",
+  "baslik": "Sayfa 27: Taşlıklı Mehmed ve Elvan ailesi",
+  "kunye": "74., 75. ve 76. hane.",
+  "harfiyen": [
+   "[74] Erbab-ı ziraatten idüği",
+   "Sene-i sabıkada vergi-i mahsusadan bir senede vermiş olduğu 66",
+   "Taşlıklı [?] bin Mehmed bin İbrahim’in emlak ve hayvanat ve temettuatı",
+   "[75] Erbab-ı ziraatten idüği",
+   "Sene-i sabıkada vergi-i mahsusadan bir senede vermiş olduğu 68",
+   "Elvan [?] bin Bekir bin Hasan’ın emlak ve hayvanat ve temettuatı",
+   "[76] Erbab-ı ziraatten idüği",
+   "Sene-i sabıkada vergi-i mahsusadan bir senede vermiş olduğu 66",
+   "Elvan [?] bin Osman bin Hasan’ın emlak ve hayvanat ve temettuatı"
+  ],
+  "tarih_imza": "Mecmu’undan temettuatı: [74] 1.039, [75] 1.080, [76] 988 guruş",
+  "gunumuz": [
+   "74. hane: Taşlıklı [?] ailesinden, İbrahim oğlu Mehmed. Çiftçi. Bir çift öküzü, bir ineği ve koyunları var.",
+   "75. hane: Elvan [?] ailesinden, Hasan oğlu Bekir. Çiftçi. Bir çift öküzü, mandaları, bir ineği ve koyunları var.",
+   "76. hane: Elvan [?] ailesinden, Hasan oğlu Osman. Çiftçi. Bir çift öküzü, bir mandası ve koyunları var."
+  ],
+  "ek_html": "<p>Bu üç hanede lakaptan sonra da “bin” yazılmıştır. Burada aile adı gibi anlaşılmıştır, ama kesin değildir. 75. ve 76. haneler kardeş olabilir.</p>"
+ },
+ {
+  "id": "sayfa28",
+  "baslik": "Sayfa 28: İki Kara Hüseyin ve İsmail",
+  "kunye": "77., 78. ve 79. hane.",
+  "harfiyen": [
+   "[77] Erbab-ı ziraatten idüği",
+   "Sene-i sabıkada vergi-i mahsusadan bir senede vermiş olduğu 56",
+   "Kara Hüseyin [?] bin Halil’in emlak ve hayvanat ve temettuatı",
+   "[78] Erbab-ı ziraatten idüği",
+   "Sene-i sabıkada vergi-i mahsusadan bir senede vermiş olduğu 58",
+   "Kara Hüseyin bin Ömer’in emlak ve hayvanat ve temettuatı",
+   "[79] Erbab-ı ziraatten idüği",
+   "Sene-i sabıkada vergi-i mahsusadan bir senede vermiş olduğu 107",
+   "İsmail bin Ömer’in emlak ve hayvanat ve temettuatı"
+  ],
+  "tarih_imza": "Mecmu’undan temettuatı: [77] 1.033 [?], [78] 1.149, [79] 1.652 guruş",
+  "gunumuz": [
+   "77. hane: Halil oğlu Kara Hüseyin [?]. Çiftçi. Bir çift öküzü, bir ineği, koyunları ve keçileri var.",
+   "78. hane: Ömer oğlu Kara Hüseyin. Çiftçi. Bir çift öküzü, bir mandası, bir ineği ve koyunları var.",
+   "79. hane: Ömer oğlu İsmail. Çiftçi. Öküzleri, bir ineği, koyunları ve keçileri var."
+  ],
+  "ek_html": "<p>77. hanedeki ad Hasan da olabilir.</p>"
+ },
+ {
+  "id": "sayfa29",
+  "baslik": "Sayfa 29: Kara Osman, Bekir İsmail ve Bekir",
+  "kunye": "80., 81. ve 82. hane.",
+  "harfiyen": [
+   "[80] Erbab-ı ziraatten idüği",
+   "Sene-i sabıkada vergi-i mahsusadan bir senede vermiş olduğu 94",
+   "Kara Osman bin Ali’nin emlak ve hayvanat ve temettuatı",
+   "[81] Erbab-ı ziraatten idüği",
+   "Sene-i sabıkada vergi-i mahsusadan bir senede vermiş olduğu 97",
+   "Bekir İsmail bin Ebubekir’in emlak ve hayvanat ve temettuatı",
+   "[82] Erbab-ı ziraatten idüği",
+   "Sene-i sabıkada vergi-i mahsusadan sene-i sabıkada vermiş olduğu 76",
+   "Bekir bin Hüseyin’in emlak ve hayvanat ve temettuatı"
+  ],
+  "tarih_imza": "Mecmu’undan temettuatı: [80] 957, [81] 1.546, [82] 1.34[.] guruş",
+  "gunumuz": [
+   "80. hane: Ali oğlu Kara Osman. Çiftçi. Öküzleri, bir mandası, bir ineği ve koyunları var.",
+   "81. hane: Ebubekir oğlu Bekir İsmail. Çiftçi. Öküzleri, bir mandası, bir ineği, koyunları ve keçileri var.",
+   "82. hane: Hüseyin oğlu Bekir. Çiftçi. Bir mandası, bir ineği, bir kısrağı ve koyunları var."
+  ],
+  "ek_html": "<p>82. hanede “sene-i sabıkada” (geçen yıl) sözü iki kez yazılmıştır.</p>"
  }
 ]
