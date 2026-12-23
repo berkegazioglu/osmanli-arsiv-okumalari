@@ -1,0 +1,58 @@
+[
+ {
+  "id": "giris",
+  "baslik": "Kapak ve giriş",
+  "kunye": "Sayfa 1 ve sayfa 2’nin başı. Kapakta okunamayan bir mühür var.",
+  "harfiyen": [
+   "[Kapak:] Şumnu kazası kurâlarından Akdere karyesinin tahkikat [?] defteridir",
+   "Müteallik ve şerefsudur buyurulan irade-i seniyye ve ta’limat-ı aliyyeye tevfikan Şumnu kazasına",
+   "muzaf Akdere karyesi ahalisinin [...] tahrir olunmuş temettuatı mübeyyin defterdir",
+   "Akdere der kaza-i Şumnu [?]"
+  ],
+  "tarih_imza": "Bu bölümde tarih yok. Katalog tarihi H. 1261",
+  "gunumuz": [
+   "[Kapak:] Şumnu kazasının köylerinden Akdere köyünün inceleme [?] defteridir.",
+   "Çıkarılan padişah buyruğuna ve yüksek talimata uygun olarak, Şumnu kazasına bağlı Akdere köyü halkının [...] yazılmış gelirlerini gösteren defterdir.",
+   "Şumnu kazasında Akdere [?]"
+  ],
+  "ek_html": ""
+ },
+ {
+  "id": "sayfa2",
+  "baslik": "Sayfa 2: Muhtar ve imam",
+  "kunye": "1. ve 2. hane.",
+  "harfiyen": [
+   "[1] Erbab-ı ziraatten idüği",
+   "Sene-i sabıkada vergi-i mahsusadan bir senede vermemiş [?] olduğu",
+   "Karye-i mezburun muhtarı Süleyman bin [boş] emlak ve hayvanat ve temettuatı",
+   "[2] Erbab-ı ziraatten idüği",
+   "İmam olduğundan sene-i sabıkada vergi-i mahsusadan vermemiş [?] olduğu",
+   "Karye-i mezbur imamı İsmail bin İbrahim’in emlak ve hayvanat ve temettuatı"
+  ],
+  "tarih_imza": "Mecmu’undan temettuatı: [1] 1.509 [?], [2] 1.044 [?] guruş",
+  "gunumuz": [
+   "1. hane: Köyün muhtarı Süleyman. Baba adının yeri boş bırakılmış. Çiftçi. Geçen yıl vergi vermemiş [?].",
+   "2. hane: Köyün imamı İbrahim oğlu İsmail. Çiftçi. İmam olduğu için geçen yıl vergi vermemiş [?]."
+  ],
+  "ek_html": "<p>İki hanenin de tarlası, bağı, çayırı, öküzü, sağmal hayvanı ve arı kovanı vardır. Muhtarın ayrıca bir mandası bulunur.</p>"
+ },
+ {
+  "id": "sayfa3",
+  "baslik": "Sayfa 3: İki çiftçi hanesi",
+  "kunye": "3. ve 4. hane.",
+  "harfiyen": [
+   "[3] Erbab-ı ziraatten idüği",
+   "Sene-i sabıkada vergi-i mahsusadan bir senede vermiş olduğu 670 [?]",
+   "Kara Osman oğlu İbrahim’in emlak ve hayvanat ve temettuatı",
+   "[4] Erbab-ı ziraatten idüği",
+   "Sene-i sabıkada vergi-i mahsusadan bir senede vermiş olduğu 480 [?]",
+   "[...] bin Mustafa’nın emlak ve hayvanat ve temettuatı"
+  ],
+  "tarih_imza": "Mecmu’undan temettuatı: [3] 1.343 [?], [4] 1.137 [?] guruş",
+  "gunumuz": [
+   "3. hane: Kara Osman oğlu İbrahim. Çiftçi. Bir değirmende yarım hissesi, bir çift öküzü ve sağmal bir mandası var.",
+   "4. hane: Mustafa oğlu [...]. Çiftçi. Bir çift öküzü ve bir ineği var."
+  ],
+  "ek_html": "<p>4. hanenin reisinin kendi adı okunamadı.</p>"
+ }
+]
