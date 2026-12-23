@@ -1,1 +1,31 @@
-# osmanli-arsiv-okumalari
+# Osmanlı Arşivi okumaları
+
+El yazısı Osmanlı Arşivi belgelerinin **satır satır Latin harflerine aktarılmış metinleri** ve **günümüz Türkçesiyle çevirileri**.
+
+| Dosya | Konu | Tarih | Belge |
+|---|---|---|---|
+| [DH.KMS. 2/29](dosyalar/dh-kms-2-29/belgeler.json) | Batı Trakya'da Müslüman ve Rum köylülere yapılanlar, göç, Bulgar hükümetinin yalanlaması | 26 Ekim – 14 Aralık 1913 | 13 |
+
+## Okumalar ne kadar güvenilir?
+
+- Okumalar **yapay zekâ yardımıyla** yapıldı, **uzman onayından geçmedi**. Akademik veya resmî kullanımdan önce aslıyla karşılaştırın.
+- `[?]` okumanın kesin olmadığını, `[...]` okunamayan veya elde olmayan yeri gösterir.
+- Belgeler dönemin tarafsız tutanağı değildir. DH.KMS. 2/29 olayları Osmanlı makamlarının ve kaçan köylülerin ağzından anlatır. Bulgar hükümeti bu iddiaları reddetmiştir, bu cevap da dosyada yer alır. Metinler tarih araştırması için sunulur, bugünkü hiçbir halkı suçlamak için değil.
+
+## Belge görüntüleri neden yok?
+
+Belgelerin aslı T.C. Cumhurbaşkanlığı Devlet Arşivleri Başkanlığı'ndadır. [Arşivlerden Yararlanma Usul ve Esasları Hakkında Yönetmelik](https://www.lexpera.com.tr/mevzuat/yonetmelikler/arsivlerden-yararlanma-usul-ve-esaslari-hakkinda-yonetmelik-4) alınan örneklerin başkalarıyla paylaşılmasını sınırlar. Bu yüzden depoya görüntü konmaz. Aslını [arşiv kataloğunda](https://katalog.devletarsivleri.gov.tr) belge koduyla arayabilirsiniz.
+
+## Katkı
+
+En değerli katkı **okuma düzeltmesidir**. Osmanlıca biliyorsanız "Issues" bölümünde belge kodunu, satır numarasını ve önerdiğiniz okuyuşu yazın. Lütfen arşiv görüntüsü ve yaşayan kişilere ait bilgi eklemeyin.
+
+Yeni dosya eklemek için `dosyalar/` altında bir klasör açın, `kunye.json`, `belgeler.json` ve `sayfa.html` ekleyin, sonra sayfaları üretin:
+
+```
+python3 yap.py
+```
+
+## Lisans
+
+Kod [MIT](LICENSE), çeviriler ve açıklamalar [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.tr) ile sunulur. Belgelerin asılları bu lisansın kapsamında değildir. Kaynak gösterimi: Osmanlı Arşivi (BOA), DH.KMS. 2/29.
