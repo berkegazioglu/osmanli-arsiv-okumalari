@@ -687,5 +687,51 @@
    "88. hane: [...] Mustafa, Ömer oğlu. Çiftçi. Bir çift öküzü, inekleri, bir kısrağı ve koyunları var."
   ],
   "ek_html": "<p>86. ve 87. hanelerde “Kara Hasan” aile adı gibi anlaşılmıştır. İkisi kardeş olabilir. Satırlar, hane reisinin adı Kara Hasan olacak biçimde de okunabilir.</p>"
+ },
+ {
+  "id": "sayfa32",
+  "baslik": "Sayfa 32: Ali ve Meydan ailesi",
+  "kunye": "89., 90. ve 91. hane.",
+  "harfiyen": [
+   "[89] Erbab-ı ziraatten idüği",
+   "Sene-i sabıkada vergi-i mahsusadan bir senede vermiş olduğu 48",
+   "[...] Ali [?] bin Osman’ın emlak ve hayvanat ve temettuatı",
+   "[90] Erbab-ı ziraatten idüği",
+   "Sene-i sabıkada vergi-i mahsusadan bir senede vermiş olduğu 43",
+   "Meydan [?] Ali [?] bin Hasan’ın emlak ve hayvanat ve temettuatı",
+   "[91] Erbab-ı ziraatten idüği",
+   "Sene-i sabıkada vergi-i mahsusadan bir senede vermiş olduğu 38",
+   "Meydan [?] Ömer bin Hasan’ın emlak ve hayvanat ve temettuatı"
+  ],
+  "tarih_imza": "Mecmu’undan temettuatı: [89] 1.082, [90] 5[.]1, [91] 884 guruş",
+  "gunumuz": [
+   "89. hane: [...] Ali [?], Osman oğlu. Çiftçi. Bir çift öküzü, bir ineği, koyunları ve keçileri var.",
+   "90. hane: Meydan [?] ailesinden, Hasan oğlu Ali [?]. Çiftçi. Bir çift öküzü, iki kısır ineği ve koyunları var.",
+   "91. hane: Meydan [?] ailesinden, Hasan oğlu Ömer. Çiftçi. Bir çift öküzü ve koyunları var."
+  ],
+  "ek_html": "<p>89. hanenin okunamayan lakabı, 88. hanedekiyle aynı görünüyor. 90. ve 91. haneler kardeş olabilir.</p>"
+ },
+ {
+  "id": "sayfa33",
+  "baslik": "Sayfa 33: İsmail, Halil ve Ömer",
+  "kunye": "92., 93. ve 94. hane.",
+  "harfiyen": [
+   "[92] Erbab-ı ziraatten idüği",
+   "Sene-i sabıkada vergi-i mahsusadan bir senede vermiş olduğu 53",
+   "Meydan [?] İsmail bin Mehmed’in emlak ve hayvanat ve temettuatı",
+   "[93] Erbab-ı ziraatten idüği",
+   "Sene-i sabıkada vergi-i mahsusadan bir senede vermiş olduğu 113",
+   "Halil bin Mehmed’in emlak ve hayvanat ve temettuatı",
+   "[94] Erbab-ı ziraatten idüği",
+   "Sene-i sabıkada vergi-i mahsusadan bir senede vermiş olduğu 48",
+   "Ömer [...] bin Mehmed’in [?] emlak ve hayvanat ve temettuatı"
+  ],
+  "tarih_imza": "Mecmu’undan temettuatı: [92] 669, [93] 960, [94] 4[.]9 guruş",
+  "gunumuz": [
+   "92. hane: Meydan [?] ailesinden, Mehmed oğlu İsmail. Çiftçi. Bir çift öküzü ve koyunları var.",
+   "93. hane: Mehmed oğlu Halil. Çiftçi. Bir çift manda öküzü, bir çift kara sığır öküzü, bir ineği ve koyunları var.",
+   "94. hane: Mehmed [?] oğlu Ömer [...]. Çiftçi. Bir çift öküzü, bir ineği, bir malağı (manda yavrusu) ve koyunları var."
+  ],
+  "ek_html": "<p>94. hanede Ömer’den sonraki söz okunamadı. Baba adı mürekkep lekesi yüzünden kesin değildir.</p>"
  }
 ]
