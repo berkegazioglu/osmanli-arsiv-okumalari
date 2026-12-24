@@ -15,21 +15,21 @@ Dambaslar,13,Nazır [?] oğlu Ahmed,kardeşi Mehmed (asker),2.287
 Dambaslar,14,Hasan Ağa oğlu Hüseyin,kardeşi Halil,4.779
 Dambaslar,15,Hasan Ağa oğlu Mehmed oğlu Mustafa,kardeşleri Hasan ve Mehmed Salim,2.849
 Mızrablı,1,"Hıdır Ağa, Zeynel oğlu",oğlu Zeynel,28.243
-Mızrablı,2,[...] Mustafa,oğlu Mehmed Ali [?],12.257
+Mızrablı,2,Yekçeşm (tek gözlü) Mustafa,oğlu Mehmed Ali [?],12.257
 Mızrablı,3,"İbrahim, Ahmed oğlu",,2.084
 Mızrablı,4,Salih (asker),kardeşi Ali,1.024
-Mızrablı,5,[...] Ali (malı yok),damadı Mehmed (hizmetkâr),400
+Mızrablı,5,Çotura [?] Ali (malı yok),damadı Mehmed (hizmetkâr),400
 Hanoğlu,1,Hoca oğlu Mehmed,"kardeşi Ahmed, oğulları Ferhad ve Hüseyin",24.232
 Hanoğlu,2,Tatar Ahmed,,7.449
 Hanoğlu,3,Ömer Ağa,kardeşi Osman,17.905
 Hanoğlu,4,"Salih, İsmail oğlu",,4.677
-Hanoğlu,5,"Hafid [?] Mustafa, Ârif oğlu",,1.858
+Hanoğlu,5,"Hafid Mustafa, Ârif oğlu",,1.858
 Hanoğlu,6,Eyüb oğlu Ömer,,12.695
-Hanoğlu,7,Yörük [?] Mustafa oğlu Ali,kardeşi Mustafa,10.816
+Hanoğlu,7,Börek [?] Mustafa oğlu Ali,kardeşi Mustafa,10.816
 Hanoğlu,8,"Mestan, Hıdır oğlu (asker)",,500
 Hanoğlu,9,Deli Mehmed,,1.753
 Hanoğlu,10,"Tahir, Mustafa oğlu",,2.725
-Hanoğlu,11,[...] Mehmed,,10.610
+Hanoğlu,11,Emir [?] Mehmed,,10.610
 Hanoğlu,12,"Hacı Hasan, Mehmed oğlu",,820
 Hanoğlu,13,İmam Ali Efendi,,275
 Yavaşça,1,Arnavud Hasan Ağa,,16.632
@@ -38,8 +38,8 @@ Yavaşça,3,Abbas [?] oğlu Mustafa,,2.080
 Yavaşça,4,Hoca oğlu Hüseyin,,1.445
 Yavaşça,5,İbrahim oğlu Mehmed,,644
 Yavaşça,6,Bostancı oğlu İbrahim,kardeşi Hüseyin (asker),1.753
-Yavaşça,7,[...] oğlu Ahmed,kardeşi Abdullah (asker),1.245
-Yavaşça,8,Manav [?] oğlu Tahir (asker),,yazılmamış
+Yavaşça,7,Aşir [?] oğlu Ahmed,kardeşi Abdullah (asker),1.245
+Yavaşça,8,Manav oğlu Tahir (asker),,yazılmamış
 Yavaşça,9,Deli Ahmed (köyün korucusu),,300
 Kemaller,1,Sarı oğlu Mustafa,oğulları İbrahim ve İsmail,6.837
 Kemaller,2,[...] oğlu Hasan,,3.637
@@ -47,13 +47,13 @@ Kemaller,3,Osman oğlu Mehmed,kardeşi İbrahim,3.609
 Kemaller,4,Boşnak oğlu Ahmed,,4.250
 Kemaller,5,Boşnak damadı Receb,,3.351
 Kemaller,6,Ali oğlu Mehmed,,1.485
-Kemaller,7,Sâbir [?] oğlu damadı Hasan,,1.184
+Kemaller,7,Sarı [?] oğlu damadı Hasan,,1.184
 Kemaller,8,Ömer Ağazade Osman,kardeşleri Ahmed (asker) ve Mustafa,5.863
 Kemaller,9,Mahmud oğlu Ahmed (malı yok),oğulları Ali (asker) ve Süleyman (hizmetkâr),300
-Kemaller,10,Hasan Ağa,üvey [?] babası Hasan Ağa,13.291
+Kemaller,10,Hasan Ağa,üvey babası Hasan Ağa,13.291
 Kemaller,11,Ali Ağa,,7.048
-Kemaller,12,İmam Emin Efendi,,546
-Bayramşah,1,[...] Kara Ahmedzade Mehmed Ağa,,5.000
+Kemaller,12,İmam Tekfurdağlı Emin Efendi,,546
+Bayramşah,1,Hacı Kara Ahmedzade Mehmed Ağa,,5.000
 Bayramşah,2,Musa oğlu Mahmud,,3.084
 Bayramşah,3,Yakub oğlu Ali,kardeşleri İbrahim ve Ahmed,3.164
 Bayramşah,4,Hafız İbrahim,,3.488
@@ -77,21 +77,21 @@ Bayramşah,10,Musa oğlu damadı Sadullah,,8.303
 Çene,12,Ali Çorbacı,oğlu Hüseyin ve adı yazılmayan bir oğlu,9.901
 Çene,13,Topal Hüseyin,,9.855
 Çene,14,Derviş Şakir,oğlu Mehmed,6.041
-Çene,15,İmam [?] Ali Efendi,,300
+Çene,15,İmam Burgazlı Ali Efendi,,300
 Çene,16,Tanburacı Mustafa,oğlu Hasan,1.140
 Çene,17,[...] oğlu Mustafa,oğlu İsmail,8.337
 Çene,18,Alişah oğlu Hasan,oğlu Süleyman (asker) ve adı yazılmayan bir oğlu,8.687
 Çene,19,Ömer oğlu İlyas,,8.301
 Çene,20,Arif Ağa,oğlu Mustafa,11.491
-Buzağcı,1,[Hasan ?] oğlu Süleyman,oğlu Ali (asker [?]),1.429
+Buzağcı,1,Hasan oğlu Süleyman,oğlu Ali (asker [?]),1.429
 Buzağcı,2,Küçük Ali oğlu Hüseyin,,3.200
-Buzağcı,3,Mehmed Ali oğlu [Hasan ?],,4.375
+Buzağcı,3,Mehmed Ali oğlu Hasan,,4.375
 Buzağcı,4,Tanburacı oğlu Hüseyin,,1.107
 Buzağcı,5,[...] oğlu Hasan,,1.258
 Buzağcı,6,Abdi [Dayı ?],oğlu Ali,940
 Buzağcı,7,Feyzullah oğlu Şakir,oğlu Mehmed,3.150
 Buzağcı,8,Eyüb oğlu Mehmed,,315
-Buzağcı,9,Lağımcı [?] oğlu Mehmed,üvey babası Mahmud,7.440
+Buzağcı,9,Lağımcı oğlu Mehmed,üvey babası Mahmud,7.440
 Buzağcı,10,Mahmud oğlu Hüseyin,,1.037
 Buzağcı,11,Cafer,,913
 Buzağcı,12,Emir oğlu İsmail,,213
