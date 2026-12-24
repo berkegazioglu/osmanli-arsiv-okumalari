@@ -8,7 +8,7 @@ document.querySelectorAll("table.sirala").forEach((tablo) => {
     if (!sayi) return s;
     if (s.startsWith("vermemiş")) return 0;
     // 1.6[..] gibi eksik rakamlarda okunamayan basamak sıfır sayılır.
-    return parseFloat(s.replace(/\[(\.+)\]/g, (_, n) => "0".repeat(n.length)).replace(/\./g, "").replace(",", "."));
+    return parseFloat(s.replace(/\[(\.+)\]/g, (_, n) => "0".repeat(n.length)).replace(/\./g, "").replace("½", ",5").replace(",", "."));
   };
   basliklar.forEach((th, i) => {
     const dugme = document.createElement("button");

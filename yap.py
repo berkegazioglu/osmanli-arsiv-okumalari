@@ -50,6 +50,14 @@ def koy_tablosu(yol):
             f'<tbody>{satir}</tbody></table></div><script src="siralama.js"></script>')
 
 
+def mal_tablosu(yol):
+    """Gelir yerine mal değeri yazan defterlerin haneler.csv dosyasını tabloya çevirir."""
+    satir = "".join("<tr>" + "".join(f"<td>{isaretle(x)}</td>" for x in h.values()) + "</tr>" for h in csv.DictReader(yol.open(encoding="utf-8")))
+    return ('<div class="tw"><table class="sirala"><thead><tr><th>Köy</th><th data-sayi>Kayıt</th><th>Defterdeki ad</th><th>Günümüz Türkçesiyle</th>'
+            "<th data-sayi>Arazi (kile)</th><th data-sayi>Bağ (dönüm)</th><th>Ayrıca</th><th data-sayi>Değer (kuruş)</th></tr></thead>"
+            f'<tbody>{satir}</tbody></table></div><script src="siralama.js"></script>')
+
+
 def sayfa(baslik, ozet, govde):
     b, o = html.escape(baslik), html.escape(ozet)
     return (f'<!DOCTYPE html>\n<html lang="tr"><head><meta charset="utf-8">'
@@ -65,7 +73,8 @@ for klasor in sorted(p for p in (KOK / "dosyalar").iterdir() if p.is_dir()):
     k, belgeler = json.loads(oku("kunye.json")), json.loads(oku("belgeler.json"))
     govde = oku("sayfa.html").replace("<!--BELGELER-->", "".join(belge(i, b) for i, b in enumerate(belgeler, 1)))
     if (klasor / "haneler.csv").exists():
-        tablo = koy_tablosu if oku("haneler.csv").startswith("koy,") else hane_tablosu
+        ilk = oku("haneler.csv")
+        tablo = mal_tablosu if ilk.startswith("koy,kayit,") else koy_tablosu if ilk.startswith("koy,") else hane_tablosu
         govde = govde.replace("<!--HANELER-->", tablo(klasor / "haneler.csv"))
     toc = "".join(f'<li><a href="#{a}">{re.sub(r"^[0-9]+[.] ", "", b)}</a></li>'
                   for a, b in re.findall(r'<h2 id="([^"]+)">(.*?)</h2>', govde))
