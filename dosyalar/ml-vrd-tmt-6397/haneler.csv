@@ -64,8 +64,8 @@ Müsellem,5,Ahmed bin Mehmed,"Ahmed, Mehmed oğlu",125,1½,,2.000
 Müsellem,6,Hasan bin Feyzullah,"Hasan, Feyzullah oğlu",199,1,,1.500
 Müsellem,7,Hızır oğlu Mehmed bin Ali,"Hızır oğlu Mehmed, Ali oğlu",216,3,kayıt çizilmiş,3.000
 Müsellem,8,[...] bin Mustafa,"[...], Mustafa oğlu",79,[...] 2,kayıt çizilmiş,1.500
-Müsellem,9,Süleyman bin Ali,"Süleyman, Ali oğlu",55,,,500 [?]
-Müsellem,10,Karındaşı Murad bin Ali,"Kardeşi Murad, Ali oğlu",138,,,500 [?]
+Müsellem,9,Süleyman bin Ali,"Süleyman, Ali oğlu",55,,,1.500
+Müsellem,10,Karındaşı Murad bin Ali,"Kardeşi Murad, Ali oğlu",138,,,500
 Müsellem,11,Receb bin Mustafa,"Receb, Mustafa oğlu",84,2,,1.000
 Müsellem,12,Veli İbrahim bin Mehmed,"Veli İbrahim, Mehmed oğlu",183,1,,2.000
 Müsellem,13,Ali bin Mehmed,"Ali, Mehmed oğlu",120,1,,1.000
@@ -229,8 +229,8 @@ Güveçli,14,Âşık Ömer bin Âşık Ahmed,"Âşık Ömer, Âşık Ahmed oğlu
 Güveçli,15,Memiş oğlu Hasan bin İsmail,"Memiş oğlu Hasan, İsmail oğlu",204,2,,750
 Güveçli,16,Receb bin Uzun İbrahim,"Receb, Uzun İbrahim oğlu",187,2,,1.000
 Güveçli,17,Köse Ahmed bin Mehmed,"Köse Ahmed, Mehmed oğlu",69,½,,250
-Güveçli,18,Ferzendi Ömer bin Mehmed,"Oğlu Ömer, Mehmed oğlu",69,½,,250
-Güveçli,19,Diğer ferzendi Mehmed bin Mehmed,"Öbür oğlu Mehmed, Mehmed oğlu",131,2½,,250
+Güveçli,18,Karındaşı Ömer bin Mehmed,"Kardeşi Ömer, Mehmed oğlu",69,½,,250
+Güveçli,19,Diğer karındaşı Mehmed bin Mehmed,"Öbür kardeşi Mehmed, Mehmed oğlu",131,2½,,250
 Güveçli,20,Çolak oğlu Ömer bin Osman,"Çolak oğlu Ömer, Osman oğlu",624,2,,2.000
 Güveçli,21,Yörük İsmail bin Ömer,"Yörük İsmail, Ömer oğlu",177,1,,400
 Sekbanlı,1,Hoca oğlu Abdi bin Salih,"Hoca oğlu Abdi, Salih oğlu",403½,8,,2.200
@@ -277,7 +277,7 @@ Karahisarlı,13,[Hamamcı ?] oğlu Ali bin Ahmed,"[Hamamcı ?] oğlu Ali, Ahmed 
 Karahisarlı,14,Berber Ahmed bin Ahmed,"Berber Ahmed, Ahmed oğlu",[...],1½,,1.000
 Karahisarlı,15,"[Yeni komşu ?] Mehmed bin [...]: arazi yok, bağ","[Yeni komşu ?] Mehmed, [...] oğlu",,½,,100
 Âbşur (Avşar [?]),1,Tavşan oğlu Ali bin Feyzullah,"Tavşan oğlu Ali, Feyzullah oğlu",138,1,,950
-Âbşur (Avşar [?]),2,Ferzendi Hasan bin Feyzullah,"Oğlu Hasan, Feyzullah oğlu",126,1,,950
+Âbşur (Avşar [?]),2,Karındaşı Hasan bin Feyzullah,"Kardeşi Hasan, Feyzullah oğlu",126,1,,950
 Âbşur (Avşar [?]),3,İbrahim [Paşa ?] oğlu İsmail,İbrahim [Paşa ?] oğlu İsmail,69½,1,,900
 Âbşur (Avşar [?]),4,Uzun Süleyman bin Mustafa,"Uzun Süleyman, Mustafa oğlu",49,½,,625
 Âbşur (Avşar [?]),5,Deli Mustafa oğlu İbrahim,Deli Mustafa oğlu İbrahim,101,1,,750
@@ -361,7 +361,7 @@ Banados,5,Halil bin Mehmed’in [üvey ?] kerîmesi Nazife Hatun,Halil’in [üv
 Banados,6,İsmail bin Ahmed,"İsmail, Ahmed oğlu",36½,½,"ev 400, tarla 1.985, bağ 70",2.455
 Banados,7,Kara İbrahim oğlu Mehmed bin Ali,"Kara İbrahim oğlu Mehmed, Ali oğlu",14,4½,"ev 450, tarla 800, bağ 230",1.480
 Banados,8,İbrahim Reis bin Mehmed,"İbrahim Reis, Mehmed oğlu",52½ [?],3,"ev 750, tarla 3.195, bağ 360, şehirde helvacı dükkânı yeri 420",4.725
-Banados,9,Ferzendi Süleyman bin Mehmed,"Oğlu Süleyman, Mehmed oğlu",57,2½,"ev 750, tarla 3.702½, bağ 200",4.652½
+Banados,9,Karındaşı Süleyman bin Mehmed,"Kardeşi Süleyman, Mehmed oğlu",57,2½,"ev 750, tarla 3.702½, bağ 200",4.652½
 Banados,10,Ormancı oğlu Halil,Ormancı oğlu Halil,7½,3,"ev 1.000, tarla 610, bağ 240",1.850
 Banados,11,Osman Reis bin Şaban,"Osman Reis, Şaban oğlu",136,4½ [?],"ev 2.000, tarla 11.175, bağ 360, mağaza 1.300",14.835
 Banados,12,Küçük Mehmed bin İbrahim,"Küçük Mehmed, İbrahim oğlu",19½,2½,"ev 400, tarla 545, bağ 120",1.065
