@@ -38,6 +38,18 @@ def hane_tablosu(yol):
             f"</tr></thead><tbody>{satir}</tbody></table></div><script src=\"siralama.js\"></script>")
 
 
+def koy_tablosu(yol):
+    """Birden çok köyü olan defterlerin haneler.csv dosyasını tabloya çevirir."""
+    satir = ""
+    for h in csv.DictReader(yol.open(encoding="utf-8")):
+        s = h["gelir_kurus"].replace(".", "")
+        gram = [f"{int(s) * c:.1f} g".replace(".", ",") if s.isdigit() else "" for c in (ALTIN, ALTIN * DUZELTME)]
+        satir += "<tr>" + "".join(f"<td>{isaretle(x)}</td>" for x in [*h.values(), *gram]) + "</tr>"
+    return ('<div class="tw"><table class="sirala"><thead><tr><th>Köy</th><th data-sayi>Hane</th><th>Hane reisi</th><th>Adı geçen öbür erkekler</th>'
+            "<th data-sayi>Gelir (kuruş)</th><th data-sayi>Gelir, altın</th><th data-sayi>Gelir, düzeltilmiş</th></tr></thead>"
+            f'<tbody>{satir}</tbody></table></div><script src="siralama.js"></script>')
+
+
 def sayfa(baslik, ozet, govde):
     b, o = html.escape(baslik), html.escape(ozet)
     return (f'<!DOCTYPE html>\n<html lang="tr"><head><meta charset="utf-8">'
@@ -53,7 +65,8 @@ for klasor in sorted(p for p in (KOK / "dosyalar").iterdir() if p.is_dir()):
     k, belgeler = json.loads(oku("kunye.json")), json.loads(oku("belgeler.json"))
     govde = oku("sayfa.html").replace("<!--BELGELER-->", "".join(belge(i, b) for i, b in enumerate(belgeler, 1)))
     if (klasor / "haneler.csv").exists():
-        govde = govde.replace("<!--HANELER-->", hane_tablosu(klasor / "haneler.csv"))
+        tablo = koy_tablosu if oku("haneler.csv").startswith("koy,") else hane_tablosu
+        govde = govde.replace("<!--HANELER-->", tablo(klasor / "haneler.csv"))
     toc = "".join(f'<li><a href="#{a}">{re.sub(r"^[0-9]+[.] ", "", b)}</a></li>'
                   for a, b in re.findall(r'<h2 id="([^"]+)">(.*?)</h2>', govde))
     govde = govde.replace("<!--TOC-->", f"<nav aria-label=İçindekiler><b>İçindekiler</b><ol>{toc}</ol></nav>")

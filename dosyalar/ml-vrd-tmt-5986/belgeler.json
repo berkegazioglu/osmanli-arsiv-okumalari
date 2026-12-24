@@ -1,0 +1,195 @@
+[
+ {
+  "id": "dambaslar",
+  "baslik": "Dambaslar köyü",
+  "kunye": "Defter sayfası 2-5",
+  "harfiyen": [
+   "Hayrabolu kazasına tâbi Dambaslar karyesinde mukim ahali-i İslâmın emlak ve arazi ve temettuatı",
+   "Karye-i mezbur ahalisinin sene-i sabıka vergisinden bir senede cem’an vermiş oldukları 3.263 [?]",
+   "Karye-i mezbur ahalisinin sene-i sabıka a’şar ve rüsumundan bir senede cem’an vermiş oldukları 7.269, bedel-i kovan 2: 7.271",
+   "Hane 15, nüfus 47",
+   "Cümlesinin bir senede temettuatı 67.590"
+  ],
+  "tarih_imza": "Mühürler: Muhtar-ı evvel, imam ve bir kaza görevlisi [?]",
+  "gunumuz": [
+   "Dambaslar köyünde 15 hane, 47 nüfus vardır. Köyün yıllık geliri 67.590 kuruştur. Bir önceki yıl 3.263 kuruş vergi, yaklaşık 7.271 kuruş da öşür ve öbür resimler ödenmiştir.",
+   "Köyün on beş hanesinin hepsi Müslümandır ve neredeyse tamamı çiftçidir. En yüksek gelir Hasan oğlu Mehmed ile Ahmed oğlu Ali Ağa’nındır: ikisi köyün gelirinin yaklaşık beşte ikisini alır.",
+   "İki kişi o sırada askerdedir. Abdülaziz komşu Kazgancı Çiftliği’nde hizmetkârdır. Birinci hanenin reisinin adı okunamadı."
+  ]
+ },
+ {
+  "id": "mizrabli",
+  "baslik": "Mızrablı köyü",
+  "kunye": "Defter sayfası 5-6",
+  "harfiyen": [
+   "Hayrabolu kazasına tâbi Mızrablı karyesi ahalilerinin emlak ve arazi ve temettuatı",
+   "Karye-i mezbur ahalisinin sene-i sabıka vergisinden bir senede cem’an vermiş oldukları 1.547",
+   "Karye-i mezbur ahalisinin sene-i sabıka a’şar ve rüsumundan bir senede cem’an vermiş oldukları 4.801",
+   "Hane 5, nüfus 10",
+   "Cümlesinin bir senede temettuatı 44.008"
+  ],
+  "tarih_imza": "Mühürler: Üç köy mührü ve bir kaza mührü",
+  "gunumuz": [
+   "Mızrablı köyünde 5 hane, 10 nüfus vardır. Köyün yıllık geliri 44.008 kuruştur. Bir önceki yıl 1.547 kuruş vergi, yaklaşık 4.801 kuruş da öşür ve öbür resimler ödenmiştir.",
+   "Beş haneli köyün gelirinin yaklaşık üçte ikisi tek haneye, Hıdır Ağa’ya aittir. Beşinci hanenin ise malı yoktur, damadı hizmetkârlıkla yılda 400 kuruş kazanır."
+  ]
+ },
+ {
+  "id": "hanoglu",
+  "baslik": "Hanoğlu köyü",
+  "kunye": "Defter sayfası 6-9",
+  "harfiyen": [
+   "Hayrabolu kazasına tâbi Hanoğlu karyesi ahalilerinin emlak ve arazi ve temettuatı",
+   "Karye-i mezbur ahalisinin sene-i sabıka vergisinden bir senede cem’an vermiş oldukları 3.638",
+   "Karye-i mezbur ahalisinin sene-i sabıka a’şar ve rüsumundan bir senede cem’an vermiş oldukları 10.293, öbür resimlerle 10.302",
+   "Hane 13, nüfus 24",
+   "Cümlesinin bir senede temettuatı 95.315"
+  ],
+  "tarih_imza": "Mühürler: İmam, muhtar-ı evvel, muhtar-ı sani: karye-i Hanoğlu. Ayrıca bir kaza mührü",
+  "gunumuz": [
+   "Hanoğlu köyünde 13 hane, 24 nüfus vardır. Köyün yıllık geliri 95.315 kuruştur. Bir önceki yıl 3.638 kuruş vergi, yaklaşık 10.302 kuruş da öşür ve öbür resimler ödenmiştir.",
+   "Köyün muhtarları, çevredeki muhtarı olmayan yerleri de mühürler. Köyün adı bu mühürlerle doğrulanır.",
+   "Mestan askerde olduğu için tarlasını kiraya vermiştir, yılda 500 kuruş alır. İmam Ali Efendi vergi vermez."
+  ]
+ },
+ {
+  "id": "yavasca",
+  "baslik": "Yavaşça köyü",
+  "kunye": "Defter sayfası 9-11",
+  "harfiyen": [
+   "Kaza-i mezbureye tâbi Yavaşça karyesi ahalilerinin emlak ve arazi ve temettuu",
+   "Karye-i mezbur ahalisinin sene-i sabıka vergisinden bir senede cem’an vermiş oldukları 2.489",
+   "Karye-i mezbur ahalisinin sene-i sabıka a’şar ve rüsumundan bir senede cem’an vermiş oldukları 4.010, kovan resmi 7: 4.017",
+   "Hane 9, nüfus 22",
+   "Cümlesinin bir senede temettuatı 37.075"
+  ],
+  "tarih_imza": "Mühürler: Üç köy mührü ve bir kaza mührü",
+  "gunumuz": [
+   "Yavaşça köyünde 9 hane, 22 nüfus vardır. Köyün yıllık geliri 37.075 kuruştur. Bir önceki yıl 2.489 kuruş vergi, yaklaşık 4.017 kuruş da öşür ve öbür resimler ödenmiştir.",
+   "Gelirin beşte dördü iki haneden, Arnavud Hasan Ağa ile Ali Ağa’dan gelir. Üç kişi askerdedir. Köyün bir korucusu vardır."
+  ]
+ },
+ {
+  "id": "kemaller",
+  "baslik": "Kemaller köyü",
+  "kunye": "Defter sayfası 11-14",
+  "harfiyen": [
+   "Kaza-i mezbureye tâbi Kemaller karyesinde mukim ehl-i İslâmın emlak ve arazi ve temettuu",
+   "Karye-i mezbur ahalisinin sene-i sabıka vergisinden bir senede cem’an vermiş oldukları 2.263 [?]",
+   "Karye-i mezbur ahalisinin sene-i sabıka a’şar ve rüsumundan bir senede cem’an vermiş oldukları 5.529, kovan resmi 28: 5.557",
+   "Hane 12, nüfus 26",
+   "Cümlesinin bir senede temettuatı 51.401"
+  ],
+  "tarih_imza": "Mühürler: İki köy mührü ve bir kaza mührü",
+  "gunumuz": [
+   "Kemaller köyünde 12 hane, 26 nüfus vardır. Köyün yıllık geliri 51.401 kuruştur. Bir önceki yıl 2.263 kuruş vergi, yaklaşık 5.557 kuruş da öşür ve öbür resimler ödenmiştir.",
+   "Arıcılık en çok bu köyde görülür, hanelerin çoğunda kovan yazılıdır.",
+   "Mahmud oğlu Ahmed’in malı, tarlası, hayvanı yoktur. Hizmetkârlık yapacak gücü de kalmamıştır ve “şunun bunun ianesiyle”, yani başkalarının yardımıyla geçinir. Ondan vergi alınmaz."
+  ]
+ },
+ {
+  "id": "bayramsah",
+  "baslik": "Bayramşah köyü",
+  "kunye": "Defter sayfası 14-16",
+  "harfiyen": [
+   "Kaza-i mezbureye tâbi Bayramşah karyesinde mukim İslâmın emlak ve arazi ve temettuu",
+   "Karye-i mezbur ahalisinin sene-i sabıka vergisinden bir senede cem’an vermiş oldukları 1.909",
+   "Karye-i mezbur ahalisinin sene-i sabıka a’şar ve rüsumundan bir senede cem’an vermiş oldukları 3.211",
+   "Hane 10, nüfus 16",
+   "Cümlesinin bir senede temettuatı 31.208"
+  ],
+  "tarih_imza": "Mühürler: Okunamadı",
+  "gunumuz": [
+   "Bayramşah köyünde 10 hane, 16 nüfus vardır. Köyün yıllık geliri 31.208 kuruştur. Bir önceki yıl 1.909 kuruş vergi, yaklaşık 3.211 kuruş da öşür ve öbür resimler ödenmiştir.",
+   "On hanenin hepsi çiftçidir. En yüksek gelir, Musa oğlunun damadı Sadullah’ındır."
+  ]
+ },
+ {
+  "id": "cene",
+  "baslik": "Çene köyü",
+  "kunye": "Defter sayfası 18-22",
+  "harfiyen": [
+   "Kaza-i mezbureye tâbi Çene karyesi ahalilerinin emlak ve arazi ve temettuu",
+   "Karye-i mezbur ahalisinin sene-i sabıka vergisinden bir senede cem’an vermiş oldukları 5.375",
+   "Karye-i mezbur ahalisinin sene-i sabıka a’şar ve rüsumundan bir senede cem’an vermiş oldukları 17.472, öbür resimle 17.489",
+   "Hane 20, nüfus 56",
+   "Cümlesinin bir senede temettuatı 161.873"
+  ],
+  "tarih_imza": "Mühürler: Okunamadı",
+  "gunumuz": [
+   "Çene köyünde 20 hane, 56 nüfus vardır. Köyün yıllık geliri 161.873 kuruştur. Bir önceki yıl 5.375 kuruş vergi, yaklaşık 17.489 kuruş da öşür ve öbür resimler ödenmiştir.",
+   "Defterin en büyük ve en zengin köyüdür. Hane başına gelir 8.000 kuruşu geçer.",
+   "Birçok hanede oğullar babalarıyla birlikte çiftçilik yaptığı için gelirleri ayrıca yazılmaz. İki kişi hassa ordusundadır."
+  ]
+ },
+ {
+  "id": "buzagci",
+  "baslik": "Buzağcı köyü",
+  "kunye": "Defter sayfası 23-26",
+  "harfiyen": [
+   "Kaza-i mezbure muzafatından Buzağcı karyesinde mukim ehl-i İslâmın emlak ve arazi ve temettuu",
+   "Karye-i mezbur ahalisinin sene-i sabıka vergisinden bir senede cem’an vermiş oldukları 1.498",
+   "Karye-i mezbur ahalisinin sene-i sabıka a’şar ve rüsumundan bir senede cem’an vermiş oldukları 3.058, öbür resimlerle 3.066",
+   "Hane 16, nüfus 42",
+   "Cümlesinin bir senede temettuatı 28.469"
+  ],
+  "tarih_imza": "Mühürler: Muhtar-ı evvel, muhtar-ı sani, imam: karye-i Buzağcı",
+  "gunumuz": [
+   "Buzağcı köyünde 16 hane, 42 nüfus vardır. Köyün yıllık geliri 28.469 kuruştur. Bir önceki yıl 1.498 kuruş vergi, yaklaşık 3.066 kuruş da öşür ve öbür resimler ödenmiştir.",
+   "Hane başına geliri en düşük köydür. Himmet oğlu Ali ile bir oğlu hizmetkârlıkla geçinir."
+  ]
+ },
+ {
+  "id": "kucuk-koy",
+  "baslik": "Adı görülemeyen küçük köy",
+  "kunye": "Defter sayfası 28-29",
+  "harfiyen": [
+   "Kaza-i mezbureye tâbi [...]",
+   "Tahir, oğlu Emin: 5.054",
+   "Hasan oğlu Mehmed: 3.765, oğlu İbrahim",
+   "Çiftlik mutasarrıfı Deraliyyeli sarraf Misak Çorbacı: 30.641",
+   "Hane 3, nüfus 8, temettuat 39.460"
+  ],
+  "tarih_imza": "Mühürler: Hanoğlu köyünün muhtarları",
+  "gunumuz": [
+   "Üç haneli bir köydür. Gelirin dörtte üçü, İstanbullu sarraf Misak Çorbacı’nın buradaki çiftliğine aittir. İbrahim askerdedir. Köyün muhtarı olmadığı için bölümü Hanoğlu muhtarları mühürlemiştir.",
+   "Başlık satırı elimizdeki görüntüde kesik olduğu için köyün adı okunamadı."
+  ]
+ },
+ {
+  "id": "ciftlikler",
+  "baslik": "Çiftlikler",
+  "kunye": "Defter sayfası 17 ve 26-31",
+  "harfiyen": [
+   "Baçdar İlyas Çiftliği: Deraliyyeli [boş] Efendi",
+   "Kara Yahşi Çiftliği: Salih ve Mustafa Ağalar",
+   "Kazgancı Çiftliği: Hüseyin Ağa",
+   "[...] Çiftliği: [...] oğlu Ali. Merkumun biraderi kerimesi Hatice bint Ali",
+   "Arzulu [?] Çiftliği: Deraliyyeli sarraf Misak Çorbacı",
+   "Karacakılavuz Çiftliği: Tekfurdağlı Ahmed Bey",
+   "[Cib ?] Çiftliği: Tekfurdağlı Osman Bey",
+   "[...] Çiftliği: Burgazlı [?] Sadık Bey",
+   "Mandıra [?] nam mahal: Deraliyyeli Ali Efendi’nin sülüs hissesi; Hacı İsmail Ağa, Salih Ağa ve Mustafa Ağa’nın sülüs hissesi; Mehmed ve Abdullah’ın sülüs hissesi",
+   "Tatar Baçdar [?] Çiftliği: sülale-i Cengiziyye’den [...] Giray Sultan",
+   "[Kileci ?] Çiftliği: müşarünileyh [...] Giray Sultan"
+  ],
+  "tarih_imza": "Sahibi başka yerde oturan çiftliklerin bölümlerini çoğunlukla yakındaki köyün muhtarları mühürlemiştir.",
+  "gunumuz": [
+   "Çiftliklerin çoğunun sahibi orada oturmaz. Üçü İstanbullu, ikisi Tekirdağlı olarak yazılıdır. Bu kişilerin yerine köyün muhtarları mühür basmıştır.",
+   "Hatice, defterde kendi adıyla mal sahibi yazılan tek kadındır. Payının yıllık geliri 1.000 kuruştur.",
+   "İki çiftlik, defterin “Cengiz soyundan” dediği bir Giray Sultan’ındır. Giraylar, Kırım’ı yöneten han ailesidir. Bu ailede “sultan” sözü hanedanın erkek üyeleri için kullanılır. Kişinin ilk adı kesin okunamadı."
+  ]
+ },
+ {
+  "id": "ek",
+  "baslik": "27. sayfaya iliştirilmiş kâğıt",
+  "kunye": "Ek 27/1",
+  "harfiyen": [
+   "[...] ruznamçe [?] [...] 1180 [?]"
+  ],
+  "tarih_imza": "Altında 1497 rakamı",
+  "gunumuz": [
+   "Maliye kâtiplerinin kullandığı siyakat yazısıyla yazılmış küçük bir kâğıttır, metni okunamadı. Tarih doğru okunduysa 1766-1767’ye, yani defterden yaklaşık seksen yıl öncesine aittir."
+  ]
+ }
+]

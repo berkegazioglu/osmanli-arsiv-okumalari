@@ -11,6 +11,7 @@ El yazısı Osmanlı Arşivi belgelerinin **satır satır Latin harflerine aktar
 | [HR.SFR.04. 756/100](dosyalar/hr-sfr-04-756-100/belgeler.json) | Pasaportsuz göç eden Şumnulu Hayri | Mayıs 1897 | 1 |
 | [DH.EUM.AYŞ. 70/21](dosyalar/dh-eum-ays-70-21/belgeler.json) | Yunan işgalindeki Tekirdağ ve Çorlu'dan kaçan iki kişinin polis ifadesi | Nisan 1921 | 2 |
 | [ML.VRD.TMT.d. 12593](dosyalar/ml-vrd-tmt-12593/belgeler.json) | Şumnu'nun Akdere köyü, gelir defteri (162 hane) | 1845 | 57 |
+| [ML.VRD.TMT.d. 5986](dosyalar/ml-vrd-tmt-5986/belgeler.json) | Hayrabolu'nun köyleri ve çiftlikleri, gelir defteri (Dambaslar, Çene, Hanoğlu ve çevresi) | 1845 | 11 |
 
 ## Okumalar ne kadar güvenilir?
 
