@@ -4,8 +4,8 @@ El yazısı Osmanlı Arşivi belgelerinin **satır satır Latin harflerine aktar
 
 | Dosya | Konu | Tarih | Belge |
 |---|---|---|---|
-| [DH.KMS. 2/29](dosyalar/dh-kms-2-29/belgeler.json) | Batı Trakya'da Müslüman ve Rum köylülere yapılanlar, göç, Bulgar hükümetinin yalanlaması | 26 Ekim – 14 Aralık 1913 | 13 |
-| [DH.MKT. 677/30](dosyalar/dh-mkt-677-30/belgeler.json) | Malkara Kavakçeşme'de göçmenlere bırakılan arazi (yalnızca kalem notu okundu) | 1899 – 1903 | 1 |
+| [DH.KMS. 2/29](dosyalar/dh-kms-2-29/belgeler.json) | Batı Trakya'da Müslüman ve Rum köylülere yapılanlar, göç, Bulgar hükümetinin yalanlaması | 26 Ekim – 14 Aralık 1913 | 15 |
+| [DH.MKT. 677/30](dosyalar/dh-mkt-677-30/belgeler.json) | Malkara Kavakçeşme'de göçmenlere bırakılan arazi ve rütbe önerisi | 1899 – 1903 | 3 |
 | [DH.MKT. 2280/79](dosyalar/dh-mkt-2280-79/belgeler.json) | Alay Bey Çiftliği'nden Kavakçeşme göçmenlerine toprak | Aralık 1899 | 1 |
 | [DH.MKT. 1520/18](dosyalar/dh-mkt-1520-18/belgeler.json) | Malkara Dereköy'deki Şumnu göçmenleri | Temmuz 1888 | 1 |
 | [HR.SFR.04. 756/100](dosyalar/hr-sfr-04-756-100/belgeler.json) | Pasaportsuz göç eden Şumnulu Hayri | Mayıs 1897 | 1 |
@@ -14,7 +14,7 @@ El yazısı Osmanlı Arşivi belgelerinin **satır satır Latin harflerine aktar
 
 ## Okumalar ne kadar güvenilir?
 
-- Okumalar **yapay zekâ yardımıyla** yapıldı. DH.KMS. 2/29’daki 13 belgeden 10’u, uzmanların 2009’da yayımladığı metinle karşılaştırılıp düzeltildi. **Günümüz Türkçesi çeviriler uzman onayından geçmedi**. Akademik veya resmî kullanımdan önce aslıyla karşılaştırın.
+- Okumalar **yapay zekâ yardımıyla** yapıldı. DH.KMS. 2/29’daki 15 belgeden 10’u, uzmanların 2009’da yayımladığı metinle karşılaştırılıp düzeltildi. **Günümüz Türkçesi çeviriler uzman onayından geçmedi**. Akademik veya resmî kullanımdan önce aslıyla karşılaştırın.
 - `[?]` okumanın kesin olmadığını, `[...]` okunamayan veya elde olmayan yeri gösterir.
 - Belgeler dönemin tarafsız tutanağı değildir. DH.KMS. 2/29 olayları Osmanlı makamlarının ve kaçan köylülerin ağzından anlatır. Bulgar hükümeti bu iddiaları reddetmiştir, bu cevap da dosyada yer alır. Metinler tarih araştırması için sunulur, bugünkü hiçbir halkı suçlamak için değil.
 
