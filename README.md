@@ -14,6 +14,7 @@ El yazısı Osmanlı Arşivi belgelerinin **satır satır Latin harflerine aktar
 | [BEO 4613/345903](dosyalar/beo-4613-345903/belgeler.json) | Tekirdağ Yağcı’daki Musa Baba Zaviyesi’nin 1817 tarihli fermanının aranması | Kasım 1919 – Ocak 1920 | 3 |
 | [HR.MKT. 772/23](dosyalar/hr-mkt-772-23/belgeler.json) | Tekirdağ Yağcı Çiftliği’nin borç yüzünden satılmasının istenmesi | Ocak 1872 – Ocak 1873 | 6 |
 | [EV.d. 12988](dosyalar/ev-d-12988/belgeler.json) | Tekirdağ’daki vakıf topraklarının bir aylık devir ve miras defteri (60 kayıt) | Aralık 1846 – Ocak 1847 | 6 |
+| [A.}MKT. 230/49](dosyalar/a-mkt-230-49/belgeler.json) | Tekirdağ Köpekli Çiftliği ağasının 27.350 kuruş borcu | Ekim 1849 | 2 |
 | [ML.VRD.TMT.d. 6397](dosyalar/ml-vrd-tmt-6397/belgeler.json) | Tekirdağ’ın Müslüman köyleri ve çiftlikleri, mal defteri (29 köy, 381 kayıt, 26 çiftlik) | 1845 | 3 |
 | [ML.VRD.TMT.d. 12593](dosyalar/ml-vrd-tmt-12593/belgeler.json) | Şumnu'nun Akdere köyü, gelir defteri (162 hane) | 1845 | 57 |
 | [ML.VRD.TMT.d. 5986](dosyalar/ml-vrd-tmt-5986/belgeler.json) | Hayrabolu'nun köyleri ve çiftlikleri, gelir defteri (Dambaslar, Çene, Hanoğlu ve çevresi) | 1845 | 11 |
