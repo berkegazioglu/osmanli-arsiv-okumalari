@@ -6,6 +6,8 @@ El yazısı Osmanlı Arşivi belgelerinin **satır satır Latin harflerine aktar
 |---|---|---|---|
 | [DH.KMS. 2/29](dosyalar/dh-kms-2-29/belgeler.json) | Batı Trakya'da Müslüman ve Rum köylülere yapılanlar, göç, Bulgar hükümetinin yalanlaması | 26 Ekim – 14 Aralık 1913 | 15 |
 | [HR.SFR.04. 417/57](dosyalar/hr-sfr-04-417-57/belgeler.json) | Meriç köylerindeki saldırılar için Osmanlı notaları ve Bulgaristan’ın cevabı (Osmanlıca ve Fransızca) | Kasım 1913 – Şubat 1914 | 6 |
+| [DH.MKT. 78/27](dosyalar/dh-mkt-78-27/koyler.csv) | Edirne vilayetinde göçmenlerin kurduğu 177 köyün defteri | Mayıs – Eylül 1893 | 4 |
+| [DH.MKT. 1356/65](dosyalar/dh-mkt-1356-65/belgeler.json) | İpsala’daki Tuna göçmenlerinin toprak isteği | Temmuz 1886 | 2 |
 | [DH.MKT. 677/30](dosyalar/dh-mkt-677-30/belgeler.json) | Malkara Kavakçeşme'de göçmenlere bırakılan arazi ve rütbe önerisi | 1899 – 1903 | 3 |
 | [DH.MKT. 2280/79](dosyalar/dh-mkt-2280-79/belgeler.json) | Alay Bey Çiftliği'nden Kavakçeşme göçmenlerine toprak | Aralık 1899 | 1 |
 | [DH.MKT. 1520/18](dosyalar/dh-mkt-1520-18/belgeler.json) | Malkara Dereköy'deki Şumnu göçmenleri | Temmuz 1888 | 1 |
