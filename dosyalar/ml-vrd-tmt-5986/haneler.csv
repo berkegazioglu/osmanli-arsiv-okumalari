@@ -14,11 +14,11 @@ Dambaslar,12,"Osman, Mustafa oğlu",,1.377
 Dambaslar,13,Nazır [?] oğlu Ahmed,kardeşi Mehmed (asker),2.287
 Dambaslar,14,Hasan Ağa oğlu Hüseyin,kardeşi Halil,4.779
 Dambaslar,15,Hasan Ağa oğlu Mehmed oğlu Mustafa,kardeşleri Hasan ve Mehmed Salim,2.849
-Mızrablı,1,"Hıdır Ağa, Zeynel oğlu",oğlu Zeynel,28.243
-Mızrablı,2,Yekçeşm (tek gözlü) Mustafa,oğlu Mehmed Ali,12.257
-Mızrablı,3,"İbrahim, Ahmed oğlu",,2.084
-Mızrablı,4,Salih (asker),kardeşi Ali,1.024
-Mızrablı,5,Çotura [?] Ali (malı yok),damadı Mehmed (hizmetkâr),400
+Mızrablı (Muzruplu),1,"Hıdır Ağa, Zeynel oğlu",oğlu Zeynel,28.243
+Mızrablı (Muzruplu),2,Yekçeşm (tek gözlü) Mustafa,oğlu Mehmed Ali,12.257
+Mızrablı (Muzruplu),3,"İbrahim, Ahmed oğlu",,2.084
+Mızrablı (Muzruplu),4,Salih (asker),kardeşi Ali,1.024
+Mızrablı (Muzruplu),5,Çotura [?] Ali (malı yok),damadı Mehmed (hizmetkâr),400
 Hanoğlu,1,Hoca oğlu Mehmed,"kardeşi Ahmed, oğulları Ferhad ve Hüseyin",24.232
 Hanoğlu,2,Tatar Ahmed,,7.449
 Hanoğlu,3,Ömer Ağa,kardeşi Osman,17.905
@@ -63,26 +63,26 @@ Bayramşah,7,Hoca oğlu Hasan,,1.374
 Bayramşah,8,Pehlivan oğlu Hasan,babası Süleyman,475
 Bayramşah,9,Ali oğlu Şakir,,2.458
 Bayramşah,10,Musa oğlu damadı Sadullah,,8.303
-Çene,1,[Kırmacı ?] oğlu Ahmed,oğlu Şakir,16.311
-Çene,2,Köse oğlu Mustafa,oğlu Ali,11.046
-Çene,3,Köse oğlu Ahmed,,11.410
-Çene,4,[Kırmacı ?] oğlu Halil,,8.563
-Çene,5,Derviş Ali,oğlu Hüseyin,7.968
-Çene,6,[Kırmacı ?] oğlu Süleyman,,2.852
-Çene,7,Ömer oğlu Sefer,eniştesi Mehmed,3.454
-Çene,8,[Kırmacı ?] oğlu Mehmed Ali,,11.341
-Çene,9,Köse oğlu İsmail,,4.210
-Çene,10,Kara Hüseyin oğlu Hüseyin,damadı Talib,8.064
-Çene,11,Arnavud Mustafa,"oğulları Mahmud (asker), Mehmed ve Ahmed",12.597
-Çene,12,Ali Çorbacı,oğlu Hüseyin ve adı yazılmayan bir oğlu,9.901
-Çene,13,Topal Hüseyin,,9.855
-Çene,14,Derviş Şakir,oğlu Mehmed,6.041
-Çene,15,İmam Burgazlı Ali Efendi,,300
-Çene,16,Tanburacı Mustafa,oğlu Hasan,1.140
-Çene,17,[...] oğlu Mustafa,oğlu İsmail,8.337
-Çene,18,Alişah oğlu Hasan,kardeşi Süleyman (asker) ve adı yazılmayan bir kardeşi,8.687
-Çene,19,Ömer oğlu İlyas,,8.301
-Çene,20,Arif Ağa,oğlu Mustafa,11.491
+Çene (Çeneköy),1,[Kırmacı ?] oğlu Ahmed,oğlu Şakir,16.311
+Çene (Çeneköy),2,Köse oğlu Mustafa,oğlu Ali,11.046
+Çene (Çeneköy),3,Köse oğlu Ahmed,,11.410
+Çene (Çeneköy),4,[Kırmacı ?] oğlu Halil,,8.563
+Çene (Çeneköy),5,Derviş Ali,oğlu Hüseyin,7.968
+Çene (Çeneköy),6,[Kırmacı ?] oğlu Süleyman,,2.852
+Çene (Çeneköy),7,Ömer oğlu Sefer,eniştesi Mehmed,3.454
+Çene (Çeneköy),8,[Kırmacı ?] oğlu Mehmed Ali,,11.341
+Çene (Çeneköy),9,Köse oğlu İsmail,,4.210
+Çene (Çeneköy),10,Kara Hüseyin oğlu Hüseyin,damadı Talib,8.064
+Çene (Çeneköy),11,Arnavud Mustafa,"oğulları Mahmud (asker), Mehmed ve Ahmed",12.597
+Çene (Çeneköy),12,Ali Çorbacı,oğlu Hüseyin ve adı yazılmayan bir oğlu,9.901
+Çene (Çeneköy),13,Topal Hüseyin,,9.855
+Çene (Çeneköy),14,Derviş Şakir,oğlu Mehmed,6.041
+Çene (Çeneköy),15,İmam Burgazlı Ali Efendi,,300
+Çene (Çeneköy),16,Tanburacı Mustafa,oğlu Hasan,1.140
+Çene (Çeneköy),17,[...] oğlu Mustafa,oğlu İsmail,8.337
+Çene (Çeneköy),18,Alişah oğlu Hasan,kardeşi Süleyman (asker) ve adı yazılmayan bir kardeşi,8.687
+Çene (Çeneköy),19,Ömer oğlu İlyas,,8.301
+Çene (Çeneköy),20,Arif Ağa,oğlu Mustafa,11.491
 Buzağcı,1,Hasan oğlu Süleyman,oğlu Ali (asker [?]),1.429
 Buzağcı,2,Küçük Ali oğlu Hüseyin,,3.200
 Buzağcı,3,Mehmed Ali oğlu Hasan,,4.375
