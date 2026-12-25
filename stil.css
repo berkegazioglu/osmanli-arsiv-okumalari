@@ -32,3 +32,7 @@ mark{background:none;color:var(--an);font:600 12px system-ui}
 .sirala th button::before,.sirala th button::after{content:"";position:absolute;right:8px;border:4px solid transparent}
 .sirala th button::before{top:calc(50% - 10px);border-bottom:5px solid var(--mut)}.sirala th button::after{top:calc(50% + 1px);border-top:5px solid var(--mut)}
 .sirala th[aria-sort=ascending] button::after,.sirala th[aria-sort=descending] button::before{visibility:hidden}
+.suzgec{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:end;clear:both;margin:14px 0 10px;font-size:14px}.suzgec label{display:grid;gap:3px;color:var(--mut)}
+.suzgec input,.suzgec select{font:inherit;font-size:16px;color:var(--ink);background:var(--bg);border:1px solid var(--line);padding:7px 9px;max-width:100%}.suzgec input{width:300px}.suzgec output{padding:8px 0;font-variant-numeric:tabular-nums}
+.suzgec+.tw{max-height:75vh;overflow:auto;margin-top:0;border-bottom:1px solid var(--line)}.suzgec+.tw th{position:sticky;top:0;z-index:1}
+.ara td{min-width:0}.ara td:first-child{min-width:0}.ara .gen{min-width:230px}.ara .ort{min-width:130px}

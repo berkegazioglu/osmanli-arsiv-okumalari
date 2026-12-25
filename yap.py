@@ -58,6 +58,30 @@ def mal_tablosu(yol):
             f'<tbody>{satir}</tbody></table></div><script src="siralama.js"></script>')
 
 
+def liste_tablosu(yol, sutunlar, ornek):
+    """CSV dosyasını aranabilir ve sıralanabilir tabloya çevirir. Sütun: (CSV'deki ad, başlık, özellik, hücre sınıfı)."""
+    bas = "".join(f"<th{' ' + o if o else ''}>{b}</th>" for _, b, o, _ in sutunlar)
+    satir = "".join("<tr>" + "".join(f'<td{f" class={c}" if c else ""}>{isaretle(h[a])}</td>' for a, _, _, c in sutunlar) + "</tr>"
+                    for h in csv.DictReader(yol.open(encoding="utf-8")))
+    return (f'<div class="tw"><table class="sirala ara" data-ornek="{ornek}"><thead><tr>{bas}</tr></thead><tbody>{satir}</tbody></table></div>'
+            '<script src="suzgec.js"></script><script src="siralama.js"></script>')
+
+
+def detay_tablosu(yol):
+    """Tarlası, hayvanı ve vergisi de çıkarılmış gelir defterleri."""
+    return liste_tablosu(yol, [("koy", "Yer", "data-secim", ""), ("hane", "Hane", "data-sayi", ""), ("reis", "Hane reisi", "", "ort"),
+                               ("diger", "Öbür erkekler", "", "ort"), ("ekili", "Ekili tarla", "data-sayi", ""), ("ekilmeyen", "Ekilmeyen", "data-sayi", ""),
+                               ("cayir", "Çayır", "data-sayi", ""), ("bag", "Bağ", "data-sayi", ""), ("hayvanlar", "Hayvanlar ve notlar", "", "gen"),
+                               ("vergi", "Vergi", "data-sayi", ""), ("osur", "Öşür", "data-sayi", ""), ("gelir", "Gelir", "data-sayi", "")], "Ad, köy ya da hayvan")
+
+
+def kisi_tablosu(yol):
+    """Yoklama defterlerindeki kişilerin listesi."""
+    return liste_tablosu(yol, [("kisi", "Kişi", "", "ort"), ("yas", "Yaş", "data-sayi", ""), ("yer", "Köy ya da mahalle", "", "ort"), ("olay", "Olay", "data-secim", ""),
+                               ("ayrinti", "Ayrıntı", "", "gen"), ("memleket", "Memleket", "", ""), ("din", "Topluluk", "data-secim", ""),
+                               ("bolum", "Bölüm", "data-secim", "ort"), ("goruntu", "Görüntü", "data-sayi", ""), ("no", "No.", "data-sayi", "")], "Ad, köy ya da memleket")
+
+
 def sayfa(baslik, ozet, govde):
     b, o = html.escape(baslik), html.escape(ozet)
     return (f'<!DOCTYPE html>\n<html lang="tr"><head><meta charset="utf-8">'
@@ -74,8 +98,10 @@ for klasor in sorted(p for p in (KOK / "dosyalar").iterdir() if p.is_dir()):
     govde = oku("sayfa.html").replace("<!--BELGELER-->", "".join(belge(i, b) for i, b in enumerate(belgeler, 1)))
     if (klasor / "haneler.csv").exists():
         ilk = oku("haneler.csv")
-        tablo = mal_tablosu if ilk.startswith("koy,kayit,") else koy_tablosu if ilk.startswith("koy,") else hane_tablosu
+        tablo = detay_tablosu if ilk.startswith("koy,hane,reis,") else mal_tablosu if ilk.startswith("koy,kayit,") else koy_tablosu if ilk.startswith("koy,") else hane_tablosu
         govde = govde.replace("<!--HANELER-->", tablo(klasor / "haneler.csv"))
+    if (klasor / "kisiler.csv").exists():
+        govde = govde.replace("<!--KISILER-->", kisi_tablosu(klasor / "kisiler.csv"))
     toc = "".join(f'<li><a href="#{a}">{re.sub(r"^[0-9]+[.] ", "", b)}</a></li>'
                   for a, b in re.findall(r'<h2 id="([^"]+)">(.*?)</h2>', govde))
     govde = govde.replace("<!--TOC-->", f"<nav aria-label=İçindekiler><b>İçindekiler</b><ol>{toc}</ol></nav>")

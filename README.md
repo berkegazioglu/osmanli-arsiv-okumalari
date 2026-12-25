@@ -41,6 +41,7 @@ El yazısı Osmanlı Arşivi belgelerinin **satır satır Latin harflerine aktar
 | [ML.VRD.TMT.d. 6397](dosyalar/ml-vrd-tmt-6397/belgeler.json) | Tekirdağ’ın Müslüman köyleri ve çiftlikleri, mal defteri (29 köy, 381 kayıt, 26 çiftlik) | 1845 | 3 |
 | [ML.VRD.TMT.d. 5213](dosyalar/ml-vrd-tmt-5213/belgeler.json) | Babaeski’nin Sarıcaali köyü, gelir defteri (6 hane) | 1845 | 8 |
 | [ML.VRD.TMT.d. 12593](dosyalar/ml-vrd-tmt-12593/belgeler.json) | Şumnu'nun Akdere köyü, gelir defteri (162 hane) | 1845 | 57 |
+| [ML.VRD.TMT.d. 5983](dosyalar/ml-vrd-tmt-5983/belgeler.json) | Hayrabolu’nun Parmaksız, Delibedir ve Canhıdır köyleri, gelir defteri (59 hane, bir çiftlik) | 29 Aralık 1845 | 4 |
 | [ML.VRD.TMT.d. 5986](dosyalar/ml-vrd-tmt-5986/belgeler.json) | Hayrabolu'nun köyleri ve çiftlikleri, gelir defteri (Dambaslar, Çene, Hanoğlu ve çevresi) | 1845 | 11 |
 
 ## Okumalar ne kadar güvenilir?

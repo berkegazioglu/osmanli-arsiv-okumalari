@@ -1,0 +1,67 @@
+[
+ {
+  "id": "parmaksiz",
+  "baslik": "Parmaksız köyü",
+  "kunye": "Görüntü 1-3",
+  "harfiyen": [
+   "Edirne eyaleti dâhilinde kâin kazalardan Hayrabolu kazasına tâbi Parmaksız karyesinde sâkin ehl-i İslâmın emlak ve arazi ve temettuatı",
+   "Karye-i mezbur ahalisinin sene-i sabıka vergisinden bir senede cem’an vermiş oldukları 3.227",
+   "Karye-i mezbur ahalisinin sene-i sabıka a’şar ve rüsumundan bir senede cem’an vermiş oldukları 7.980, bedel-i öşr-i kovan 4: 7.984",
+   "Hane 13, nüfus 23",
+   "Cümlesinin bir senede temettuatı 72.745"
+  ],
+  "tarih_imza": "Bu satırlar defterin başlık ve toplam satırlarıdır, haneler yukarıdaki tablodadır.",
+  "gunumuz": [
+   "Edirne eyaletinde Hayrabolu kazasına bağlı Parmaksız köyünde oturan Müslümanların malları, tarlaları ve gelirleri. Köyde 13 hane, 23 nüfus vardır. Bir önceki yıl 3.227 kuruş vergi, 7.984 kuruş öşür ve resim ödenmiştir. Yıllık gelir 72.745 kuruştur.",
+   "Gelirin yaklaşık yarısı tek haneye, Paşa oğlu Halil’e aittir. On üçüncü hanenin sahibi küçük yaştaki Mustafa’dır, tarlasının çoğunu kiraya verir."
+  ]
+ },
+ {
+  "id": "ciftlik",
+  "baslik": "[Hasıllı ?] Çiftliği",
+  "kunye": "Görüntü 3",
+  "harfiyen": [
+   "Kaza-yı mezbura tâbi [Hasıllı ?] Çiftliği’nde kâin Paşa oğlu Bayezid Ağa’nın emlak ve arazi ve temettuatı",
+   "Hane 1, nüfus 4",
+   "Temettuatı 47.252"
+  ],
+  "tarih_imza": "Çiftlik, Parmaksız ile Delibedir arasında ayrı yazılmıştır.",
+  "gunumuz": [
+   "Aynı kazaya bağlı [Hasıllı ?] Çiftliği, Paşa oğlu Bayezid Ağa’nındır. Çiftlikte 1.150 dönüm tarla, 13 dönüm çayır ve 4 dönüm bağ vardır. Yıllık geliri 47.252 kuruştur. Bu gelir, Parmaksız köyünün bütün gelirinin üçte ikisine yakındır."
+  ]
+ },
+ {
+  "id": "delibedir",
+  "baslik": "Delibedir köyü",
+  "kunye": "Görüntü 3-6",
+  "harfiyen": [
+   "Karye-i mezbur ahalisinin sene-i sabıka vergisinden bir senede cem’an vermiş oldukları 5.161",
+   "Karye-i mezbur ahalisinin sene-i sabıka a’şar ve rüsumundan bir senede cem’an vermiş oldukları 9.393 [?], öbür resimlerle 9.409 [?]",
+   "Hane 34, nüfus 72",
+   "Cümlesinin bir senede temettuatı 89.086"
+  ],
+  "tarih_imza": "Mühürler: İmam, muhtar-ı evvel, muhtar-ı sani ve bir köy görevlisi",
+  "gunumuz": [
+   "Delibedir köyünde 34 hane, 72 nüfus vardır. Bir önceki yıl 5.161 kuruş vergi, yaklaşık 9.409 kuruş öşür ve öbür resimler ödenmiştir. Yıllık gelir 89.086 kuruştur.",
+   "Köyde çiftçilerin dışında bir sığırtmaç, iki demirci ve bir hizmetkâr yazılıdır. Demircilerden İstefani [?] Kıbtî olarak kaydedilmiştir.",
+   "17. hanedeki Ali’nin kardeşi İbrahim için defter “yıllardır askerde olup hayatta olup olmadığı bilinmiyor” der. Öbür kardeşi Mustafa da kayıptır. 33. hanedeki Çakır Ahmed’in evinden başka malı yoktur, çalışmaya gücü yetmediği için komşularının yardımıyla geçinir."
+  ]
+ },
+ {
+  "id": "canhidir",
+  "baslik": "Can Hızır (Canhıdır) köyü",
+  "kunye": "Görüntü 7-8",
+  "harfiyen": [
+   "Kaza-yı mezbura tâbi Canı Hızır karyesinde mukim ehl-i İslâmın emlak ve arazi ve temettuatı",
+   "Karye-i mezbur ahalisinin sene-i sabıka vergisinden bir senede cem’an vermiş oldukları 3.118",
+   "Karye-i mezbur ahalisinin a’şar ve rüsumundan bir senede cem’an vermiş oldukları 6.191, bedel-i öşr-i kovan 16: 6.207",
+   "Hane 12, nüfus 28",
+   "Cümlesinin bir senede temettuatı 58.635"
+  ],
+  "tarih_imza": "Mühürler: Muhtar-ı evvel, muhtar-ı sani, köy imamı Mehmed Efendi ve bir kaza görevlisi",
+  "gunumuz": [
+   "Can Hızır (Canhıdır) köyünde 12 hane, 28 nüfus vardır. Bir önceki yıl 3.118 kuruş vergi, 6.207 kuruş öşür ve arı kovanı resmi ödenmiştir. Yıllık gelir 58.635 kuruştur.",
+   "En yüksek iki gelir, Ahmed oğlu Süleyman Çorbacı ile Delilbaşızade Haşim Ağa’nındır. İkisi köy gelirinin yaklaşık yarısını alır."
+  ]
+ }
+]
