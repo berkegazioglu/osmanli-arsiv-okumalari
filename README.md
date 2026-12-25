@@ -9,6 +9,7 @@ El yazısı Osmanlı Arşivi belgelerinin **satır satır Latin harflerine aktar
 | [DH.MKT. 2280/79](dosyalar/dh-mkt-2280-79/belgeler.json) | Alay Bey Çiftliği'nden Kavakçeşme göçmenlerine toprak | Aralık 1899 | 1 |
 | [DH.MKT. 1520/18](dosyalar/dh-mkt-1520-18/belgeler.json) | Malkara Dereköy'deki Şumnu göçmenleri | Temmuz 1888 | 1 |
 | [HR.SFR.04. 756/100](dosyalar/hr-sfr-04-756-100/belgeler.json) | Pasaportsuz göç eden Şumnulu Hayri | Mayıs 1897 | 1 |
+| [ML.EEM. 775/21](dosyalar/ml-eem-775-21/belgeler.json) | Sarıcaali köyünün öşür borcu yüzünden Sofulu’daki evini yitiren Rusçuk göçmeni Osman Hâzım | Aralık 1909 – Ağustos 1910 | 9 |
 | [DH.SYS. 112/93](dosyalar/dh-sys-112-93/belgeler.json) | Tekirdağ Sırt Çiftliği için Rus konsolos vekilinin istediği 9.323 lira ve soruşturma | Kasım 1912 – Nisan 1914 | 15 |
 | [DH.KMS. 60-3/46](dosyalar/dh-kms-60-3-46/belgeler.json) | Yunan işgalindeki Ezine köylerinde öldürülenler ve Bergos ile Geyikli halkının kaçışı | Mayıs 1922 | 7 |
 | [DH.EUM.AYŞ. 70/21](dosyalar/dh-eum-ays-70-21/belgeler.json) | Yunan işgalindeki Tekirdağ ve Çorlu'dan kaçan iki kişinin polis ifadesi | Nisan 1921 | 2 |
