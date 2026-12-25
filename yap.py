@@ -100,7 +100,12 @@ binlik = lambda n: f"{n:,}".replace(",", ".")
 satir_say = lambda yol: sum(1 for _ in csv.DictReader(yol.open(encoding="utf-8"))) if yol.exists() else 0
 
 liste, n_dosya, n_sayfa, n_belge, n_hane, n_kisi = "", 0, 0, 0, 0, 0
-for klasor in sorted(p for p in (KOK / "dosyalar").iterdir() if p.is_dir()):
+# Ana sayfada en son eklenen dosya en üstte durur (kunye.json "eklendi": YYYY-AA-GG SS:DD:ss, UTC)
+def eklendi(p):
+    return json.loads((p / "kunye.json").read_text(encoding="utf-8"))["eklendi"]
+
+
+for klasor in sorted((p for p in (KOK / "dosyalar").iterdir() if p.is_dir()), key=eklendi, reverse=True):
     oku = lambda ad: (klasor / ad).read_text(encoding="utf-8")
     k, belgeler = json.loads(oku("kunye.json")), json.loads(oku("belgeler.json"))
     govde = oku("sayfa.html").replace("<!--BELGELER-->", "".join(belge(i, b) for i, b in enumerate(belgeler, 1)))
