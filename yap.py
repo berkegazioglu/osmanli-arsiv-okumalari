@@ -35,7 +35,7 @@ def hane_tablosu(yol):
         for h in csv.DictReader(yol.open(encoding="utf-8")))
     return ('<div class="tw"><table class="hane sirala"><thead><tr><th data-sayi>Hane</th><th>Hane reisi</th><th>Varlık</th><th data-sayi>Gelir (kuruş)</th>'
             "<th data-sayi>Gelir, altın</th><th data-sayi>Gelir, düzeltilmiş</th><th data-sayi>Vergi (kuruş)</th><th data-sayi>Vergi, altın</th><th data-sayi>Vergi, düzeltilmiş</th>"
-            f"</tr></thead><tbody>{satir}</tbody></table></div><script src=\"siralama.js\"></script>")
+            f"</tr></thead><tbody>{satir}</tbody></table></div>")
 
 
 def koy_tablosu(yol):
@@ -47,7 +47,7 @@ def koy_tablosu(yol):
         satir += "<tr>" + "".join(f"<td>{isaretle(x)}</td>" for x in [*h.values(), *gram]) + "</tr>"
     return ('<div class="tw"><table class="sirala"><thead><tr><th>Köy</th><th data-sayi>Hane</th><th>Hane reisi</th><th>Adı geçen öbür erkekler</th>'
             "<th data-sayi>Gelir (kuruş)</th><th data-sayi>Gelir, altın</th><th data-sayi>Gelir, düzeltilmiş</th></tr></thead>"
-            f'<tbody>{satir}</tbody></table></div><script src="siralama.js"></script>')
+            f'<tbody>{satir}</tbody></table></div>')
 
 
 def mal_tablosu(yol):
@@ -55,7 +55,7 @@ def mal_tablosu(yol):
     satir = "".join("<tr>" + "".join(f"<td>{isaretle(x)}</td>" for x in h.values()) + "</tr>" for h in csv.DictReader(yol.open(encoding="utf-8")))
     return ('<div class="tw"><table class="sirala"><thead><tr><th>Köy</th><th data-sayi>Kayıt</th><th>Defterdeki ad</th><th>Günümüz Türkçesiyle</th>'
             "<th data-sayi>Arazi (kile)</th><th data-sayi>Bağ (dönüm)</th><th>Ayrıca</th><th data-sayi>Değer (kuruş)</th></tr></thead>"
-            f'<tbody>{satir}</tbody></table></div><script src="siralama.js"></script>')
+            f'<tbody>{satir}</tbody></table></div>')
 
 
 def liste_tablosu(yol, sutunlar, ornek):
@@ -63,8 +63,7 @@ def liste_tablosu(yol, sutunlar, ornek):
     bas = "".join(f"<th{' ' + o if o else ''}>{b}</th>" for _, b, o, _ in sutunlar)
     satir = "".join("<tr>" + "".join(f'<td{f" class={c}" if c else ""}>{isaretle(h[a])}</td>' for a, _, _, c in sutunlar) + "</tr>"
                     for h in csv.DictReader(yol.open(encoding="utf-8")))
-    return (f'<div class="tw"><table class="sirala ara" data-ornek="{ornek}"><thead><tr>{bas}</tr></thead><tbody>{satir}</tbody></table></div>'
-            '<script src="suzgec.js"></script><script src="siralama.js"></script>')
+    return (f'<div class="tw"><table class="sirala ara" data-ornek="{ornek}"><thead><tr>{bas}</tr></thead><tbody>{satir}</tbody></table></div>')
 
 
 def detay_tablosu(yol):
@@ -83,6 +82,12 @@ def kisi_tablosu(yol):
 
 
 def sayfa(baslik, ozet, govde):
+    # Kodlar sayfanın sonunda, birer kez yüklenir: her tablo işlenir, düğmeler çiftlenmez.
+    govde = re.sub(r'<script src="(?:suzgec|siralama)[.]js"></script>', "", govde)
+    if "sirala ara" in govde:
+        govde += '\n<script src="suzgec.js"></script>'
+    if re.search(r'<table class="[^"]*sirala', govde):
+        govde += '\n<script src="siralama.js"></script>'
     b, o = html.escape(baslik), html.escape(ozet)
     return (f'<!DOCTYPE html>\n<html lang="tr"><head><meta charset="utf-8">'
             f'<meta name="viewport" content="width=device-width,initial-scale=1"><title>{b}</title>'
