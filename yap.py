@@ -96,7 +96,29 @@ def sayfa(baslik, ozet, govde):
             f'<link rel="stylesheet" href="stil.css"></head><body><main>\n{govde}\n</main></body></html>\n')
 
 
-liste = ""
+Y = json.loads((KOK / "yazilar" / "yazilar.json").read_text(encoding="utf-8"))
+YAZI = {y["dosya"]: (KOK / "yazilar" / f'{y["dosya"]}.html').read_text(encoding="utf-8") for y in Y["yazilar"]}
+KONU = {d: k for k, ds in Y["konular"].items() for d in ds}
+AYLAR = "Ocak Şubat Mart Nisan Mayıs Haziran Temmuz Ağustos Eylül Ekim Kasım Aralık".split()
+binlik = lambda n: f"{n:,}".replace(",", ".")
+satir_say = lambda yol: sum(1 for _ in csv.DictReader(yol.open(encoding="utf-8"))) if yol.exists() else 0
+
+
+def icindekiler(govde):
+    toc = "".join(f'<li><a href="#{a}">{re.sub(r"^[0-9]+[.] ", "", b)}</a></li>'
+                  for a, b in re.findall(r'<h2 id="([^"]+)">(.*?)</h2>', govde))
+    return govde.replace("<!--TOC-->", f"<nav aria-label=İçindekiler><b>İçindekiler</b><ol>{toc}</ol></nav>")
+
+
+def ilk_tarih(b):
+    """Belgenin miladi günü: önce tarih satırında, sonra başlıkta ve künyede aranır."""
+    for alan in (b["tarih_imza"], b["baslik"], b["kunye"]):
+        m = re.search(rf"\b(\d{{1,2}}) ({'|'.join(AYLAR)}) (1[789]\d\d)\b", alan)
+        if m:
+            return int(m[1]), AYLAR.index(m[2]) + 1, int(m[3])
+
+
+kodlar, satirlar, tarihler, n_belge, n_hane, n_kisi, n_sayfa = {}, "", [], 0, 0, 0, 0
 for klasor in sorted(p for p in (KOK / "dosyalar").iterdir() if p.is_dir()):
     oku = lambda ad: (klasor / ad).read_text(encoding="utf-8")
     k, belgeler = json.loads(oku("kunye.json")), json.loads(oku("belgeler.json"))
@@ -107,16 +129,52 @@ for klasor in sorted(p for p in (KOK / "dosyalar").iterdir() if p.is_dir()):
         govde = govde.replace("<!--HANELER-->", tablo(klasor / "haneler.csv"))
     if (klasor / "kisiler.csv").exists():
         govde = govde.replace("<!--KISILER-->", kisi_tablosu(klasor / "kisiler.csv"))
-    toc = "".join(f'<li><a href="#{a}">{re.sub(r"^[0-9]+[.] ", "", b)}</a></li>'
-                  for a, b in re.findall(r'<h2 id="([^"]+)">(.*?)</h2>', govde))
-    govde = govde.replace("<!--TOC-->", f"<nav aria-label=İçindekiler><b>İçindekiler</b><ol>{toc}</ol></nav>")
-    govde = '<p class="alt"><a href="index.html">← Bütün dosyalar</a></p>' + govde
+    gecen = " · ".join(f'<a href="yazi-{y["dosya"]}.html">{y["baslik"]}</a>' for y in Y["yazilar"] if "{{" + klasor.name + "}}" in YAZI[y["dosya"]])
+    govde = ('<p class="alt"><a href="index.html">← Anasayfa</a></p>' + icindekiler(govde)
+             + (f'<p class="alt">Bu dosyanın geçtiği yazılar: {gecen}</p>' if gecen else ""))
     (KOK / f"{klasor.name}.html").write_text(sayfa(f'{k["kod"]}: {k["baslik"]}', k["ozet"], govde), encoding="utf-8")
-    liste += (f'<h2><a href="{klasor.name}.html">{k["kod"]}: {k["baslik"]}</a></h2><p>{k["ozet"]}</p>'
-              f'<p class="alt">{k["tarih"]}, {len(belgeler)} belge</p>\n')
+    kodlar[klasor.name] = k["kod"]
+    if klasor.name not in KONU:
+        print("UYARI: yazilar.json içinde konusu yok:", klasor.name)
+    satirlar += (f'<tr><td><a href="{klasor.name}.html">{k["kod"]}</a></td><td><b>{k["baslik"]}</b><br>{isaretle(k["ozet"])}</td>'
+                 f'<td>{KONU.get(klasor.name, "Öbür")}</td><td>{isaretle(k["tarih"])}</td><td>{len(belgeler)}</td></tr>')
+    for b in belgeler:
+        if t := ilk_tarih(b):
+            ad = re.sub(r"\s*\([^()]*\d{4}[^()]*\)$", "", b["baslik"])
+            tarihler.append(dict(d=klasor.name, b=b["id"], g=t[0], a=t[1], y=t[2], t=f"{t[0]} {AYLAR[t[1] - 1]} {t[2]}", k=ad, n=k["kod"]))
+    n_sayfa += k["okunan_sayfa"]
+    n_belge, n_hane, n_kisi = n_belge + len(belgeler), n_hane + satir_say(klasor / "haneler.csv"), n_kisi + satir_say(klasor / "kisiler.csv")
     print(klasor.name, len(belgeler), "belge")
 
-giris = (f"<h1>{AD}</h1><p>El yazısı Osmanlı Arşivi belgelerinin satır satır Latin harflerine aktarılmış metinleri "
-         "ve günümüz Türkçesiyle çevirileri. Okumalar yapay zekâ yardımıyla yapılmıştır, günümüz Türkçesi çeviriler uzman onayından geçmemiştir. "
-         "Emin olunmayan yerler <mark>[?]</mark> ile işaretlidir.</p>\n")
-(KOK / "index.html").write_text(sayfa(AD, "Osmanlı Arşivi belgelerinin harfiyen metinleri ve günümüz Türkçesi.", giris + liste), encoding="utf-8")
+oran = lambda pay, payda: f"{pay * 100 / payda:.1f}".replace(".", ",")
+KOYLER = Y["koyler_1845"]
+DOLGU = {
+    "<!--KOYGELIR-->": "".join(f"<tr><td>{isaretle(a)}</td><td>{z}</td><td>{h}</td><td>{binlik(g)}</td><td>{binlik(g // h)}</td></tr>" for a, z, h, g, _ in sorted(KOYLER, key=lambda r: -r[3] / r[2])),
+    "<!--KOYVERGI-->": "".join(f"<tr><td>{isaretle(a)}</td><td>{z}</td><td>{binlik(g)}</td><td>{binlik(v)}</td><td>{oran(v, g)}</td></tr>" for a, z, _, g, v in sorted(KOYLER, key=lambda r: -r[4] / r[3])),
+}
+for y in Y["yazilar"]:
+    ham = YAZI[y["dosya"]]
+    gecen = list(dict.fromkeys(re.findall(r"\{\{([^}]+)\}\}", ham)))
+    ham += '<h2 id="belgeler">Bu yazıda kullanılan dosyalar</h2><ul>' + "".join(
+        f'<li>{{{{{d}}}}}: {json.loads((KOK / "dosyalar" / d / "kunye.json").read_text(encoding="utf-8"))["baslik"]}</li>' for d in gecen) + "</ul>"
+    for isaret, ic in DOLGU.items():
+        ham = ham.replace(isaret, ic)
+    ham = re.sub(r"\{\{([^}]+)\}\}", lambda m: f'<a href="{m[1]}.html">{kodlar[m[1]]}</a>', ham)
+    ham = re.sub(r"(?<!<mark>)\[(\?|\.\.\.)\](?!</mark>)", r"<mark>[\1]</mark>", ham)
+    oburleri = " · ".join(f'<a href="yazi-{o["dosya"]}.html">{o["baslik"]}</a>' for o in Y["yazilar"] if o is not y)
+    govde = f'<p class="alt"><a href="index.html">← Anasayfa</a></p><h1>{y["baslik"]}</h1>' + icindekiler(ham) + f'<p class="alt">Öbür yazılar: {oburleri}</p>'
+    (KOK / f'yazi-{y["dosya"]}.html').write_text(sayfa(y["baslik"], y["ozet"], govde), encoding="utf-8")
+
+ana = (KOK / "anasayfa.html").read_text(encoding="utf-8")
+for isaret, ic in {
+    "<!--N-DOSYA-->": binlik(len(kodlar)), "<!--N-SAYFA-->": binlik(n_sayfa), "<!--N-BELGE-->": binlik(n_belge), "<!--N-HANE-->": binlik(n_hane), "<!--N-KISI-->": binlik(n_kisi),
+    "<!--KONULAR-->": "".join(f'<a href="yazi-{y["dosya"]}.html">{y["baslik"].split(":")[0]}</a>' for y in Y["yazilar"]),
+    "<!--DOSYALAR-->": '<div class="tw"><table class="sirala ara" data-ornek="Köy, kişi ya da konu"><thead><tr><th>Dosya</th><th>Konu</th><th data-secim>Alan</th><th>Tarih</th>'
+                       f'<th data-sayi>Belge</th></tr></thead><tbody>{satirlar}</tbody></table></div>',
+}.items():
+    ana = ana.replace(isaret, ic)
+ana = sayfa(AD, "Osmanlı Arşivi belgelerinin harfiyen metinleri, günümüz Türkçesi ve belgelerden yazılmış konu yazıları.", ana)
+veri = json.dumps(tarihler, ensure_ascii=False, separators=(",", ":")).replace("<", "\\u003c")
+ana = ana.replace("\n</main>", f'\n<script type="application/json" id="tarihler">{veri}</script>\n<script src="anasayfa.js"></script>\n</main>')
+(KOK / "index.html").write_text(ana, encoding="utf-8")
+print("anasayfa:", len(kodlar), "dosya,", n_sayfa, "sayfa,", n_belge, "belge,", n_hane, "hane,", n_kisi, "kişi,", len(tarihler), "tarihli belge")

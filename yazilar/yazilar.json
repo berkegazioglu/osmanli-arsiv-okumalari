@@ -1,0 +1,26 @@
+{
+ "yazilar": [
+  {"dosya": "varliklilar", "baslik": "1845’in varlıklıları", "ozet": "Hayrabolu, Babaeski, Tekirdağ ve Şumnu defterlerinde en çok kazananlar ve en çok malı olanlar."},
+  {"dosya": "gelir-gider", "baslik": "Gelir gider: bir köy evinin bütçesi", "ozet": "1845’te bir köy evi ne kazanırdı, ne kaç kuruştu?"},
+  {"dosya": "vergi", "baslik": "Vergi: az kazanan çok öderdi", "ozet": "1845 defterlerinde vergi yükü, öşür ve borcu yüzünden batan mültezimler."},
+  {"dosya": "salginlar", "baslik": "Salgın hastalıklar", "ozet": "1865’te kolera karşısında hekimsiz kalan Drama ve Trakya’daki sonraki salgınlar."},
+  {"dosya": "savaslar", "baslik": "Savaşlar ve işgaller", "ozet": "1829’dan 1922’ye savaşın köylere yaptıkları, iki tarafın anlattıklarıyla."},
+  {"dosya": "suclar", "baslik": "Suçlar ve davalar", "ozet": "Uydurma bulunan bir yağma iddiası, çifte nüfus kaydı, borç ve toprak davaları."},
+  {"dosya": "gocmenler", "baslik": "Göçmen haberleri", "ozet": "177 göçmen köyü, 14.710 hane ve yıl yıl göçmenlerin başına gelenler."}
+ ],
+ "konular": {
+  "Göç": ["dh-mkt-1356-65","dh-mkt-1513-62","dh-mkt-1520-18","dh-mkt-1597-64","dh-mkt-1648-61","dh-mkt-1692-71","dh-mkt-1755-5","dh-mkt-1784-61","dh-mkt-2034-33","dh-mkt-2161-30","dh-mkt-2280-79","dh-mkt-677-30","dh-mkt-78-27","dh-sfr-40-81","hr-sfr-04-756-100","i-dh-786-63855","ml-eem-945-9"],
+  "Savaş ve işgal": ["dh-eum-ays-70-21","dh-kms-2-29","dh-kms-60-3-46","dh-sys-112-93","hr-sfr-04-417-57"],
+  "Nüfus": ["dh-sn-thr-51-77","dh-sn-thr-55-84","dh-sn-thr-59-52","dh-sn-thr-65-99","kk-d-6300"],
+  "Gelir ve vergi": ["dh-mkt-2441-13","hr-sys-1230-59","ml-eem-775-21","ml-eem-803-24","ml-eem-82-98","ml-eem-934-3","ml-vrd-tmt-12593","ml-vrd-tmt-5213","ml-vrd-tmt-5983","ml-vrd-tmt-5986","ml-vrd-tmt-6397"],
+  "Borç ve dava": ["a-mkt-230-49","a-mkt-um-51-100","hr-mkt-772-23"],
+  "Çiftlik ve vakıf": ["beo-4613-345903","dh-sfr-100-187","ev-d-12988","ml-eem-333-94"],
+  "Salgın": ["a-mkt-mhm-343-24"]
+ },
+ "koyler_1845": [
+  ["Dambaslar","Hayrabolu",15,67590,3263],["Mızrablı (Muzruplu)","Hayrabolu",5,44008,1547],["Hanoğlu","Hayrabolu",13,95315,3638],
+  ["Yavaşça","Hayrabolu",9,37075,2489],["Kemaller","Hayrabolu",12,51401,2263],["Bayramşah","Hayrabolu",10,31208,1909],
+  ["Çene (Çeneköy)","Hayrabolu",20,161873,5375],["Buzağcı","Hayrabolu",16,28469,1498],["Parmaksız","Hayrabolu",13,72745,3227],
+  ["Delibedir","Hayrabolu",34,89086,5161],["Can Hızır (Canhıdır)","Hayrabolu",12,58635,3118],["Sarıcaali","Babaeski",6,51783,2170],["Akdere (Byala Reka [?])","Şumnu",162,159031,11379]
+ ]
+}
