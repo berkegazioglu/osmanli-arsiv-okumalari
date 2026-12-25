@@ -1,0 +1,156 @@
+[
+ {
+  "id": "baslik",
+  "baslik": "Kapak ve defterin başlığı",
+  "kunye": "Defter sayfası 1 ve 2",
+  "harfiyen": [
+   "Sarıcaali karyesinin temettu’ât defteridir",
+   "Edirne’ye mülhak Baba-yı Atîk kazâsına tâbi’ Sarıcaali karyesinde mukîm ahâlilerinin emlâk ve arâzî ve temettu’âtlarının mikdârını mübeyyin defteridir"
+  ],
+  "tarih_imza": "Kapakta sonradan kurşun kalemle “1260-1261”",
+  "gunumuz": [
+   "Bu defter, Edirne’ye bağlı Babaeski kazasının Sarıcaali köyünde oturanların mal, toprak ve gelirlerini gösterir."
+  ]
+ },
+ {
+  "id": "hane-1",
+  "baslik": "Hane 1: Hüseyin oğlu Mustafa",
+  "kunye": "Defter sayfası 2",
+  "harfiyen": [
+   "Hâne 1, numro 1. Mustafa bin Hüseyin",
+   "Erbâb-ı zirâ’atden idüği",
+   "Sene-i sâbıkada vergüsü mahsûbundan bir senede vermiş olduğu 310",
+   "A’şâr olarak sene-i sâbıkada vermiş olduğu: hınta kile 75, fî 15: 1.125; şa’îr kile 13, fî 6: 78; alef kile 6, fî 5: 30; ketân [?] kile nısf, fî 20: 10. [Yekûn] 1.243",
+   "Âdet-i ağnâm rüsûmu: ağnâm 26, fî pâre 6: 3 [guruş] 36 [pâre]. [Yekûn] 1.246 [guruş] 36 [pâre]",
+   "Mezrû’ tarla dönüm 60; gayr-ı mezrû’ tarla dönüm 40 ([...]dan kirâya vermiş idüği)",
+   "Hâsılât-ı senevîsi: [sene] 60: 11.187; [sene] 61 ber-vech-i tahmîn: 8.650; [yekûn] 19.837",
+   "Sağmal kara sığır ineği 3, hâsılât-ı senevîsi 60; kısır kara sığır ineği [sayı görülmedi]; bir yaşında erkek dana 2; bir yaşında dana 1",
+   "Kısır câmûs ineği 2; iki yaşında erkek malak 2; kısrak [?] 3; iki yaşında tay 2; binek bârgîri 1",
+   "Sağmal koyun 10, hâsılâtı [60] 70, [61] 70: 140; kısır ve toklu 16, hâsılâtı 40, 40: 80",
+   "Mecmû’undan bir senede temettu’âtı 11.357"
+  ],
+  "tarih_imza": "",
+  "gunumuz": [
+   "Mustafa çiftçidir. Bir önceki yıl 310 kuruş vergi, 1.246 kuruş 36 para da öşür ve koyun vergisi vermiştir.",
+   "60 dönüm ekili, 40 dönüm ekilmemiş tarlası vardır. İnekleri, mandaları, 1 binek atı, 2 tayı ve 26 koyunu yazılıdır.",
+   "Yıllık geliri 11.357 kuruştur. Köyde Süleyman Bey’den sonra en yüksek gelir onundur."
+  ]
+ },
+ {
+  "id": "hane-2",
+  "baslik": "Hane 2: Mehmed oğlu Ömer",
+  "kunye": "Defter sayfası 2",
+  "harfiyen": [
+   "Hâne 2, numro 2. Ömer bin Mehmed [?] Da[...]",
+   "Erbâb-ı zirâ’atden idüği",
+   "Sene-i sâbıkada vergüsü mahsûbundan bir senede vermiş olduğu 210",
+   "A’şâr olarak sene-i sâbıkada vermiş olduğu: hınta kile 35, fî 15: 525; şa’îr kile 9, fî 6: 54; alef kile 6, fî 5: 30. [Yekûn] 609",
+   "Âdet-i ağnâm rüsûmu: ağnâm 4, fî [pâre] 6: 24 [pâre]. [Yekûn] 609 [guruş] 24 [pâre]",
+   "Mezrû’ tarla dönüm 30; gayr-ı mezrû’ tarla dönüm 40 ([...]dan kirâya vermiş idüği)",
+   "Hâsılât-ı senevîsi: [sene] 60: 5.481; [sene] 61 ber-vech-i tahmîn: 3.150; [yekûn] 8.631",
+   "Sağmal inek 2, hâsılât-ı senevîsi 40; kısır inek 3; iki yaşında düve 1; iki yaşında tosun 2",
+   "Kısır câmûs ineği 1; üç yaşında erkek malak 2; iki yaşında câmûs düvesi 1",
+   "Sağmal koyun 2, hâsılâtı 14, 14: 28; kısır koyun 2, hâsılâtı 5, 5: 10; kısrak [?] 2; binek bârgîri 1; koşumlu [?] öküz, çift 3",
+   "Mecmû’undan bir senede temettu’âtı 5.540"
+  ],
+  "tarih_imza": "",
+  "gunumuz": [
+   "Ömer çiftçidir. 210 kuruş vergi, 609 kuruş 24 para öşür ve koyun vergisi vermiştir.",
+   "30 dönüm ekili, 40 dönüm ekilmemiş tarlası, 3 çift öküzü, inekleri, mandaları, 1 binek atı ve 4 koyunu vardır. Yıllık geliri 5.540 kuruştur."
+  ]
+ },
+ {
+  "id": "hane-3",
+  "baslik": "Hane 3: Mehmed oğlu Ali",
+  "kunye": "Defter sayfası 2",
+  "harfiyen": [
+   "Hâne 3, numro 3. Ali bin Mehmed Da[...]",
+   "Erbâb-ı zirâ’atden idüği",
+   "Sene-i sâbıkada vergüsü mahsûbundan bir senede vermiş olduğu 50",
+   "A’şâr olarak sene-i sâbıkada vermiş olduğu: hınta kile 8, fî 15: 120; şa’îr kile 1, fî 6: 6; alef kile 2, fî 5: 10. [Yekûn] 136",
+   "Mezrû’ tarla dönüm 15; gayr-ı mezrû’ tarla dönüm 5",
+   "Hâsılât-ı senevîsi: [sene] 60: 1.224; [sene] 61 ber-vech-i tahmîn: 786; [yekûn] 2.010",
+   "Kısır câmûs ineği 1; koşumlu [?] öküz, çift 1",
+   "Mecmû’undan bir senede temettu’âtı 1.224"
+  ],
+  "tarih_imza": "",
+  "gunumuz": [
+   "Ali küçük bir çiftçidir. 50 kuruş vergi, 136 kuruş öşür vermiştir. 15 dönüm ekili, 5 dönüm ekilmemiş tarlası, 1 mandası ve 1 çift öküzü vardır. Yıllık geliri 1.224 kuruştur.",
+   "Ali’nin ve 2. hanedeki Ömer’in babası aynı adla ve aynı lakapla yazılmış görünür. İkisi kardeş olabilir, defter bunu söylemez."
+  ]
+ },
+ {
+  "id": "hane-4",
+  "baslik": "Hane 4: Köse oğlu Hüseyin",
+  "kunye": "Defter sayfası 2",
+  "harfiyen": [
+   "Hâne 4, numro 4. Köse oğlu Hüseyin",
+   "Merkûm Bergos kasabasından olup karye-i mezkûreye bu sene gelmiş idüği",
+   "Erbâb-ı zirâ’atden idüği",
+   "Sene-i sâbıkada vergü vermemiş olduğu",
+   "Gayr-ı mezrû’ tarla dönüm 30; kirâya vermiş olduğu tarla dönüm [?] 10",
+   "Hâsılât-ı senevîsi: [sene] 60: 110; [sene] 61 ber-vech-i tahmîn: 80; [yekûn] 190",
+   "Öküz, çift 1",
+   "Mecmû’undan bir senede temettu’âtı 110; kirâcılıkdan temettu’u 390; [yekûn] 500"
+  ],
+  "tarih_imza": "",
+  "gunumuz": [
+   "Hüseyin, Burgaz (Lüleburgaz) kasabasındandır ve Sarıcaali’ye o yıl gelmiştir. Köyde yeni olduğu için önceki yılın vergisi yoktur.",
+   "30 dönüm ekilmemiş tarlası, kiraya verdiği 10 dönümü [?] ve 1 çift öküzü vardır. Gelirinin 390 kuruşu “kiracılıktan”, yani büyük olasılıkla ücretli taşımacılıktan gelir. Toplam geliri 500 kuruştur."
+  ]
+ },
+ {
+  "id": "hane-5",
+  "baslik": "Hane 5: Mustafa oğlu Mehmed",
+  "kunye": "Defter sayfası 3",
+  "harfiyen": [
+   "Hâne 5, numro 5. Mehmed bin Mustafa",
+   "Merkûm karye hâcesi [?] olup ve kesb [ü] ticâretden adem-i kudretinden nâşî sene-i sâbıkada vergü vermemiş olduğu",
+   "Öküz, çift 1; kısır kara sığır ineği, re’s 1"
+  ],
+  "tarih_imza": "",
+  "gunumuz": [
+   "Mehmed köyün hocasıdır [?]. Kazanç sağlayacak gücü olmadığı için önceki yıl vergi vermemiştir. 1 çift öküzü ve 1 ineği vardır, tarlası ve geliri yazılmamıştır."
+  ]
+ },
+ {
+  "id": "hane-6",
+  "baslik": "Hane 6: Mehmed Ağa oğlu Süleyman Bey",
+  "kunye": "Defter sayfası 3",
+  "harfiyen": [
+   "Hâne 6, numro 6. Süleyman Bey bin Mehmed Ağa",
+   "Mîr-i mûmâ-ileyh Bergos kazâsı ahâlisinden olup nefs-i kazâ-i Bergos’da sâkin olduğu",
+   "Sene-i sâbıkada vergüsü mahsûbundan bir senede vermiş olduğu 1.600",
+   "A’şâr olarak sene-i sâbıkada vermiş olduğu: hınta kile 200, fî 15: 3.000; şa’îr kile 38, fî 6: 228; alef kile 50, fî 5: 250; ketân [?] kile 5, fî 20: 100. [Yekûn] 3.578",
+   "Âdet-i ağnâm rüsûmu: ağnâm 90, fî pâre 6: 13 [guruş nısf ?]. [Yekûn] 3.591",
+   "Mezrû’ tarla dönüm 300; gayr-ı mezrû’ tarla dönüm 700",
+   "Hâsılât-ı senevîsi: [sene] 60: 32.202; [sene] 61 ber-vech-i tahmîn: 23.100; [yekûn] 55.302",
+   "Sağmal kara sığır ineği 15, hâsılât-ı senevîsi 300; kısır kara sığır ineği 15 [?]; iki yaşında düve 10; iki yaşında tosun 6; bir yaşında dişi dana 8; bir yaşında erkek dana 7",
+   "Sağmal câmûs ineği 3, hâsılât-ı senevîsi 210; kısır câmûs ineği 6; iki yaşında câmûs düvesi 4; iki yaşında erkek malak 3; bir yaşında dişi malak 3; bir yaşında erkek malak 3",
+   "Kısrak [?] 15; iki yaşında erkek tay 3; iki yaşında dişi tay 4; bir yaşında tay 3",
+   "Sağmal koyun 50, hâsılâtı 350, 350: 700; kısır koyun ve toklu 40, hâsılâtı 100, 100: 200",
+   "Koşumlu [?] öküz, çift 10; câmûs öküzü, çift 3; merkeb 1",
+   "Mecmû’undan bir senede temettu’âtı 33.162"
+  ],
+  "tarih_imza": "",
+  "gunumuz": [
+   "Süleyman Bey, Burgaz (Lüleburgaz) kazasındandır ve köyde değil Lüleburgaz’ın merkezinde oturur. 1.600 kuruş vergi, 3.591 kuruş öşür ve koyun vergisi vermiştir.",
+   "Köyde 300 dönüm ekili, 700 dönüm ekilmemiş tarlası vardır. 61 sığır, 22 manda, 25 at ve tay, 90 koyun, 10 çift öküz, 3 çift manda öküzü ve 1 eşek yazılıdır. Yıllık geliri 33.162 kuruştur."
+  ]
+ },
+ {
+  "id": "toplam-metin",
+  "baslik": "Köyün toplamı ve imzalar",
+  "kunye": "Defter sayfası 3",
+  "harfiyen": [
+   "An-cemâ’atin sene-i [?] vergüsü mahsûbundan 2.170",
+   "Tahrîr olunan temettu’ât yekûnü 51.783",
+   "Karye-i mezbûr ahâlisinin tahrîr olunan temettu’âtlarının yekûnü yalnız elli bir bin yedi yüz seksen üç guruşa bâliğ olmuşdur"
+  ],
+  "tarih_imza": "Sağdan sola yedi imza ve mühür: iki kişi [...]; Hasan [?], Hacı Halil ve es-Seyyid Ömer, vücûh-ı kazâ-i mezbûr; Abdülmü’min, müdîr-i kazâ-i mezbûr; [...], nâib-i kazâ-i mezbûr",
+  "gunumuz": [
+   "Köy halkının yazılan gelirlerinin toplamı 51.783 kuruş, vergilerinin toplamı 2.170 kuruştur.",
+   "Defteri kazanın ileri gelenleri, kaza müdürü Abdülmümin ve kadı vekili mühürlemiştir."
+  ]
+ }
+]
