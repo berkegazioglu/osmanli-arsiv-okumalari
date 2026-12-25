@@ -10,6 +10,7 @@ El yazısı Osmanlı Arşivi belgelerinin **satır satır Latin harflerine aktar
 | [DH.MKT. 1520/18](dosyalar/dh-mkt-1520-18/belgeler.json) | Malkara Dereköy'deki Şumnu göçmenleri | Temmuz 1888 | 1 |
 | [HR.SFR.04. 756/100](dosyalar/hr-sfr-04-756-100/belgeler.json) | Pasaportsuz göç eden Şumnulu Hayri | Mayıs 1897 | 1 |
 | [DH.SYS. 112/93](dosyalar/dh-sys-112-93/belgeler.json) | Tekirdağ Sırt Çiftliği için Rus konsolos vekilinin istediği 9.323 lira ve soruşturma | Kasım 1912 – Nisan 1914 | 15 |
+| [DH.KMS. 60-3/46](dosyalar/dh-kms-60-3-46/belgeler.json) | Yunan işgalindeki Ezine köylerinde öldürülenler ve Bergos ile Geyikli halkının kaçışı | Mayıs 1922 | 7 |
 | [DH.EUM.AYŞ. 70/21](dosyalar/dh-eum-ays-70-21/belgeler.json) | Yunan işgalindeki Tekirdağ ve Çorlu'dan kaçan iki kişinin polis ifadesi | Nisan 1921 | 2 |
 | [DH.ŞFR. 100/187](dosyalar/dh-sfr-100-187/belgeler.json) | Tekirdağ Yağcı Çiftliği kiracısının İngiltere Sefarethanesi’ne çağrılması | Haziran 1919 | 1 |
 | [BEO 4613/345903](dosyalar/beo-4613-345903/belgeler.json) | Tekirdağ Yağcı’daki Musa Baba Zaviyesi’nin 1817 tarihli fermanının aranması | Kasım 1919 – Ocak 1920 | 3 |
@@ -24,7 +25,7 @@ El yazısı Osmanlı Arşivi belgelerinin **satır satır Latin harflerine aktar
 
 - Okumalar **yapay zekâ yardımıyla** yapıldı. DH.KMS. 2/29’daki 15 belgeden 10’u, uzmanların 2009’da yayımladığı metinle karşılaştırılıp düzeltildi. **Günümüz Türkçesi çeviriler uzman onayından geçmedi**. Akademik veya resmî kullanımdan önce aslıyla karşılaştırın.
 - `[?]` okumanın kesin olmadığını, `[...]` okunamayan veya elde olmayan yeri gösterir.
-- Belgeler dönemin tarafsız tutanağı değildir. DH.KMS. 2/29 olayları Osmanlı makamlarının ve kaçan köylülerin ağzından anlatır. Bulgar hükümeti bu iddiaları reddetmiştir, bu cevap da dosyada yer alır. Metinler tarih araştırması için sunulur, bugünkü hiçbir halkı suçlamak için değil.
+- Belgeler dönemin tarafsız tutanağı değildir. DH.KMS. 2/29 olayları Osmanlı makamlarının ve kaçan köylülerin ağzından anlatır. Bulgar hükümeti bu iddiaları reddetmiştir, bu cevap da dosyada yer alır. DH.KMS. 60-3/46 da yalnız Osmanlı görevlilerinin anlatımıdır. Metinler tarih araştırması için sunulur, bugünkü hiçbir halkı suçlamak için değil.
 
 ## Karşılaştırma için yayımlanmış kaynaklar
 
