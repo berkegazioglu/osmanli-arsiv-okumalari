@@ -6,6 +6,7 @@ El yazısı Osmanlı Arşivi belgelerinin **satır satır Latin harflerine aktar
 |---|---|---|---|
 | [DH.KMS. 2/29](dosyalar/dh-kms-2-29/belgeler.json) | Batı Trakya'da Müslüman ve Rum köylülere yapılanlar, göç, Bulgar hükümetinin yalanlaması | 26 Ekim – 14 Aralık 1913 | 15 |
 | [HR.SFR.04. 417/57](dosyalar/hr-sfr-04-417-57/belgeler.json) | Meriç köylerindeki saldırılar için Osmanlı notaları ve Bulgaristan’ın cevabı (Osmanlıca ve Fransızca) | Kasım 1913 – Şubat 1914 | 6 |
+| [DH.SN.THR. 51/77](dosyalar/dh-sn-thr-51-77/belgeler.json) | Balkan Savaşı’nda Edirne vilayetinde yok edilen nüfus defterleri ve yeni nüfus yazımı | 19 Temmuz 1913 – 9 Mayıs 1914 | 26 |
 | [DH.SN.THR. 65/99](dosyalar/dh-sn-thr-65-99/belgeler.json) | Hayrabolu Hükümet Konağı yangını ve kurtarılan nüfus sicilleri | Kasım [?] – Aralık 1915 | 3 |
 | [DH.MKT. 78/27](dosyalar/dh-mkt-78-27/koyler.csv) | Edirne vilayetinde göçmenlerin kurduğu 177 köyün defteri | Mayıs – Eylül 1893 | 4 |
 | [DH.MKT. 1356/65](dosyalar/dh-mkt-1356-65/belgeler.json) | İpsala’daki Tuna göçmenlerinin toprak isteği | Temmuz 1886 | 2 |
