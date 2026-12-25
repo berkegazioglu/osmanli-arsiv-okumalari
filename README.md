@@ -12,6 +12,7 @@ El yazısı Osmanlı Arşivi belgelerinin **satır satır Latin harflerine aktar
 | [DH.MKT. 1648/61](dosyalar/dh-mkt-1648-61/belgeler.json) | Lüleburgaz’da Lofça göçmenlerinin yerleşmek istediği Kırıkmusa | 15 Ağustos 1889 | 1 |
 | [DH.MKT. 2034/33](dosyalar/dh-mkt-2034-33/belgeler.json) | Yeni göçmen köyleri için padişah izni istenmesi | 24 Aralık 1892 | 1 |
 | [DH.MKT. 1513/62](dosyalar/dh-mkt-1513-62/belgeler.json) | İpsala Demircidere’ye izinsiz yerleşen 43 hane göçmen | 18 Haziran 1888 | 1 |
+| [KK.d. 6300](dosyalar/kk-d-6300/belgeler.json) | Hayrabolu nüfus yoklaması ve göçmenler defteri | 1831-1833, 1845, 1847 | 7 |
 | [DH.MKT. 677/30](dosyalar/dh-mkt-677-30/belgeler.json) | Malkara Kavakçeşme'de göçmenlere bırakılan arazi ve rütbe önerisi | 1899 – 1903 | 3 |
 | [DH.MKT. 2280/79](dosyalar/dh-mkt-2280-79/belgeler.json) | Alay Bey Çiftliği'nden Kavakçeşme göçmenlerine toprak | Aralık 1899 | 1 |
 | [DH.MKT. 1520/18](dosyalar/dh-mkt-1520-18/belgeler.json) | Malkara Dereköy'deki Şumnu göçmenleri | Temmuz 1888 | 1 |
