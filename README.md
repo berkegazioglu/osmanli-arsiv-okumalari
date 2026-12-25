@@ -2,8 +2,6 @@
 
 El yazısı Osmanlı Arşivi belgelerinin **satır satır Latin harflerine aktarılmış metinleri** ve **günümüz Türkçesiyle çevirileri**.
 
-Site: https://berkegazioglu.github.io/osmanli-arsiv-okumalari/ — anasayfada sayaçlar, haftanın dosyası ve belgelerden yazılmış konu yazıları vardır (`yazilar/`).
-
 | Dosya | Konu | Tarih | Belge |
 |---|---|---|---|
 | [DH.KMS. 2/29](dosyalar/dh-kms-2-29/belgeler.json) | Batı Trakya'da Müslüman ve Rum köylülere yapılanlar, göç, Bulgar hükümetinin yalanlaması | 26 Ekim – 14 Aralık 1913 | 15 |
