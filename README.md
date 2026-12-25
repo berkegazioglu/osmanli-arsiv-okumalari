@@ -18,6 +18,7 @@ El yazısı Osmanlı Arşivi belgelerinin **satır satır Latin harflerine aktar
 | [DH.KMS. 60-3/46](dosyalar/dh-kms-60-3-46/belgeler.json) | Yunan işgalindeki Ezine köylerinde öldürülenler ve Bergos ile Geyikli halkının kaçışı | Mayıs 1922 | 7 |
 | [DH.EUM.AYŞ. 70/21](dosyalar/dh-eum-ays-70-21/belgeler.json) | Yunan işgalindeki Tekirdağ ve Çorlu'dan kaçan iki kişinin polis ifadesi | Nisan 1921 | 2 |
 | [DH.ŞFR. 100/187](dosyalar/dh-sfr-100-187/belgeler.json) | Tekirdağ Yağcı Çiftliği kiracısının İngiltere Sefarethanesi’ne çağrılması | Haziran 1919 | 1 |
+| [DH.ŞFR. 40/81](dosyalar/dh-sfr-40-81/belgeler.json) | Pomak, Tikveşli ve Nasliçli göçmenlerin Tekirdağ’a gönderilmesi | Nisan 1914 | 1 |
 | [BEO 4613/345903](dosyalar/beo-4613-345903/belgeler.json) | Tekirdağ Yağcı’daki Musa Baba Zaviyesi’nin 1817 tarihli fermanının aranması | Kasım 1919 – Ocak 1920 | 3 |
 | [HR.MKT. 772/23](dosyalar/hr-mkt-772-23/belgeler.json) | Tekirdağ Yağcı Çiftliği’nin borç yüzünden satılmasının istenmesi | Ocak 1872 – Ocak 1873 | 6 |
 | [EV.d. 12988](dosyalar/ev-d-12988/belgeler.json) | Tekirdağ’daki vakıf topraklarının bir aylık devir ve miras defteri (60 kayıt) | Aralık 1846 – Ocak 1847 | 6 |
