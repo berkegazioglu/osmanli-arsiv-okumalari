@@ -1,0 +1,97 @@
+[
+ {
+  "id": "form",
+  "baslik": "Arşivin bilgi formu",
+  "kunye": "Görüntü 1. 30 Eylül 2015 tarihli modern form",
+  "harfiyen": [
+   "T.C. Başbakanlık Devlet Arşivleri Genel Müdürlüğü, Osmanlı Arşivi Daire Başkanlığı, Defter Bilgi Formu, 30-09-2015",
+   "Kod: NFS.d. Sıra nu: 7445. Nüfus Defterleri",
+   "Başlangıç ve bitiş tarihi: 1270.Z.29",
+   "Ciltsiz, ebrusuz. Ebadı: 18 x 50. Toplam sayfa: 4"
+  ],
+  "tarih_imza": "30 Eylül 2015",
+  "gunumuz": [
+   "Arşivin defter için doldurduğu tanıtım formu. Defter ciltsiz ve yalnız 4 sayfadır."
+  ]
+ },
+ {
+  "id": "s2",
+  "baslik": "2. sayfa: Rahova’dan Yenice-i Kızılağaç’a",
+  "kunye": "Görüntü 2, sağ yarı",
+  "harfiyen": [
+   "Rahova [üstünde: Vidin]: Müslim 3, Hristiyan 3",
+   "Niğbolu: Müslim [?], Hristiyan 15 [?]",
+   "Samakov: Müslim 2, Hristiyan 2",
+   "İhtiman [üstünde: Samakov]: Müslim 1, Hristiyan 1",
+   "Dubniçe: Müslim 1, Hristiyan 1",
+   "İznebol: Müslim 1, Hristiyan 1",
+   "İvraca [üstünde: Vidin]: Müslim 5, Hristiyan 5",
+   "Ziştovi [üstünde: Tırnova]: Müslim 2 [?], Hristiyan 2 [?]",
+   "Babadağı [üstünde: Tolçı]: Müslim 4 [?], Hristiyan 2 [?]",
+   "Çekmece-i Kebîr: Müslim 1, Hristiyan 1",
+   "Pınarhisarı [üstünde: Edirne]: Müslim 1, Hristiyan nokta",
+   "[...] Topçu nahiyesi: Müslim 3, Hristiyan nokta [?]",
+   "Midye [üstünde: Tekfurdağı]: Müslim 2, Hristiyan nokta, reaya 1",
+   "Çatalca: Müslim 5, Hristiyan 4 [?]",
+   "Şarvi [?], Eflatar [?] ve [...] nahiyeleri: Müslim 1, Hristiyan nokta, Kıptî 3, reaya 1",
+   "Karinabad [üstünde: İslimye]: Müslim 1, Hristiyan 1",
+   "Silistre: Müslim 1, Hristiyan 1, Kıptî 1",
+   "Umurfakih: Müslim 1, Hristiyan 1, Kıptî 1",
+   "Radovişte [üstünde: Köstendil]: Müslim 1, Hristiyan 1",
+   "Köstence [üstünde: Varna]: Müslim 1, Hristiyan nokta",
+   "Balçık [üstünde: Varna]: Müslim 1, Hristiyan nokta, Kıptî 1",
+   "Çardak [?] [üstünde: Silistre]: Müslim 1, Hristiyan nokta",
+   "Prevadi [üstünde: Şumnu]: Müslim 1, Hristiyan nokta",
+   "Demirhisar [üstünde: Siroz]: Müslim 1, Hristiyan 1",
+   "Velestin [üstünde: Tırhala]: Müslim 2 [?], Hristiyan nokta",
+   "Bergos [üstünde: Tekfurdağı]: Müslim nokta, Hristiyan 1",
+   "Yenice-i Kızılağaç [üstünde: Edirne]: Müslim 9, Hristiyan nokta"
+  ],
+  "tarih_imza": "Tarih ve imza yok",
+  "gunumuz": [
+   "27 kaza ve nahiye için Müslüman, Hristiyan ve bazen Kıpti başlığı altında birer sayı yazılmıştır. “Nokta” Osmanlı rakamlarında sıfırdır.",
+   "Ne sayıldığı kâğıtta yazmaz. Sayılar 1 ile 15 arasında olduğu için kişi ya da hane olamaz, büyük ihtimalle o kazanın nüfus defterleridir."
+  ]
+ },
+ {
+  "id": "s3",
+  "baslik": "3. sayfa: Cumapazarı’ndan Nevale’ye",
+  "kunye": "Görüntü 2, sol yarı",
+  "harfiyen": [
+   "Cumapazarı [üstünde: Kesriye]: Müslim nokta, Hristiyan 1",
+   "Hayrabolu [üstünde: Tekfurdağı]: Müslim nokta, Hristiyan 1",
+   "Saray-ı Vize: Müslim nokta, Hristiyan 3",
+   "Kozluca [üstünde: Varna]: Müslim 1, Hristiyan nokta",
+   "Terkos: Müslim 1 [?], Hristiyan 1",
+   "Kolonya [üstünde: Kesriye]: Müslim nokta, Hristiyan 1",
+   "Ermiye [üstünde: Tırhala]: Müslim 1, Hristiyan nokta",
+   "Golos [?]: Müslim 1",
+   "Palatimana: Müslim 1",
+   "Yenice-i Karasu [üstünde: Edirne [?]]: [...] 6 [?]",
+   "Pravişte: [...] 9",
+   "Karadağ [üstünde: Selanik]: [...] 3",
+   "Yenice-i Vardar: [...] 2",
+   "Drama: [...] 8 [?]",
+   "Nevale [üstünde: Selanik]: [...] 4 [?]",
+   "93"
+  ],
+  "tarih_imza": "Tarih ve imza yok",
+  "gunumuz": [
+   "15 yer daha. Son altısında din ayrımı yapılmamış, tek sayı verilmiştir.",
+   "Hayrabolu’da Müslüman hanesinde sıfır, Hristiyan hanesinde bir vardır.",
+   "En altta 93 yazar."
+  ]
+ },
+ {
+  "id": "s4",
+  "baslik": "4. sayfa: karalama hesaplar",
+  "kunye": "Görüntü 3",
+  "harfiyen": [
+   "[Yan yazılmış iki küçük toplama, rakamları kesin okunamadı]"
+  ],
+  "tarih_imza": "Tarih ve imza yok",
+  "gunumuz": [
+   "Kâğıdın arkasındaki iki hesap karalaması. Listeyle bağı gösterilemedi."
+  ]
+ }
+]
