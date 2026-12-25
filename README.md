@@ -8,6 +8,9 @@ El yazısı Osmanlı Arşivi belgelerinin **satır satır Latin harflerine aktar
 | [HR.SFR.04. 417/57](dosyalar/hr-sfr-04-417-57/belgeler.json) | Meriç köylerindeki saldırılar için Osmanlı notaları ve Bulgaristan’ın cevabı (Osmanlıca ve Fransızca) | Kasım 1913 – Şubat 1914 | 6 |
 | [DH.MKT. 78/27](dosyalar/dh-mkt-78-27/koyler.csv) | Edirne vilayetinde göçmenlerin kurduğu 177 köyün defteri | Mayıs – Eylül 1893 | 4 |
 | [DH.MKT. 1356/65](dosyalar/dh-mkt-1356-65/belgeler.json) | İpsala’daki Tuna göçmenlerinin toprak isteği | Temmuz 1886 | 2 |
+| [DH.MKT. 1692/71](dosyalar/dh-mkt-1692-71/belgeler.json) | Uzunköprü’de Vraca ve Lofça göçmenlerinin tarla davası | 25 Ocak 1890 | 3 |
+| [DH.MKT. 1648/61](dosyalar/dh-mkt-1648-61/belgeler.json) | Lüleburgaz’da Lofça göçmenlerinin yerleşmek istediği Kırıkmusa | 15 Ağustos 1889 | 1 |
+| [DH.MKT. 2034/33](dosyalar/dh-mkt-2034-33/belgeler.json) | Yeni göçmen köyleri için padişah izni istenmesi | 24 Aralık 1892 | 1 |
 | [DH.MKT. 677/30](dosyalar/dh-mkt-677-30/belgeler.json) | Malkara Kavakçeşme'de göçmenlere bırakılan arazi ve rütbe önerisi | 1899 – 1903 | 3 |
 | [DH.MKT. 2280/79](dosyalar/dh-mkt-2280-79/belgeler.json) | Alay Bey Çiftliği'nden Kavakçeşme göçmenlerine toprak | Aralık 1899 | 1 |
 | [DH.MKT. 1520/18](dosyalar/dh-mkt-1520-18/belgeler.json) | Malkara Dereköy'deki Şumnu göçmenleri | Temmuz 1888 | 1 |
