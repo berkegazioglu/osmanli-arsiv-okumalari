@@ -43,6 +43,7 @@ El yazısı Osmanlı Arşivi belgelerinin **satır satır Latin harflerine aktar
 | [EV.d. 12988](dosyalar/ev-d-12988/belgeler.json) | Tekirdağ’daki vakıf topraklarının bir aylık devir ve miras defteri (60 kayıt) | Aralık 1846 – Ocak 1847 | 6 |
 | [A.}MKT. 230/49](dosyalar/a-mkt-230-49/belgeler.json) | Tekirdağ Köpekli Çiftliği ağasının 27.350 kuruş borcu | Ekim 1849 | 2 |
 | [A.}MKT.UM. 51/100](dosyalar/a-mkt-um-51-100/belgeler.json) | Kırkkilise’de bir alacak davası | 18 Mart 1851 | 3 |
+| [DH.EUM.AYŞ. 23/109](dosyalar/dh-eum-ays-23-109/belgeler.json) | Edirne vilayetinde 19 asayiş olayı | 8 Ekim 1919 | 4 |
 | [AE.SABH.I. 100/6843](dosyalar/ae-sabh-i-100-6843/belgeler.json) | Beş yaşındaki Mustafa’nın tımarı | Aralık 1782 | 3 |
 | [HR.SFR.04. 801/33](dosyalar/hr-sfr-04-801-33/belgeler.json) | Şumnu’dan Tekirdağ’a göçen Ömer bin Memiş | 17 Temmuz – 11 Ağustos 1905 | 5 |
 | [A.}MKT.MHM. 343/24](dosyalar/a-mkt-mhm-343-24/belgeler.json) | Siroz’un Vitasta köyünde kolera, Drama’nın hekim isteği | 9 Eylül – 4 Ekim 1865 | 5 |
