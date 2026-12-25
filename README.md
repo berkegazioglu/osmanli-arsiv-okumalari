@@ -43,6 +43,7 @@ El yazısı Osmanlı Arşivi belgelerinin **satır satır Latin harflerine aktar
 | [EV.d. 12988](dosyalar/ev-d-12988/belgeler.json) | Tekirdağ’daki vakıf topraklarının bir aylık devir ve miras defteri (60 kayıt) | Aralık 1846 – Ocak 1847 | 6 |
 | [A.}MKT. 230/49](dosyalar/a-mkt-230-49/belgeler.json) | Tekirdağ Köpekli Çiftliği ağasının 27.350 kuruş borcu | Ekim 1849 | 2 |
 | [A.}MKT.UM. 51/100](dosyalar/a-mkt-um-51-100/belgeler.json) | Kırkkilise’de bir alacak davası | 18 Mart 1851 | 3 |
+| [272-0-0-12, 51/113/12](dosyalar/bca-272-12-51-113-12/belgeler.json) | Tekirdağ’ın yirmi çiftliği ve topraksız köyler | 23 Haziran 1925 – 11 Ocak 1927 | 7 |
 | [272-0-0-11, 22/111/14](dosyalar/bca-272-11-22-111-14/belgeler.json) | Tekirdağ’da arazi isteyen yerli halk | 17 Temmuz – 10 Ağustos 1926 | 4 |
 | [NFS.d. 7445](dosyalar/nfs-d-7445/belgeler.json) | Rumeli kazalarının nüfus defteri listesi | Katalogda 22 Eylül 1854 | 4 |
 | [DH.EUM.AYŞ. 23/109](dosyalar/dh-eum-ays-23-109/belgeler.json) | Edirne vilayetinde 19 asayiş olayı | 8 Ekim 1919 | 4 |
