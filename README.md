@@ -42,6 +42,7 @@ El yazısı Osmanlı Arşivi belgelerinin **satır satır Latin harflerine aktar
 | [HR.MKT. 772/23](dosyalar/hr-mkt-772-23/belgeler.json) | Tekirdağ Yağcı Çiftliği’nin borç yüzünden satılmasının istenmesi | Ocak 1872 – Ocak 1873 | 6 |
 | [EV.d. 12988](dosyalar/ev-d-12988/belgeler.json) | Tekirdağ’daki vakıf topraklarının bir aylık devir ve miras defteri (60 kayıt) | Aralık 1846 – Ocak 1847 | 6 |
 | [A.}MKT. 230/49](dosyalar/a-mkt-230-49/belgeler.json) | Tekirdağ Köpekli Çiftliği ağasının 27.350 kuruş borcu | Ekim 1849 | 2 |
+| [A.}MKT.UM. 51/100](dosyalar/a-mkt-um-51-100/belgeler.json) | Kırkkilise’de bir alacak davası | 18 Mart 1851 | 3 |
 | [A.}MKT.MHM. 343/24](dosyalar/a-mkt-mhm-343-24/belgeler.json) | Siroz’un Vitasta köyünde kolera, Drama’nın hekim isteği | 9 Eylül – 4 Ekim 1865 | 5 |
 | [ML.VRD.TMT.d. 6397](dosyalar/ml-vrd-tmt-6397/belgeler.json) | Tekirdağ’ın Müslüman köyleri ve çiftlikleri, mal defteri (29 köy, 381 kayıt, 26 çiftlik) | 1845 | 3 |
 | [ML.VRD.TMT.d. 5213](dosyalar/ml-vrd-tmt-5213/belgeler.json) | Babaeski’nin Sarıcaali köyü, gelir defteri (6 hane) | 1845 | 8 |
