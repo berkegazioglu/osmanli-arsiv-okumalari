@@ -12,6 +12,7 @@ El yazısı Osmanlı Arşivi belgelerinin **satır satır Latin harflerine aktar
 | [DH.MKT. 1784/61](dosyalar/dh-mkt-1784-61/belgeler.json) | Kırklareli'de göçmenlere istenen arazi ve Pürçeklü köyü | Kasım 1890 | 1 |
 | [DH.MKT. 1755/5](dosyalar/dh-mkt-1755-5/belgeler.json) | İki kez nüfusa yazılan Lofça ve Vraca göçmenleri | Ağustos 1890 | 2 |
 | [DH.MKT. 2161/30](dosyalar/dh-mkt-2161-30/belgeler.json) | Doğanca köylüleri ile göçmenler arasındaki tarla kavgası | Ocak 1899 | 2 |
+| [DH.MKT. 2441/13](dosyalar/dh-mkt-2441-13/belgeler.json) | Subaşı köyü göçmenlerinden istenen altı yıllık vergi | Aralık 1900 | 1 |
 | [HR.SFR.04. 756/100](dosyalar/hr-sfr-04-756-100/belgeler.json) | Pasaportsuz göç eden Şumnulu Hayri | Mayıs 1897 | 1 |
 | [ML.EEM. 934/3](dosyalar/ml-eem-934-3/belgeler.json) | Sarıcaalili İdris Çavuş ile Mehmed Hulusi Efendi’den devlete geçen malların tapu yazışması | Mayıs 1909 – Kasım 1912 | 15 |
 | [ML.EEM. 945/9](dosyalar/ml-eem-945-9/belgeler.json) | Koyuntepe göçmenlerinin Balıklı Göl’de açtığı 664 dönüm ve isim defteri (78 tarla) | Kasım 1909 – Kasım 1912 | 19 |
