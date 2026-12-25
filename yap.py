@@ -8,6 +8,8 @@ AD = "Osmanlı Arşivi okumaları"
 
 def isaretle(metin):
     """[?] ve [...] işaretlerini vurgular."""
+    if re.search(r"</?[a-z]+>|<\?>", metin):
+        raise SystemExit("Okuma metninde HTML etiketi var, düz [?] yazın: " + metin[:80])
     return re.sub(r"\[(\?|\.\.\.)\]", r"<mark>[\1]</mark>", html.escape(metin, quote=False))
 
 
