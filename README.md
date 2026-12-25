@@ -15,7 +15,7 @@ El yazısı Osmanlı Arşivi belgelerinin **satır satır Latin harflerine aktar
 | [DH.MKT. 2441/13](dosyalar/dh-mkt-2441-13/belgeler.json) | Subaşı köyü göçmenlerinden istenen altı yıllık vergi | Aralık 1900 | 1 |
 | [ML.EEM. 333/94](dosyalar/ml-eem-333-94/belgeler.json) | Sarıcaali Bucağı merasının padişah adına senedi | Aralık 1899 – Şubat 1900 | 1 |
 | [DH.MKT. 1597/64](dosyalar/dh-mkt-1597-64/belgeler.json) | Lofça göçmenlerinin Hayrabolu’daki Şalgam merasına yerleşme isteği | Şubat 1889 | 3 |
-| [İ.DH. 786/63855](dosyalar/i-dh-786-63855/belgeler.json) | Hayrabolu’daki boş arazinin Lofça göçmenlerine verilmesi | Mayıs 1879 | 2 |
+| [İ.DH. 786/63855 ve MB.İ. 57/148](dosyalar/i-dh-786-63855/belgeler.json) | Hayrabolu’daki boş arazinin Lofça göçmenlerine verilmesi | Mayıs 1879 | 4 |
 | [HR.SFR.04. 756/100](dosyalar/hr-sfr-04-756-100/belgeler.json) | Pasaportsuz göç eden Şumnulu Hayri | Mayıs 1897 | 1 |
 | [ML.EEM. 934/3](dosyalar/ml-eem-934-3/belgeler.json) | Sarıcaalili İdris Çavuş ile Mehmed Hulusi Efendi’den devlete geçen malların tapu yazışması | Mayıs 1909 – Kasım 1912 | 15 |
 | [ML.EEM. 945/9](dosyalar/ml-eem-945-9/belgeler.json) | Koyuntepe göçmenlerinin Balıklı Göl’de açtığı 664 dönüm ve isim defteri (78 tarla) | Kasım 1909 – Kasım 1912 | 19 |
