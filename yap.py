@@ -1,5 +1,5 @@
 """dosyalar/ altındaki metinlerden web sayfalarını üretir. Çalıştırma: python3 yap.py (ek paket gerekmez)"""
-import csv, html, json, re
+import csv, hashlib, html, json, re
 from pathlib import Path
 
 KOK = Path(__file__).parent
@@ -89,19 +89,24 @@ def kisi_tablosu(yol):
                                ("bolum", "Bölüm", "data-secim", "ort"), ("goruntu", "Görüntü", "data-sayi", ""), ("no", "No.", "data-sayi", "")], "Ad, köy ya da memleket")
 
 
+def surum(ad):
+    """Dosya adına içeriğinin özetini ekler: dosya değişince tarayıcı eski kopyayı kullanmaz."""
+    return f"{ad}?v={hashlib.sha256((KOK / ad).read_bytes()).hexdigest()[:8]}"
+
+
 def sayfa(baslik, ozet, govde):
     # Kodlar sayfanın sonunda, birer kez yüklenir: her tablo işlenir, düğmeler çiftlenmez.
     govde = re.sub(r'<script src="(?:suzgec|siralama)[.]js"></script>', "", govde)
     if "sirala ara" in govde:
-        govde += '\n<script src="suzgec.js"></script>'
+        govde += '\n<script src="' + surum("suzgec.js") + '"></script>'
     if re.search(r'<table class="[^"]*sirala', govde):
-        govde += '\n<script src="siralama.js"></script>'
+        govde += '\n<script src="' + surum("siralama.js") + '"></script>'
     b, o = html.escape(baslik), html.escape(ozet)
     return (f'<!DOCTYPE html>\n<html lang="tr"><head><meta charset="utf-8">'
             f'<meta name="viewport" content="width=device-width,initial-scale=1"><title>{b}</title>'
             f'<meta name="description" content="{o}"><meta property="og:title" content="{b}">'
             f'<meta property="og:description" content="{o}"><meta name="twitter:card" content="summary">'
-            f'<link rel="stylesheet" href="stil.css"></head><body><main>\n{govde}\n</main></body></html>\n')
+            f'<link rel="stylesheet" href="{surum("stil.css")}"></head><body><main>\n{govde}\n</main></body></html>\n')
 
 
 binlik = lambda n: f"{n:,}".replace(",", ".")
@@ -130,7 +135,7 @@ for klasor in sorted((p for p in (KOK / "dosyalar").iterdir() if p.is_dir()), ke
     govde, n = re.subn(r'(</h1>\s*(?:<p class="alt">.*?</p>)?)', lambda m: m[1] + "\n" + GIZLE, govde, count=1, flags=re.S)
     if n != 1:
         raise SystemExit(f"{klasor.name}: başlık bulunamadı, Gizle düğmesi konamadı")
-    govde = '<p class="alt geri"><a href="index.html">← Bütün dosyalar</a></p>' + govde + '\n<script src="gizle.js"></script>'
+    govde = '<p class="alt geri"><a href="index.html">← Bütün dosyalar</a></p>' + govde + '\n<script src="' + surum("gizle.js") + '"></script>'
     (KOK / f"{klasor.name}.html").write_text(sayfa(f'{k["kod"]}: {k["baslik"]}', k["ozet"], govde), encoding="utf-8")
     liste += (f'<h2><a href="{klasor.name}.html">{k["kod"]}: {k["baslik"]}</a></h2><p>{k["ozet"]}</p>'
               f'<p class="alt">{k["tarih"]}, {len(belgeler)} belge</p>\n')
