@@ -17,9 +17,15 @@ def belge(sira, b):
     satirlar = "".join(f"<li>{isaretle(s)}</li>" for s in b["harfiyen"])
     paragraflar = "".join(f"<p>{isaretle(p)}</p>" for p in b["gunumuz"])
     ek = re.sub(r"(?<!<mark>)\[\?\](?!</mark>)", "<mark>[?]</mark>", b.get("ek_html", ""))
-    return (f'<h2 id="{b["id"]}">{sira}. {b["baslik"]}</h2><p class="alt">{isaretle(b["kunye"])}</p>'
-            f'<h3>Harfiyen metin</h3><ol class="hm">{satirlar}</ol><p class="im">{isaretle(b["tarih_imza"])}</p>'
-            f"<h3>Günümüz Türkçesiyle</h3>{paragraflar}{ek}\n")
+    if ek and "<table" not in ek:  # Açıklama ve ek notlar "Gizle" ile gizlenir, çeviri tabloları kalır.
+        ek = f'<div class="harf">{ek}</div>'
+    return (f'<section class="belge"><h2 id="{b["id"]}">{sira}. {b["baslik"]}</h2><p class="alt">{isaretle(b["kunye"])}</p>'
+            f'<div class="harf"><h3>Harfiyen metin</h3><ol class="hm">{satirlar}</ol><p class="im">{isaretle(b["tarih_imza"])}</p></div>'
+            f"<h3>Günümüz Türkçesiyle</h3>{paragraflar}{ek}</section>\n")
+
+
+GIZLE = ('<div class="gizle" hidden><button type="button">Gizle</button>'
+         "<span>Yalnız günümüz Türkçesi metinler kalır.</span></div>")
 
 
 ALTIN = 6.61519 / 100  # 1 kuruşun gram altın karşılığı (1844 lirası)
@@ -120,7 +126,11 @@ for klasor in sorted((p for p in (KOK / "dosyalar").iterdir() if p.is_dir()), ke
     toc = "".join(f'<li><a href="#{a}">{re.sub(r"^[0-9]+[.] ", "", b)}</a></li>'
                   for a, b in re.findall(r'<h2 id="([^"]+)">(.*?)</h2>', govde))
     govde = govde.replace("<!--TOC-->", f"<nav aria-label=İçindekiler><b>İçindekiler</b><ol>{toc}</ol></nav>")
-    govde = '<p class="alt"><a href="index.html">← Bütün dosyalar</a></p>' + govde
+    # "Gizle" düğmesi başlığın ve varsa altındaki künye satırının hemen altında durur.
+    govde, n = re.subn(r'(</h1>\s*(?:<p class="alt">.*?</p>)?)', lambda m: m[1] + "\n" + GIZLE, govde, count=1, flags=re.S)
+    if n != 1:
+        raise SystemExit(f"{klasor.name}: başlık bulunamadı, Gizle düğmesi konamadı")
+    govde = '<p class="alt geri"><a href="index.html">← Bütün dosyalar</a></p>' + govde + '\n<script src="gizle.js"></script>'
     (KOK / f"{klasor.name}.html").write_text(sayfa(f'{k["kod"]}: {k["baslik"]}', k["ozet"], govde), encoding="utf-8")
     liste += (f'<h2><a href="{klasor.name}.html">{k["kod"]}: {k["baslik"]}</a></h2><p>{k["ozet"]}</p>'
               f'<p class="alt">{k["tarih"]}, {len(belgeler)} belge</p>\n')

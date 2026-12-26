@@ -38,3 +38,8 @@ mark{background:none;color:var(--an);font:600 12px system-ui}
 .ara td{min-width:0}.ara td:first-child{min-width:0}.ara .gen{min-width:230px}.ara .ort{min-width:130px}
 
 .sayac{background:var(--box);border:1px solid var(--line);padding:14px 18px;margin:18px 0}.sayac p{margin:0;font-size:18px}.sayac b{font-size:24px;font-variant-numeric:tabular-nums}.sayac .alt{font-size:14px;margin-top:2px}
+
+.gizle{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;margin:0 0 20px;font-size:14px;color:var(--mut)}.gizle[hidden]{display:none}
+.gizle button{font:600 16px/1.2 system-ui,sans-serif;min-height:44px;padding:10px 22px;color:var(--bg);background:var(--link);border:1px solid var(--link);border-radius:4px;cursor:pointer}
+.gizle button:focus-visible{outline:2px solid var(--link);outline-offset:2px}
+.sade main>:not(.geri,.gizle,h1,.belge),.sade .harf{display:none}
