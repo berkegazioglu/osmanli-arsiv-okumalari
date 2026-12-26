@@ -43,6 +43,8 @@ El yazısı Osmanlı Arşivi belgelerinin **satır satır Latin harflerine aktar
 | [EV.d. 12988](dosyalar/ev-d-12988/belgeler.json) | Tekirdağ’daki vakıf topraklarının bir aylık devir ve miras defteri (60 kayıt) | Aralık 1846 – Ocak 1847 | 6 |
 | [A.}MKT. 230/49](dosyalar/a-mkt-230-49/belgeler.json) | Tekirdağ Köpekli Çiftliği ağasının 27.350 kuruş borcu | Ekim 1849 | 2 |
 | [A.}MKT.UM. 51/100](dosyalar/a-mkt-um-51-100/belgeler.json) | Kırkkilise’de bir alacak davası | 18 Mart 1851 | 3 |
+| [DH.UMVM. 104/37](dosyalar/dh-umvm-104-37/belgeler.json) | Tekirdağ’da büyük kız okulu için kamulaştırılmak istenen ev | 11 – 22 Haziran 1918 | 2 |
+| [Y.MTV. 127/70](dosyalar/y-mtv-127-70/belgeler.json) | Tekirdağ redif deposunun padişahın tahta çıkış yıldönümünde açılması | 29 Ağustos 1895 | 2 |
 | [BEO 2269/170147](dosyalar/beo-2269-170147/belgeler.json) | Tekirdağ’da Rüstem Paşa ve Hüseyin Çavuş vakıflarının mallarında 39 yıllık sahtekârlık | 30 Ocak – 6 Şubat 1904 | 3 |
 | [DH.MTV. 40-1/2](dosyalar/dh-mtv-40-1-2/belgeler.json) | Tekirdağ Hüseyin Çavuş mahallesinden Kırımlı Mehmed Kadri’nin memurluk isteği | 26 – 28 Ocak 1911 | 2 |
 | [DH.EUM.SSM. 48/16](dosyalar/dh-eum-ssm-48-16/belgeler.json) | Yunan takip taburunun Trakya köylerindeki işkencesi, halktan asker toplanması | Eylül 1921 – Şubat 1922 | 3 |
