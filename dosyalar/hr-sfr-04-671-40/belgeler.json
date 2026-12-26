@@ -1,0 +1,64 @@
+[
+ {
+  "id": "soru",
+  "baslik": "Soru: Üç kişi ne zaman ve nasıl göç etti? (587/83)",
+  "kunye": "HR.SFR.04. 587/83, tek görüntü. Kareli kâğıda yazılmış, üstü çizili satırları olan bir müsvedde (taslak)",
+  "harfiyen": [
+   "Şumnu’da Es‘ad Efendi’ye",
+   "Numro 2569",
+   "[Sağda] Osmanpazarı’nın Kara Ahmedler karyesinden Mustafa bin Holo [?] Osman oğlu Hasan",
+   "[Ortada] Yenipazar’ın Aliş [?] Paşa mahallesinden Osman bin Kara Hüseyin",
+   "[Solda] Şumnu’nun Köteş karyesinden İslâm oğlu Mehmed Pehlivan",
+   "Bâlâda esâmîsi muharrer kesânın târih ve sûret-i muhâceretlerinin bi’t-tahkik inbâsı [satır üstünde: ...]",
+   "{üstü çizili: ve mukaddemâ 13 Kânunusani [?] 311 [?] târihli tahrîrâtın [?] zımnında [...] Şumnu’nun Tatar [?]}",
+   "{üstü çizili: mahallesi ahâlisinden Murad oğlu İsmail’in henüz [...] olduğundan tahkik olunsa [...] ol}"
+  ],
+  "tarih_imza": "28 Zilkade 313, 29 Nisan 312 (11 Mayıs 1896). İmza yok",
+  "gunumuz": [
+   "Şumnu’da Esad Efendi’ye. Numara 2569.",
+   "Osmanpazarı’nın (Omurtag) Kara Ahmedler köyünden Holo [?] Osman oğlu Hasan’ın oğlu Mustafa. Yenipazar’ın (Novi Pazar) Aliş [?] Paşa mahallesinden Kara Hüseyin oğlu Osman. Şumnu’nun (Şumen) Köteş (Koçovo) köyünden İslam oğlu Mehmed Pehlivan.",
+   "Yukarıda adı yazılı kişilerin hangi tarihte ve nasıl göç ettikleri araştırılıp bildirilsin.",
+   "Üstü çizilen bölüm, Şumnu’nun Tatar [?] mahallesinden Murad oğlu İsmail’i daha önceki bir yazıyla soruyordu. Bu bölümün bir kısmı okunamadı."
+  ]
+ },
+ {
+  "id": "cevap",
+  "baslik": "Cevap: Mehmed Pehlivan yedi ay önce pasaportla gitti (671/40)",
+  "kunye": "HR.SFR.04. 671/40, 1. görüntü. Mühürlü asıl yazı",
+  "harfiyen": [
+   "[Sağ üstte eğik not: üç satır, okunamadı]",
+   "Huzûr-ı sâmîlerine",
+   "[Sağda] Osmanpazarı’nın Kara Ahmedler karyesinden Mustafa bin Holo [?] Osman oğlu Hasan",
+   "[Ortada] Yenipazar’ın Aliş [?] Paşa mahallesinden Osman bin Kara Hüseyin",
+   "[Solda] Şumnu’nun Köteş karyesinden İslâm oğlu Mehmed Pehlivan",
+   "Ma‘rûz-ı dâ‘îleridir",
+   "29 Nisan 312 târihli emirnâme-i isti‘lâmîlerinde bâlâda esâmîleri muharrer kesânın târih ve sûret-i muhâceretlerinin",
+   "tahkiki emr ü iş‘âr buyurulmuş. Kara Ahmedler karyesine yazılmış, aldığımız ma‘lûmâtı arz ederiz. Yenipazar’ın Aliş [?] Paşa",
+   "mahallesi ahâlisinden Osman bin Kara Hüseyin bir buçuk mâh mukaddem firâr edip avdet etmekle el-ân Yenipazar’da",
+   "olduğu, Köteş karyesi ahâlisinden İslâm oğlu Mehmed Pehlivan yedi mâh mukaddem pasaport ile",
+   "gitdiği ve vâlidesi dahi el-ân Köteş’de bulunduğu ve iki Mayıs târihli emirnâmelerine ba‘de’t-tahkik cevâb yazılacağı",
+   "ma‘rûzdur. Ol bâbda irâde efendim hazretlerinindir."
+  ],
+  "tarih_imza": "4 Mayıs 312 (16 Mayıs 1896). Mühür: Mehmed Es‘ad, 1280 [?]",
+  "gunumuz": [
+   "Yüksek huzurunuza.",
+   "29 Nisan 1312 (11 Mayıs 1896) tarihli yazınızda, yukarıda adları yazılı kişilerin hangi tarihte ve nasıl göç ettiklerinin araştırılmasını emretmişsiniz. Kara Ahmedler köyüne yazıldı. Şimdiye kadar aldığımız bilgiyi sunuyoruz.",
+   "Yenipazar’ın Aliş [?] Paşa mahallesinden Kara Hüseyin oğlu Osman bir buçuk ay önce kaçmış, sonra geri dönmüş. Şu anda Yenipazar’dadır.",
+   "Köteş köyünden İslam oğlu Mehmed Pehlivan yedi ay önce pasaportla gitmiştir. Annesi hâlâ Köteş’tedir.",
+   "2 Mayıs tarihli yazınıza da araştırma bitince cevap verilecektir."
+  ]
+ },
+ {
+  "id": "arka",
+  "baslik": "Kâğıdın arkası (671/40)",
+  "kunye": "HR.SFR.04. 671/40, 2. görüntü",
+  "harfiyen": [
+   "1297 [?]",
+   "Kayd olunmuşdur [?]"
+  ],
+  "tarih_imza": "Tarih yok",
+  "gunumuz": [
+   "1297 [?]. Deftere kaydedilmiştir [?]."
+  ]
+ }
+]
