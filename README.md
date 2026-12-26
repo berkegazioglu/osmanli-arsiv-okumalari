@@ -43,6 +43,7 @@ El yazısı Osmanlı Arşivi belgelerinin **satır satır Latin harflerine aktar
 | [EV.d. 12988](dosyalar/ev-d-12988/belgeler.json) | Tekirdağ’daki vakıf topraklarının bir aylık devir ve miras defteri (60 kayıt) | Aralık 1846 – Ocak 1847 | 6 |
 | [A.}MKT. 230/49](dosyalar/a-mkt-230-49/belgeler.json) | Tekirdağ Köpekli Çiftliği ağasının 27.350 kuruş borcu | Ekim 1849 | 2 |
 | [A.}MKT.UM. 51/100](dosyalar/a-mkt-um-51-100/belgeler.json) | Kırkkilise’de bir alacak davası | 18 Mart 1851 | 3 |
+| [DH.MKT. 1176/32](dosyalar/dh-mkt-1176-32/belgeler.json) | Dambaslar’da ev baskını, 1907 | 3 – 15 Haziran 1907 | 3 |
 | [ŞD. 1939/23](dosyalar/sd-1939-23/belgeler.json) | Şalgamlı köyünün arazi davası | 26 Aralık 1905 – 18 Ağustos 1906 | 4 |
 | [DH.MKT. 1054/90](dosyalar/dh-mkt-1054-90/belgeler.json) | Hayrabolu’da çiftlik arazisi alan Bulgaristan göçmenleri | 27 Şubat – 4 Mart 1906 | 3 |
 | [DH.KMS. 60-3/16](dosyalar/dh-kms-60-3-16/belgeler.json) | Yunan işgalindeki Trakya’dan sınır raporları | 22 Ağustos 1921 – 17 Ocak 1922 | 9 |
