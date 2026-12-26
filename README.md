@@ -43,6 +43,7 @@ El yazısı Osmanlı Arşivi belgelerinin **satır satır Latin harflerine aktar
 | [EV.d. 12988](dosyalar/ev-d-12988/belgeler.json) | Tekirdağ’daki vakıf topraklarının bir aylık devir ve miras defteri (60 kayıt) | Aralık 1846 – Ocak 1847 | 6 |
 | [A.}MKT. 230/49](dosyalar/a-mkt-230-49/belgeler.json) | Tekirdağ Köpekli Çiftliği ağasının 27.350 kuruş borcu | Ekim 1849 | 2 |
 | [A.}MKT.UM. 51/100](dosyalar/a-mkt-um-51-100/belgeler.json) | Kırkkilise’de bir alacak davası | 18 Mart 1851 | 3 |
+| [BEO 2269/170147](dosyalar/beo-2269-170147/belgeler.json) | Tekirdağ’da Rüstem Paşa ve Hüseyin Çavuş vakıflarının mallarında 39 yıllık sahtekârlık | 30 Ocak – 6 Şubat 1904 | 3 |
 | [DH.MTV. 40-1/2](dosyalar/dh-mtv-40-1-2/belgeler.json) | Tekirdağ Hüseyin Çavuş mahallesinden Kırımlı Mehmed Kadri’nin memurluk isteği | 26 – 28 Ocak 1911 | 2 |
 | [DH.EUM.SSM. 48/16](dosyalar/dh-eum-ssm-48-16/belgeler.json) | Yunan takip taburunun Trakya köylerindeki işkencesi, halktan asker toplanması | Eylül 1921 – Şubat 1922 | 3 |
 | [DH.SYS. 112/68](dosyalar/dh-sys-112-68/belgeler.json) | Edirne ve Tekirdağ’daki Bulgar mezalimi dosyasının kapağı ve evrak listesi | 1913–1914 | 2 |
