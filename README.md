@@ -44,7 +44,7 @@ El yazısı Osmanlı Arşivi belgelerinin **satır satır Latin harflerine aktar
 | [A.}MKT. 230/49](dosyalar/a-mkt-230-49/belgeler.json) | Tekirdağ Köpekli Çiftliği ağasının 27.350 kuruş borcu | Ekim 1849 | 2 |
 | [A.}MKT.UM. 51/100](dosyalar/a-mkt-um-51-100/belgeler.json) | Kırkkilise’de bir alacak davası | 18 Mart 1851 | 3 |
 | [HR.SFR.04. 349/21](dosyalar/hr-sfr-04-349-21/belgeler.json) | Köteş köyündeki Kırım göçmenlerinin toprağı, 1895 | 8 Haziran - 3 Eylül 1895 | 6 |
-| [HR.SFR.04. 671/40 ve 587/83](dosyalar/hr-sfr-04-671-40/belgeler.json) | Şumnulu İslam oğlu Mehmed Pehlivan ve iki göçmen, 1896 | 11 ve 16 Mayıs 1896 | 3 |
+| [HR.SFR.04. 671/40, 587/83 ve 587/100](dosyalar/hr-sfr-04-671-40/belgeler.json) | Şumnulu İslam oğlu Mehmed Pehlivan ve iki göçmen, 1896 | 11 - 18 Mayıs 1896 | 4 |
 | [HR.SFR.04. 829/41](dosyalar/hr-sfr-04-829-41/belgeler.json) | Şumnu ve Osmanpazarı’ndan iki göçmen, 1908 | 16 Eylül 1908 | 1 |
 | [DH.MKT. 1176/32](dosyalar/dh-mkt-1176-32/belgeler.json) | Dambaslar’da ev baskını, 1907 | 3 – 15 Haziran 1907 | 3 |
 | [ŞD. 1939/23](dosyalar/sd-1939-23/belgeler.json) | Şalgamlı köyünün arazi davası | 26 Aralık 1905 – 18 Ağustos 1906 | 4 |
