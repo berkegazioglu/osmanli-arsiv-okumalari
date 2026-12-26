@@ -1,0 +1,57 @@
+[
+ {
+  "id": "asker",
+  "baslik": "Yunanlıların halktan asker toplaması",
+  "kunye": "Görüntü 1. Emniyet-i Umumiye Müdüriyeti kâğıdı, umumî 47 [?]. Leke yüzünden yarıya yakını okunmuyor",
+  "harfiyen": [
+   "Atûfetlü efendim hazretleri",
+   "Yunanlıların Mart’ın [?] [...] Çatalca [?] [...] ideceklerini [?] i‘lân [?] sûretiyle ahâli [...]",
+   "[...] iderek [...] asker toplamakda [?]",
+   "ve [...] Anadolu’ya sevk itmekde oldukları ve dünkü posta ile [?] [...] Çorlu [...]",
+   "[...] Ol bâbda emr ü fermân hazret-i men lehü’l-emrindir."
+  ],
+  "tarih_imza": "25 Şubat 338 (25 Şubat 1922). {Sinekli} Hudûd Emniyet Müfettişi, paraf",
+  "gunumuz": [
+   "Yunanlılar halktan asker topluyor ve topladıklarını Anadolu’ya gönderiyor. Yazıda Çorlu’nun da adı geçiyor.",
+   "Mart ayı ve Çatalca ile ilgili bir duyurudan söz edildiği anlaşılıyor, ama ne olduğu leke altında kalmış."
+  ]
+ },
+ {
+  "id": "kadikoy",
+  "baslik": "Kadıköy civarındaki olaylar",
+  "kunye": "Görüntü 2. Umumî numarası 52[.] [?]. Lekeli, kimi yeri yırtılıp onarılmış",
+  "harfiyen": [
+   "Atûfetlü efendim hazretleri",
+   "Yunan [?] [...] hudûdlarında [?] [...]",
+   "[...] Cem‘iyyet-i İslâmiyye vâsıtasıyla Çorlu [...]",
+   "[...] itdikleri [?] [...] aldırdığı ve Kadıköy civârında [...]",
+   "[...] ve ne kadar Müslüman [?] [...]",
+   "[...] civârında [...] bağlayarak darb [...]",
+   "[...] bulundukları [...] Ol bâbda emr ü fermân hazret-i men lehü’l-emrindir."
+  ],
+  "tarih_imza": "Tarih okunamadı. {Sinekli Hudûd} Emniyet Müfettişi, paraf",
+  "gunumuz": [
+   "İslam cemiyeti aracılığıyla Çorlu ile ilgili bir iş yapıldığı ve Kadıköy civarında bir olay yaşandığı yazılı.",
+   "Birileri bağlanıp dövülmüş. Kim oldukları okunamıyor."
+  ]
+ },
+ {
+  "id": "takip",
+  "baslik": "Yunan birliğinin köylerdeki işkencesi",
+  "kunye": "Görüntü 3. Umumî 522 [?]. Sayfanın yarısından çoğu lekeli",
+  "harfiyen": [
+   "Emniyet-i Umûmiye Müdîriyeti [...]",
+   "Atûfetlü efendim hazretleri",
+   "[...] {iki yüz} [...] üç yüz neferden [...] {Yunan ta‘kīb taburu} [...]lerde ahâliye işkence iderek [...]",
+   "[...] Halâclı [?] karyesinden iki kişiyi [...] {testere} ile kesdikleri [...]",
+   "[...] İstranca [?] karyesi [...]",
+   "[...] {Tekfurdağı’ndaki askerî kışlanın kapu, çerçeve ve camları} [...]",
+   "[...] karyesi [...] ahz [...] hudûd [...] posta ile [?] [...] İstanbul’a [?] [...]"
+  ],
+  "tarih_imza": "4 [...]. Ay ve yıl okunamadı. {Sinekli Hudûd Emniyet Müfettişi}",
+  "gunumuz": [
+   "İki yüz, üç yüz kişilik bir Yunan takip taburu köylerde halka işkence ediyor. Bir köyden iki kişi testereyle kesilmiş.",
+   "Katalog özetine göre aynı tabur Tekirdağ’daki askerî kışlanın kapılarını, çerçevelerini ve camlarını da söktü. Bu cümle görüntüde seçilemedi."
+  ]
+ }
+]

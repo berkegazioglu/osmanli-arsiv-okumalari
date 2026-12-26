@@ -43,6 +43,7 @@ El yazısı Osmanlı Arşivi belgelerinin **satır satır Latin harflerine aktar
 | [EV.d. 12988](dosyalar/ev-d-12988/belgeler.json) | Tekirdağ’daki vakıf topraklarının bir aylık devir ve miras defteri (60 kayıt) | Aralık 1846 – Ocak 1847 | 6 |
 | [A.}MKT. 230/49](dosyalar/a-mkt-230-49/belgeler.json) | Tekirdağ Köpekli Çiftliği ağasının 27.350 kuruş borcu | Ekim 1849 | 2 |
 | [A.}MKT.UM. 51/100](dosyalar/a-mkt-um-51-100/belgeler.json) | Kırkkilise’de bir alacak davası | 18 Mart 1851 | 3 |
+| [DH.EUM.SSM. 48/16](dosyalar/dh-eum-ssm-48-16/belgeler.json) | Yunan takip taburunun Trakya köylerindeki işkencesi, halktan asker toplanması | Şubat 1922 | 3 |
 | [DH.SYS. 112/68](dosyalar/dh-sys-112-68/belgeler.json) | Edirne ve Tekirdağ’daki Bulgar mezalimi dosyasının kapağı ve evrak listesi | 1913–1914 | 2 |
 | [DH.EUM.3.Şb. 25/68](dosyalar/dh-eum-3-sb-25-68/belgeler.json) | Balkan Savaşı’nda Edirne, Malkara ve İnecik köylerinden tanık ifadeleri | 9 Mayıs – Haziran 1918 | 20 |
 | [DH.MKT. 2036/6](dosyalar/dh-mkt-2036-6/belgeler.json) | Hayrabolu imam ve muhtarlarının kaymakam şikâyeti | 27 Aralık 1892 | 1 |
